@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:27:56.236Z",
+ "updated": "2026-11-30T08:11:04.219Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,47 +9,107 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 67,
+   "fetched": 69,
    "kept": 9
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
    "fetched": 28,
-   "kept": 21
+   "kept": 20
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
-   "fetched": 100,
-   "kept": 33
+   "fetched": 85,
+   "kept": 20
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 85,
-   "kept": 58
+   "fetched": 87,
+   "kept": 59
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 27,
-   "kept": 16
+   "fetched": 65,
+   "kept": 24
   },
   {
    "id": "prosecution-local",
    "ok": true,
    "fetched": 32,
-   "kept": 6
+   "kept": 8
   }
  ],
  "items": [
+  {
+   "id": "8f670c785c1e",
+   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تتجاوز مستهدفاتها في التنمية وتمكين المستفيدين",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Ic2h3RFJPeDBKZktSTllfeGhqNUN0SmFaQUxGMHd4c19KMEwxSzBzT2t4a1dLRGVQTGFLMmhtRThWOEZnN1E?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-30T07:00:42.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ea7c1385c742",
+   "title": "Tongji University, WIPO renew joint IP law master's program",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTdIVkRHRHltbmZTcEZTaTVaTGZPQURZdnkwdkQ0cnpZZGxzZ2tvdHBDSThrQ3ZMbllEX21panV2NlVuOGg1dzktaHFzR29VX3JUb3FLaktwb1Bwc25oUVhZMEJFa2dJX25walV3NmpDZzhTbWtBTE9QRmRMRGc2cVRB?oc=5",
+   "source": "China Daily Global Edition",
+   "sourceUrl": "https://global.chinadaily.com.cn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-11-30T06:54:42.000Z",
+   "summary": ""
+  },
+  {
+   "id": "57e7d841e0a2",
+   "title": "South Korea-led naming standard adopted as WIPO's first international standard",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42YkFDeEtVN2duaGg5eUxoT0oxWk5wWFM2OWhGQ1FVcGlZV3dUTjFlR3dOa1FyLUpfS05LS0lSU0RqV0hYd1ZOd1hJOUZjVUV4YlhFQS1WVQ?oc=5",
+   "source": "헤럴드경제",
+   "sourceUrl": "https://mbiz.heraldcorp.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-11-30T01:52:52.000Z",
+   "summary": ""
+  },
+  {
+   "id": "66e2f2759793",
+   "title": "WIPO adopts Korea-led standard for intellectual property name data",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW5pYUpCd2RZTk55UUZ0akdtMWdtN1RMalE2LUFFZXBnZkg4MFhCWXFhS0ZTMmlIb2hFNGRXWFJEWlNWVDVFM3QtU05tTFo4VjhNMENYZF96b04zaFZCSlhjYm5MX29XdHlnQmdZdl9Na1FlWEp3UzM0NTFQS3Y0NtIBlAFBVV95cUxPMmp2WTdSc2N5ejFQRDZ6UDZYdC1jRUxZV1VzU0s5bzBfRXhzMUJidmU2TlhKbzFZdTlaUWFaWVR2V0RjckY2bDU2dktha0ZGWTk5c0VFMXBIRVNYbHBMTW9tZUZEVHRrVjJUcEtpZ3llN2RTWTVaVjZIMDNBWFEtTnRaeGtEOURHWUU3dWZYRWU5anN0?oc=5",
+   "source": "Chosunbiz",
+   "sourceUrl": "https://biz.chosun.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-11-30T00:24:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "0569034bebaf",
+   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تحقق \"المرحلة القيادية\" في تقييم ممارسات إدارة الأداء لعام 2026م",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1INjFpQXBQdmZoZVM1S3lXVmhTRmhuMDdfckdJV21RZ1JnVFpNWVZNbHZjQk9mdklyOHhB?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-29T20:37:46.000Z",
+   "summary": ""
+  },
   {
    "id": "e3685fdce91f",
    "title": "السعودية.. الموارد البشرية تتيح للمواطنين والمقيمين الإبلاغ عن مخالفات نظام العمل مجانًا",
@@ -111,18 +171,6 @@
    "summary": ""
   },
   {
-   "id": "8f670c785c1e",
-   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تتجاوز مستهدفاتها في التنمية وتمكين المستفيدين",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Ic2h3RFJPeDBKZktSTllfeGhqNUN0SmFaQUxGMHd4c19KMEwxSzBzT2t4a1dLRGVQTGFLMmhtRThWOEZnN1E?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-29T09:48:16.000Z",
-   "summary": ""
-  },
-  {
    "id": "8575d574a774",
    "title": "WIPO Maps How Wastewater Monitoring and Treatment Could Help Curb Drug Resistance",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanhVa3hyU0thZHl2VWF1dXRwbURCbnlQamlCZjVDMjJfM21scnIwWTNxTFBONm9MQ08weTNoM3hQcVNWNTdBZUJGekZJdkE3RkFXR3k0R2RoTWt5U0l1bFF6aTFjNElVNEdwS1FybUFjQ2tPX19BNGt3cVUzQkd1TF9Kc200MHcwTHZyQ1p2ck1PYzc3d1UwU3ByMXVWVDR0VXVQRHkxSEwxZmZJUHc?oc=5",
@@ -159,15 +207,15 @@
    "summary": ""
   },
   {
-   "id": "f46d9d07d1f3",
-   "title": "Morocco, China Discuss Smart Customs, Intellectual Property Protection, Trilateral Cooperation",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHlHMVQzV1NVWUVKZzY2LVNZWVpyRW84ZjN6U1N6MHNlblc0ZF9JOFpfa0RVbE1tLTE2dV91QmpOVGhlUVZSYUVSOWsxdTRmTUlZWjRLM2hYRHNsZHgyMGVBMHVIRm5QdS1nTVFGVUhyMndkbWdVaGROWmhPQ05NckpDRmpYNE15Wnh2UzQyb2ZnbkRfWE1lVmNTRkVwX3ItMGV3Vk9FYmFkVkdRRjFKaW00TFpWWGt5WXd2OVh2eHdrTXFacV9sMw?oc=5",
-   "source": "Barlaman Today",
-   "sourceUrl": "https://barlamantoday.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-28T22:00:14.000Z",
+   "id": "cc94db03e1d0",
+   "title": "السعودية.. الموارد البشرية تتيح للعاملين تقديم الشكاوى العمالية مجانًا وتسويتها خلال 21 يوم عمل",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM05JTGdHaV9xejRrRnpoSVVLOU5ubnlzOXZJVzhZdjJPbVd5SXR1Y0d0ZGpRRjkwOE10YjA4RlJBUTJjS1N6aWpWakh4NFJodDJTVU0zTlJiT1FIb3lRODh2VWJvTEd5VHVHMVlTQXM0YWFWS3BneXZpd20?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-28T21:57:39.000Z",
    "summary": ""
   },
   {
@@ -192,30 +240,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-11-28T20:02:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "2fa280adb20a",
-   "title": "هجوم إلكتروني يعطل خدمات وزارة العمل البريطانية",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LZlpFOGpxVEI1MzZuVlNqSnN4NG5wVmpaVzJacnZfNkY5VzliSUVxcUdHZkNfNkxkUEE1aThVR3kwNWYwZ09LTGlOOUZ1a3ROUTVTS1RUMEVIcXNHRWx2aFdNdzRaZGtYMk5GTXQ5VURNMFdPWFN6OVZqZzg?oc=5",
-   "source": "جـريـدة الوطن",
-   "sourceUrl": "http://alwatan.kuwait.tt",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-28T17:28:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "83ef25627c85",
-   "title": "الإجازات الاجتماعية في نظام العمل السعودي: الحقوق والأحكام",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVNONUZmbUxyQkVkVjhpTThwYmpNT2NZR3B4Z1BrYmlIZ0JQWDhqQmdWNUg3RVlxUWtfby15WDhiWHVPTUw4SUp4N2xrUHBvSVlpSDB1d1VmLWhwaFhxZ094Y0tOYUs3eWkycC1sUjQyN1l6Zldac3otS0JyX0pUOXJ3c2FaZjFsZW5GV0N3LVVOWTlkVmRCODFUZDh0T0M2N1J0OWdBX3FFcUFLV2hDZ3F5VWdkcHM0?oc=5",
-   "source": "أخبار السعودية | saudi news",
-   "sourceUrl": "https://news50.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-28T15:10:58.000Z",
    "summary": ""
   },
   {
@@ -255,18 +279,6 @@
    "summary": ""
   },
   {
-   "id": "5a99c344fda8",
-   "title": "NCC targets digital piracy as DG demands professional, tech-savvy workforce",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnRuZU9KeEVUeHpIUnFJYU9keU1OemtxN1duRW00U2d1aDRyM2JvV3o4Q18zU1pTVk1kNHRGRmoxbWJ3WGN4WlJvbG1jU1NhWEJSM1llY2tHM3IzQ3NhMUNIN0xRRTFtMmpMZzhyWU9OWkxHcGtBNkR5SlN2UVF4elZIaDlDMk0zazg4WkYySlVqdmpXd2c3QVBicmc5VW13Ym15SlJSWnVtX2hZUFVBZlBNekxxUQ?oc=5",
-   "source": "The Guardian Nigeria News",
-   "sourceUrl": "https://guardian.ng",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-28T09:29:19.000Z",
-   "summary": ""
-  },
-  {
    "id": "f64ccbc0f4ad",
    "title": "Is Libgen Legal? Copyright Status and Risks",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsWG55dFBhbm5adUJDVDJBR195bDVqSWhIdXNoU3ZfbjNUODFxNDFOWXFpT2p6bVJ0SGlZZEtnR3J5cjJZSWxXSV9XZHB4bXRoaXEw?oc=5",
@@ -303,8 +315,20 @@
    "summary": ""
   },
   {
+   "id": "bbd4469295fc",
+   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تؤكد أهمية الالتزام بالضوابط المنظمة لقطاع العمالة المساندة وجدول المخالفات والعقوبات",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE01NGtPdWJfeFEtNDA4WkwtRkx6Z2lJc1lOSWxSOVBKZW1NZ2QzZGc4V2YzNUhXblJSTzcw?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-28T05:48:56.000Z",
+   "summary": ""
+  },
+  {
    "id": "5950fe5150cb",
-   "title": "Coachella is suing Walmart for trademark infringement. Wait--what? Why?",
+   "title": "Coachella is suing Walmart for trademark infringement. Wait–what? Why?",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW1yMlF5VjF5VHdCX21sNVlibldLMWJHeF9tUXZaaF9aRXRrT2gtV3BOZkFrbTM5Y1h0YTlHUWF3V2lYNFJ3dzJSemQyVlhnOE1vTmdKVUJsdDNYYkdDQ1VpaVRhLW5kUGxlLTZMRjNuaFh0T0QxdE9nTk9tcEtKUWItQlR6aWE1SFl5MWh1WUNqbEVLbXpySjlXNGF3WWhfeGc5cDRnZW8xNlpF?oc=5",
    "source": "A Journal of Musical ThIngs",
    "sourceUrl": "https://www.ajournalofmusicalthings.com",
@@ -312,18 +336,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-11-27T19:33:20.000Z",
-   "summary": ""
-  },
-  {
-   "id": "207f648be1e3",
-   "title": "WIPO IP Finance Dialogue Shows How Businesses Use IP to Secure Financing",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFM4QkxSNnF3MG5sdVRlcVdTMnpENFdxRmRoT3VIWFpXQlBLTjRSZ1VJMDd0azBjOWt6UzAtdXdtemlRSjFCdi1WcFQybEp6YzdneHZGbVVxN2VRQ0lpTnlQbHRlX0FLRFlFQjFnY2JLNjlMV3NJbzhaMEN6SkRzcllxdUpjeEVRM3FUMUM0OWo2c04zY1FacG1DNTVGN0pROXZyaEQtTmF5WHdaQXJ0RjhzcDZ3emRsTVdyQWhWMnRmbW8?oc=5",
-   "source": "WIPO - World Intellectual Property Organization",
-   "sourceUrl": "https://www.wipo.int",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-27T18:43:22.000Z",
    "summary": ""
   },
   {
@@ -363,6 +375,18 @@
    "summary": ""
   },
   {
+   "id": "6df875c25576",
+   "title": "Director of 2 Sim Lim Square firms jailed over sale of illegal streaming devices showing EPL games",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHR6WGJjeUttVEVadlFtUjN4Zkd3MFo2eWxKekJBdllmYmJZR2Z4b3d5dmhUM2F5UU1WMUZtcXNGNm5nZkllSUZnQTJvOV94aFR0dlNyeks0WXJ3LURoWm1oTmNXcUU1SFJEOVFvZWlBVU1iWWYxSGRPeEZpU1ZGcTJwT1dhMDJDZGh1R2NHLVFwTHQ4SWRQVDVORnhGV0pOWGFIQTZQdkhVV0NBamZYYU9GZDlhUE8ybnpwS0c0YV9IcGVjVkpxYUpJXzlVOEd2eGZnR09QM1FySk1YNmhJMHVoT3A?oc=5",
+   "source": "The Straits Times",
+   "sourceUrl": "https://www.straitstimes.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-11-27T11:04:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "5791f928c85a",
    "title": "هجوم سيبراني يعلّق خدمات وزارة العمل والمعاشات البريطانية.. والسلطات تطمئن المواطنين",
    "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOc1ZUalg2Q3hDbjh6WDd3SEx5eW44eFRkMDN0a2IwcDVIWHp2OHl4aXVhZWxyQjZUVG0wbjY5ZDc2UENwMWhmRGFXYVdQLUtUaWh4YWdzTXM4ZVo0UV9pUTBfMXhRN0VFUVI3X1l1QjVVVHhCa0VTRndUazE1Rk80Q0RoYWJTQ2JTTlVUb0I1LUF5UlN6cWZPbU8wTS1YUjdva19tNl8teWdpMTFNZVQ1ZmhmZFlsWkN5bHFKOTd5SnBlUGRiTXBGWXgtdWJfLThJaVhsSHZKbS1uRUpyUkRBQ0RibVd1Zk0xWVozSm9yUFpvMUEtYTFkTzBYTDJoOFZZRWVmNk12VDRteDliM3J5VWx0VFZWY20zdXBWRnV1a0hxNmxLYk56RFRfTFN4WHJkdTNQXzk0b01Ici01NWc0NTlZcG9BaHhhN3dfOXZfWjViNG13RUk5YkhjWGV2ZzQ0TkpMbkRsZUJFN3BhZ2RWd1dnbm1qQjZxeGowbzRHWW1YRXRBbHhrWTBPMGxjRGFpaWU2cXBVUndtbnR0MWpaTHl6OUl0ODVKbEVoVmpGczNXVUEtbXVjSm9sWmZCN2lRanI3cXIwVzI4VjlOTkwyMU9vTGVyZkJZNW81bS1wZGhZN3NNcnZoSDJ2MG02ZUV3NDMzWlBON2NTSk5xRGM4bEJ0a0M0bWJhS1JiN0NjQUxHMFBhQXFOWmZyTFdYMmJvbVl0QjRQQlNfVGpLZnFWRTFWdHgtbEhPYlhuLUJHeXFlUmhyQTEyYUNpaV91N0NVTnlMZi10bkVwVUkwdGF2X2dxT3RVeXAzRmoxQThJUlNqSFU0ZUg3elBuMWpmMlVaaGlGYU9VYWNhQ1c2VFEyT0dlSWtlcXBRdy1VREcwV1FmczZjeUVDZTdPSnZscG1odndhZnBUUktObXU4cHE0dU96Y2hJQdIBxgVBVV95cUxOc1ZUalg2Q3hDbjh6WDd3SEx5eW44eFRkMDN0a2IwcDVIWHp2OHl4aXVhZWxyQjZUVG0wbjY5ZDc2UENwMWhmRGFXYVdQLUtUaWh4YWdzTXM4ZVo0UV9pUTBfMXhRN0VFUVI3X1l1QjVVVHhCa0VTRndUazE1Rk80Q0RoYWJTQ2JTTlVUb0I1LUF5UlN6cWZPbU8wTS1YUjdva19tNl8teWdpMTFNZVQ1ZmhmZFlsWkN5bHFKOTd5SnBlUGRiTXBGWXgtdWJfLThJaVhsSHZKbS1uRUpyUkRBQ0RibVd1Zk0xWVozSm9yUFpvMUEtYTFkTzBYTDJoOFZZRWVmNk12VDRteDliM3J5VWx0VFZWY20zdXBWRnV1a0hxNmxLYk56RFRfTFN4WHJkdTNQXzk0b01Ici01NWc0NTlZcG9BaHhhN3dfOXZfWjViNG13RUk5YkhjWGV2ZzQ0TkpMbkRsZUJFN3BhZ2RWd1dnbm1qQjZxeGowbzRHWW1YRXRBbHhrWTBPMGxjRGFpaWU2cXBVUndtbnR0MWpaTHl6OUl0ODVKbEVoVmpGczNXVUEtbXVjSm9sWmZCN2lRanI3cXIwVzI4VjlOTkwyMU9vTGVyZkJZNW81bS1wZGhZN3NNcnZoSDJ2MG02ZUV3NDMzWlBON2NTSk5xRGM4bEJ0a0M0bWJhS1JiN0NjQUxHMFBhQXFOWmZyTFdYMmJvbVl0QjRQQlNfVGpLZnFWRTFWdHgtbEhPYlhuLUJHeXFlUmhyQTEyYUNpaV91N0NVTnlMZi10bkVwVUkwdGF2X2dxT3RVeXAzRmoxQThJUlNqSFU0ZUg3elBuMWpmMlVaaGlGYU9VYWNhQ1c2VFEyT0dlSWtlcXBRdy1VREcwV1FmczZjeUVDZTdPSnZscG1odndhZnBUUktObXU4cHE0dU96Y2hJQQ?oc=5",
@@ -387,6 +411,18 @@
    "summary": ""
   },
   {
+   "id": "75781e52f156",
+   "title": "«الموارد البشرية»: توطين مهن التسويق والمهن الإدارية المساندة.. وتوفير 12 ألف وظيفة",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTGNnUmVWNW5MZDRzZG96TnJDS2lIZExFb2Q5dGZsY0NWVUlZN1lFZnFsb0VwZlRiSnpibm9heVhhdTViRGVuSTJvSGJtZDV1NktZNNIBVEFVX3lxTE8zUHZjNFJfSFZhaDE0WHNQQ09GdzJ0Z2x6aXUtT245aWZ0T0RhVE0zS0xzTzYxQzdvdnJhQTl2LUxmTWFJWDhmSU1ScHItck5oZ3ZIMg?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-27T08:34:28.000Z",
+   "summary": ""
+  },
+  {
    "id": "0057676dd44b",
    "title": "FG, WIPO push reforms to boost business competitiveness",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTXhtZEEwdGNxYmJacTBSVG5LTXplTUYyUTFRbVZ5bWh1X2ZTcjZaSjM4SkM1RFcxVjdvNk1ibEJyRldyUDFwaVI3a3l0N3BiWVdQZkhPR1hYaktFWFEwMDlEUkU3Tng5bURVNHRQSUZOaXBvV3c3MzRqUER6OXd3X2RCb2FpdnAzNkxXeGNHbXY3TlFGUG1ERw?oc=5",
@@ -399,15 +435,27 @@
    "summary": ""
   },
   {
-   "id": "3cc6930aca36",
-   "title": "Region II Customs effectively prevents smuggled and counterfeit goods through border gates",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnhNMm5wdFIyRFRaQVZ1LTRhOW5paDFreVJiNnVhSVFBQ3dCSkhpWGNGS3NPY3hUcDBkX2JDc0QzWDNWR0dtd3RmYTRJWDRrajBYc21SdmNaNGdOeS1La2YxdmdSQ1hhVG9yTk5qUVNEUnpvdkgwbWRMb1hnSXJ5cXNzTVU3ZThSU2dleF9HTzJoTHcyb1ZyRnRfM01TSXhYUFJrS3F4S2ZOaHRMVE5GNy13YjJqQkU?oc=5",
-   "source": "Laodong.vn",
-   "sourceUrl": "https://news.laodong.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-27T02:23:22.000Z",
+   "id": "119e850e35dc",
+   "title": "النائب العام يكلف مساعدين لرؤساء النيابات العامة في مناطق المملكة",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdkZhTTB6VnNxVkZjdlEwTzRmU1ZEXzJnVEtLNUl2OWF4SE9QUkpHV194b1hnVV9CeHNLNUVzYlJnMHVXZ3lyZHJaU1hMRzF2V2FlckdUUlZ0YU5oT0RybDNvRWt0THNFb1RtaWRNMkV3TWs0SGtYLUFWSFN2ZFVBQmlZNnBaei1BbUdFVC1hY25RQ25YYTM5aTRaWDlzQ0pSTlFCN0NkdTJrbEN6c2xXSDlhVUp2ZDRzdmJtLThpYTRZTDBEQ1ZnTENUNnR6YnZUaktTaWRmVTI5Qk9RUUhhYTRaNmhfWVVfbWgwbG1XMUhLdU1ja29sV3pIUU55SVlqdmZhSWpjNmJXVjhIbzFyVTB3Y1BOVjNEcU9KOGNWaTJnd0FBZDRVZWJadXEzYlVJYWJsQVE4YUROQlRQTzN6Um5iVjN6Zw?oc=5",
+   "source": "صحيفة الاقتصاد الإلكترونية",
+   "sourceUrl": "https://www.aleqtsad.org",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-11-26T21:32:24.000Z",
+   "summary": ""
+  },
+  {
+   "id": "83e262538cd8",
+   "title": "النائب العام يكلف مساعدين لرؤساء النيابات العامة في 12 منطقة بالمملكة",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUmEzejZKMzNYQmVGelVRb2MySjd0VjM2MlhldFhiMWNndmY2T1lKeWVtSjRlVG52MlBETElzV0cxUlR6R1JtaTRCNWJZRnlkNmxGbjJRc3FBNEV6ODFj0gFUQVVfeXFMTmc0d3o4NU9TdnpWVXdjS1RLUTd4UHZ5b3I0VktZR0paNVZ1NmUwaGE2MmxkQnJOY0NWZzlGTEY2OTJXY004aFdWUDd1R2lVaHlwSDRr?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-11-26T20:00:00.000Z",
    "summary": ""
   },
   {
@@ -423,15 +471,15 @@
    "summary": ""
   },
   {
-   "id": "eb503d73dfeb",
-   "title": "DStv steps up fight against piracy as illegal streaming threatens its future",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVkwUDM5T3JjblBQUE04TmtfMWRFNkRLWWV0Mzg4UDFzclN4NzRadGlJdmduT09QbEFKZnFLM0U0emZJblRwd3dzbXN3MmpSMHVtSEFfb2JhcWdvUjNZT2oweExVU2NUazhvN2N5SjM1RUZ2VUhSM28ya2xack41ZktrdnJwZkdTRmJPSU1md1dMTnVKZG1sNEFiWXUxUUpsYWFzNXB6WWl0cFlnQ0cw?oc=5",
-   "source": "Cape Town ETC",
-   "sourceUrl": "https://www.capetownetc.com",
+   "id": "4e6c5dac35e1",
+   "title": "Bags full of suspected counterfeit goods seized during joint operation in Oswestry",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHJSQ3pCOGNqWUZnSUNsd3NCSXctNHhQam5LM1Q0bHVlOERqS3VudkxrbWY5b2NsZUhDekp1MzVZTTlXbFBPT2NxYUZEVENxVzZweTVDRWhJRGNkLWFHVW5xemRIamNXR3gxazk3WUhaNVVuTENYdVRzM1FSMkhyaXVaLUJFNzVUdEdrOWZUNW1Bd2pvZTBxS2pQSFZnRk5PdHF4ZzRqWm50bXRK?oc=5",
+   "source": "Border Counties Advertizer",
+   "sourceUrl": "https://www.bordercountiesadvertizer.co.uk",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-11-26T15:00:23.000Z",
+   "date": "2026-11-26T15:17:59.000Z",
    "summary": ""
   },
   {
@@ -447,15 +495,15 @@
    "summary": ""
   },
   {
-   "id": "70365aaecae3",
-   "title": "A consumer rights activist who has been accusing counterfeit goods in China for about 30 years has c..",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95SHZMN1FxMzdDZ0pROHg5V0JCRmZzQzhDY3hDXzlWRnNLWDlQVlJaMWtjYVFyM0MxMGlEcmxfMmJUaVFkRzVBZ3B2UzlQSlE?oc=5",
-   "source": "매일경제",
-   "sourceUrl": "https://www.mk.co.kr",
+   "id": "00e80a22791e",
+   "title": "Nearly £430,000 worth of unsafe and counterfeit goods seized in Birmingham",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZTBUVXhJSlhxV1lLVWtDTGo1Uzh0ZWx5UXlEbHZEMDdYcEladFNJNW9tcjFlaFNwcUY1S05vOWlMTTdHNE5rM0Z0anh5YWNXMmMyU1ZnWU5fRTJpS0RHa19RZ0g0eU5YcVdkT2xWWTVwN3BwczNvWXM3c3pIMEgtaVEteGJXQkxzRjZZd3E5TXBDV2dmVVZwTE8xUWJiYmpyS01mMw?oc=5",
+   "source": "Express and Star",
+   "sourceUrl": "https://www.expressandstar.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-11-26T14:05:36.000Z",
+   "date": "2026-11-26T13:30:00.000Z",
    "summary": ""
   },
   {
@@ -480,6 +528,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-11-26T09:53:19.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7cf752fcacc7",
+   "title": "Launching a series of activities to identify genuine and counterfeit goods and promote the consumption of Vietnamese products.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakktcERKSmVQUVd3djdfQmVlV1B4NmlKN3o0SW1jUUlYZFZVSGtDdkVoLUxKd0s0TmlzVFVkcWREVTNINVNDZk5zMU1QY3JKeHJ6RGs0SU9abHNmR0szVGxOY25fdEN4QnZiQ2NPOUpIQ0pPaEVvRmM4cmU4LUE3c2VTd1VoQWRndm5WeURuTjM2Z0NWRG5LU2tYU0cxRHc?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-11-26T09:46:04.000Z",
    "summary": ""
   },
   {
@@ -543,18 +603,6 @@
    "summary": ""
   },
   {
-   "id": "cd65a345de8a",
-   "title": "Coachella sues Walmart for trademark infringement over unlicensed festival merch",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREZtZDdOVWROaDNHMVVLdDJaOWFIM05YeHFnTzFyRVR6WGdxUjAwblg2ZUYzUlpaVnlYV1VOTnZuSmxHN1lBS05BSDhrR1g1VmNKeTJmMHN1VkhuYXp6c2xSaXlZWlA3WW9aTlBZRjRCQ1ltN3RwbnltOU4wbVg5SzN1aVhvWFlXNy1fcG91R0VtNnExOUJSeFMwNHVIRXhKV1Q0X1RCLWU5TzFuV0x3cGhjOGN6TFcxYjhLUA?oc=5",
-   "source": "Music Business Worldwide",
-   "sourceUrl": "https://www.musicbusinessworldwide.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-25T12:08:51.000Z",
-   "summary": ""
-  },
-  {
    "id": "212f65c3f0db",
    "title": "النائب العام يرفع التهنئة للقيادة بإقرار ميزانية 2027 ويؤكد: العدالة الجنائية ركيزة للتنمية المستدامة وصون الحقوق أساس لازدهار المجتمع",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5UjdIYlFrTS1aRXZJQlIxclA1MWU2RFo0Q0tDV3B5VDJLOXdhODJmX0xDOTVERTdxMF81MVNNMlZoU3VEeXVwY090THpZLUlWRS10TUFPUEZhQzVsUXBz0gFUQVVfeXFMTmhSak83bE1oTWU0b0hUclhrVDQ5X2Z5b2w3dXVDZ0tuck8zbDlaN2NjUVdMQ3NqaW9RWDRFcXZCSUpvajhhR3AtY2l1RTNXUjF4eTFu?oc=5",
@@ -579,6 +627,18 @@
    "summary": ""
   },
   {
+   "id": "b0861f0a4fc1",
+   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُحدِّث الضوابط التنظيمية لمراكز ضيافة الأطفال الأهلية",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pQm5Ldk5ZQXI0QmRkNzdId3BMbnVDcWVRRmV2Q3RIYnM4VUFaZWZXTGRqU1ZHejFsTldv?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-23T08:06:39.000Z",
+   "summary": ""
+  },
+  {
    "id": "31b787db3e96",
    "title": "وزارة الموارد البشرية والتنمية الاجتماعية بالشراكة مع الهيئة السعودية للمراجعين والمحاسبين تعلن توطين (17) مهنة مالية بنسبة 50%",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vb3A4MEJOdXRWbVg1UWRsaHNlS1pFbzE3YmVabTdJTG1QeFpiNkE0aFAzd2FiRF9TUEVyNmFpVlp1VHUyQU1LWjhVUjdCTHM?oc=5",
@@ -600,6 +660,42 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-11-22T08:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ff6b737883d6",
+   "title": "السعودية.. الموارد البشرية توضح شروط العمل المؤقت عبر أجير وإعارة العمالة بين المنشآت",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLThMQUx5bm9Qc3ZjdXZwMjV4a0FuR0RZcWtIb2FyX3N3WGlkeFBLMjFCLTBIX2d4RzlNa0FJN01qUkFLdEpnTGlGbV9EbXExYkotWTJ2Zk0tUGV4QVo2VnZQSVBuZ05aZW5xbHl6X1lxSDRRUm1pbnk0cw?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-21T13:46:01.000Z",
+   "summary": ""
+  },
+  {
+   "id": "05284b84d120",
+   "title": "السعودية.. الموارد البشرية توضح شروط إصدار وتجديد رخص العمل للوافدين عبر قوى والرسوم المطلوبة",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jd3RISFB1ekNpOFZLeEhoZTVYMUZjd1NOTjV2UC1fUkhZSDFpWHc2NV9zZVF3Y1ZFM0J0c1JmQ0h4Nk13Y3JZcnVpdHB2YUhVRktXb1haVk5lUHNLN25feW16TnAyWndiNmg5dFM5eHppRFJrSDRQag?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-20T08:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "43c3353d1f5f",
+   "title": "توطين 15% من المهن في المراكز والصالات الرياضية | HRSD",
+   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPdEZ2WG9yajRKYTk1Z05aQmZaZHRkZDFCZmhMNF9zQzFKTkpHTlhDdDBEWS1FT0hMR3Z6TUVrd2ktbXFSY3hNUDVUODFmUjFVM0I3dUs5aE9CbEFpOHd4R29oRDVLWGpMOS1za2YwY3RfTmhfNkVoZXZMM0lQUDNpV2g4NDNia1RkNzhFb25TV1M2UElxZXdaM25uOWFiVDY1TGR6M3NYVWUxWnk5LTJYRDhBN0lBVU9uVDRyUGxrTVY0eTJDSGpXQW4tbU9uOFZ6TzJrVVZ3NEM4Vk5NaXZGaXhWdmVncGNzeHpRSm5ta0tpYk9XZ2lJdGUzaTFlRDBhR2JDbGRIX01LSWNzbVNjelBoekdVaW5MUDBKQTRLRTFTMktPY0k3ZE5LX2xDUUZNWmVCTnptUzZQdG14MGdGTUxXZGtLbUVpT280elZQSEZ6RERjekNwWElJeG1UOXJzMV8zV1ZtMnlBdUx0aWtMSk1FaVNPZV9RemlWdFpnSG16dTU2VHdZSW9CRktodHg3Sm1EY3pfYWQxQWRqTG50NnctUDRzV1hWREdCM1VicVc2UkhIMm5GTzdvRUlDYnRoNlhVSmViQ0xVc0lnSWFuUEk3VHFWeURBSFZxYWhNWktYcTdWV19TakNFcV9BcEw2V0JmdzVYVXFVWkY5Z2Q4SVU2azlfajE2?oc=5",
+   "source": "الموارد البشرية والتنمية الاجتماعية",
+   "sourceUrl": "https://www.hrsd.gov.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-18T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -651,6 +747,42 @@
    "summary": ""
   },
   {
+   "id": "198734294741",
+   "title": "السعودية.. الموارد البشرية توضح حالات انتقال العامل الوافد دون موافقة صاحب العمل الحالي",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxbzVEcmtEQ2V4cXI5ZElKckZQS3dXNTk4dmdBWW5YX1hSMnJocWNxczdfQnRYam1Qc0k2OENBZUZkRUh0Y1ItSkp0UHVTSDFlc0ZYWFg5eHFYWjBtZVJNQmlGWngxWTllOVpXX1d0bjc4SThwVkJnMQ?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-17T08:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4df9f4b8238a",
+   "title": "ضوابط قطاع العمالة المساندة: الموارد البشرية توضح العقوبات",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDd5UVFtT3lrUVZYdnpxYUV0S190eTdzTDZNN1k0c1NseHVBNjBxaTA1WUd2R0Jabzg4UmlTX01QdmlKbWN2NXVqdHlfOGpnYUsxVHB4WEE3WWoydnV2T1dRTkRpSHlFYnBlaF9QTm40cS1JejVwXzl5T21hOEktUkppcXVYU2lqVnRtNjlqREIxRUMtUjNVRDdiU3RlTE9IZXc?oc=5",
+   "source": "أخبار السعودية | saudi news",
+   "sourceUrl": "https://news50.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-17T08:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "822491d0e1df",
+   "title": "عقوبة تمكين العمالة من العمل لدى الغير في السعودية",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaG12bDFoWTVuTDd4dkpVSmpjMGtXS3MwY1ROTl84c1lta3R2RWdLaUUxVmhucnJqRVFReVROZmNGUXBJV0x0bjlZNjM3Yk4yUFVteHUwNHFwVWR0WXVvOEFnSjgxMlNtaE81VFpLcU8zWVNmaF9TOVlReXItS3BSb3Z3LWRhMFhfS0phOV9rUnBFa0FQRURVMG1weTBrUllMWnpITmp6Z25RYXVWWEtv?oc=5",
+   "source": "أخبار السعودية | saudi news",
+   "sourceUrl": "https://news50.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-17T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "7b0cf99984d3",
    "title": "عام / مجلس النيابة العامة يوافق على مدونة إجراءات التحقيق والادعاء العام والخطة التدريبية لعام 2027 في جلسته السابعة",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HU2tpWDNOb2pucFRJUnc0dF83ZjhaNmtxekxBS0owbnp2UU96Z0FiUVk4d3pHX21VV3N3MF9vamotOUJCckE?oc=5",
@@ -660,18 +792,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-11-17T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "2b1cac0b1e74",
-   "title": "\"الموارد البشرية\" السعودية تحدّث مخالفات وعقوبات قطاع العمالة المساندة",
-   "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxQUDluTlU3aXZHVi1CTkI3NEtPX09SMmpVb2pPZDF5dTBUZHVXSVdKQ1RTcG9EQlhVZ2xkM2tlRzNhenNDcGtGX2FHTFVmNXF5ZXNIZ29oOGhnRkNoMXlSV0pRX212REoxUmUtci1Hck15cHJ1YXpwdWRMREN0bFlBLVRKWmJMTjZNZEhfdkE4Y0pZWFFYdEVubTdqc3Rqck9uZmlhQjFwcEdEZUZ3eHdUVTVKRnpTUi1FNHFIeVdDelpDUnNELU04amJlTjlUQ1E2WkczQlBTZHNyUmdEak0ydFB2amdJMzZYa0lFYU5uNWUybzZYakduVThDQ2V5Ti1Vb2Z5N1YzWnRLUkdyNFh6MXNoTzd6MFROOHg5SklwcWNfRDhwSmtRQW5pY1Y3cDBQU0U2bkJ4V09lVkFsQUxwNWNUTG4zM2hxV0hKSWF5bWxXMk9CT1psVndoRHA3MlpkcFF6ZTZjMHlvaWQweXNjRmY4My1lbXZMbWZwTWVfZFJDb1F5U28wRTRUdk9oUnlMYTZXMHlqOHNaUVRPSDlZMzIzVTBwRGdSSjBWcUxtZGNWbUhOSUpmdHR0ZWUxNTdBNy11Q0xTLXc0cnltbDYzZXVnSTlWNmVzTUZ0ZFZmZUUyZGhnNmNON09HdTM1VHFxZk1sVENDZXdtUjItTjI2V0dJNGNiWEZPZkxzNXBaU1VuZGVBeDk4emN4WkxCOF9ENkl3Slg0QUUtdzJaOEFjR2kyRWhSTjBwRzZHN2c1cGdSUdIBxwRBVV95cUxPUFVfXzd6WldvcTQxTkFJUlJzeTZvUjlPYUN6cTlDdjNGd1RYMmp4OTlfenRneEpuMVJxY2J3cjlBWFN5MXU0azJVaFQ4WW5SY0dkQWRnb1ZLMG9jNmRaaUVBMGs0enFjT0Y2OC1MWFZibTQ4aDJ3N0gwWjQ1NmhyczlPQTNuZ0FfWkVhSzRqVkxWa2lJZzZIdEVEWmhUX0VjV2NfMUFXM1pkdUh1SDhBOE4tSzZhbjAzR0t3NW1tb24taXpsMFlRVmNtSDQyeWc2NEl0RWx5MHA2a3ppSU9UczUwQ1hXVGZGSXlQbm1hM28zbzZWd2JuMTBkTnNfRklGY2RpZG02SVFMLWdEemU0UkFKV0JzQmh5MDRpcUtVUml4bzZTVkU1STB1amttQ0piOTJkdm85TnpDV0tnYUJSY0FsNjdWZUtPVWJFNHEwckdRNlBQa3lzeGM1Zk1FMkQxWDZWTVN1Qm5NbEc1V3hkUnEzSloyaGtfdFpHU3N2cXV0QjZjbURsb2EwUmFBZHNTVldORUhCM0hpUXZ5Y2JFX2Z6S1JHZjdJNm5XbERvc3pDYWpaQUFsUEFmc19ISDVfTHZibjhVNGVlNVhkU212Zmg0UlU1T1J2b0NLWmZFb2pOUU8zNjhNNzlQRncwQkdyV0NXUzVfS2ZjcTlCY25RZFdCaXAxWmVqekVBcW9lLVZjRkVFMXZuNEZ5cm02QmFTQU5nbHJLRU9fWVBfWkZWU1RaUzFjZkZVQ1RYNlN2U3VOdS1EQWlN?oc=5",
-   "source": "العربية",
-   "sourceUrl": "https://www.alarabiya.net",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-16T08:00:00.000Z",
    "summary": ""
   },
   {
