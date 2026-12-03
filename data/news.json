@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:16:07.238Z",
+ "updated": "2026-12-03T07:08:30.068Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,69 +9,153 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 27,
-   "kept": 10
+   "fetched": 70,
+   "kept": 8
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 29,
+   "fetched": 64,
    "kept": 1
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 29,
-   "kept": 23
+   "fetched": 32,
+   "kept": 25
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
-   "fetched": 77,
-   "kept": 27
+   "fetched": 100,
+   "kept": 31
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 92,
-   "kept": 66
+   "fetched": 32,
+   "kept": 26
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 28,
-   "kept": 10
+   "fetched": 61,
+   "kept": 13
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 62,
-   "kept": 5
+   "fetched": 29,
+   "kept": 4
   }
  ],
  "items": [
   {
-   "id": "5a553596864b",
+   "id": "54e99e15bd17",
+   "title": "Counterfeit goods: Risks for buyers, pressure on businesses.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaElpcG5qd2tyX3RMOS1XZmh2ay0zaFVISHU3Wk9qTEt6MDM2M0RPR3NncHJJN3J4MDBZVmM2Qjd4X2JvQnFWSGVTLWtKYmt3VTMwZ0Q1RXEtTFdjbUhMM0Jub1ctQVZ3WlAxN1Z0cWpWQmQwM3Q3bE1HZzhzcU9vWkZYb0Z4UQ?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-03T03:59:44.000Z",
+   "summary": ""
+  },
+  {
+   "id": "bdd2394db40a",
+   "title": "Vietnam and China exchange experiences in combating counterfeit goods in e-commerce.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEdiMjBwN21hSmN4MklaSy1iUlZBY0RwVEpuXzl4QWZaaXJvSnhCX1R1UnFHNkctbFNNdUMyX1cwZlFwaXl3UmVQWVBrMzFGZnFrTmlKNXFRR2J4WjBGSjZadUhtbElhb01yUl9ZdVlkcTZTSXEtSTNXcFpfdWtqc21VajFDcS1ybE5Fbk1YWVpkRzBDUzU3VXVJTWlrdUJOTWhRUGhMSU8?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-02T17:41:10.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b94e2c78ee6d",
+   "title": "Man in Poland charged in Premier League illegal streaming case",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1N0OWVOWlBYSEZXQVI4aVdXZTQ0VDk1UjBmVUlydWpJb3VzVm1aYzJpUTYySXRwbzBWVTk2ZzJiMU1JRG9JY0FYNlN5Ri1LWXEtWEVwQmROZXJkbU80N2xxdUMzQVNFWGFNQjdHNU9fa0RsMEJSaTJfMWxKbnQzdktjemhEbnJ2TUZhMjdzM2NDdVRqMnhnaHlDOUpTcEJxams5ZFlYaUlWaUs2?oc=5",
+   "source": "TVP World",
+   "sourceUrl": "https://tvpworld.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-02T16:22:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "e7436a2bed71",
+   "title": "Algeria Assumes Presidency of WIPO Standing Committee on Copyright and Related Rights",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdkdTdjU0LUNWV24yRV9idU41cHd5a3dZUkVEelZoSHY3VVJBLWpRSXY1N1B6QzR6b1hYNkdEVTFmS1NDYnRPVGhKaGRhNEFKRTU1WXZB?oc=5",
+   "source": "الإذاعة الجزائرية |",
+   "sourceUrl": "https://news.radioalgerie.dz",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-02T15:46:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5bec1d55bd4a",
+   "title": "السعودية تُقرّ «سياسة الملكية الفكرية» لدعم الإبداع والابتكار",
+   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQZ0YtZGktbzZrQ29ldGEta3hnX19yUzRCZ0h4LVJNSFVEUkw0bGUwSVdnVXI3eFVrYWtpYVRtd3FER0ZlaFNrQWtHeXJMV1hPNmUySy1NbmxZSkxaRjFrSnlwdjhwUnVRVHYyZEdDa0NaTExJbXBlNXFkYzc0em5hcHdNVW5aNmo0cGtZdGlQZ2IyRVBrMVJ6dGhvT0tEU2xPaG9tQjlLUW9GSUdYeEd0Nk92Uy1BNXZyQVlsb1A3SlFUTDFKMHlfd3UtVWtfUVlSODZaTDd1MUZIUVltWTBCQkRfM2p5cmZ1amVEZUpHNmxkUTZSY0VvY3RxLTVSaVE4eW9yQV9tY212WlJjSzRlb3VyTl9IU1FLUVViSHRQdTBhWERwVVAtMC1EN3otbm9HeFA0NVU3NW9hSnFnWWU0bHZFYU1zNjFmOHJ0VElSRXFOZGI0SS1YbW14ZzZSd0JEZ1ExdVZfSDJUcXppeTlaQndSOExWbVVvc2MtSDJwWDQxNzhFZXpuWEIzamdyX3ZxbThnbzRManZoQkYzSTdsRndtcW1CVnhMeGUyTkVNajdSOE1JUnB4cTYwTDRveVR6Zi16UEhONlAtV2FWUzJJVjVRbnQtcXI2ZEtEX002ZWJ4Nnl3RXh1NFozQVk5dGVDR0s2enZtWlBrYUphcG1lSVhITUZGRFdfY0Nybk1iYVlmdDZxS2VsbU1GMnpXRkl2UnFoa1MtNmx5OUxET2hXMWNfTTZSMTdVNEN4R0llUkdRTU0x?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-02T08:32:27.000Z",
+   "summary": ""
+  },
+  {
+   "id": "822a50309b1e",
+   "title": "Lagos To Seal Shops Over Hidden Charges, Counterfeit Goods",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVFKT3J0VU9mMzJjVGNqVkY0OGxsUWJTeTlzTE1vMlA0SGhpSmJPUmU4bVJPMFo1R2lvdG1yZHFkaG5Eb05qcWEzVXBzdFAtQlIwNXJvUFFEcHdiLVZmTTloWm02UENtaFY4OUlWMkNvMGFTYWtsWFUzckFkaWpVVDVhVEFFMmIx?oc=5",
+   "source": "The Whistler Newspaper",
+   "sourceUrl": "https://thewhistler.ng",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-02T08:23:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "05403f176ede",
+   "title": "السعودية.. الموارد البشرية تتيح إلغاء تأشيرات العمل غير المستخدمة واسترداد الرسوم المدفوعة آليًا",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LM2ZYTzdaRVc0TjdFbGcxeGJ1Z2ZGWkdnSUphbWZyT1gtS1ZlY0xqNlc3UE16Y2J1cWd6RUd6NWYzRmVtaGRwMG1ldUxIaVJSYzg1bHNScnd3cU9wNDEyMExRQThaVlBNZlhGZFo1azNfTmswVUcyaw?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-02T03:57:40.000Z",
+   "summary": ""
+  },
+  {
+   "id": "cf24031893e1",
+   "title": "Kakao Entertainment wins 2 honors at Korea Copyright Protection Awards",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5idnVCTkNpZURuQ08tdWRwUFNpTnRnX1dyOWNOWUtRakxmVmpyOXVDLW5ZZkw2M2dXeGZKdnc3OXJOZHJhTnJ1ajVKTmp1azlVT25sb0NHQjc2SHJydE9vSGNDU3N3WWdFMzQ5cFF5eEZ6MGFJaEJVcmtn0gGOAUFVX3lxTE1iSXBkaWNNV2FES2Jua3hoejhuLVZDajYtQktJbXdIdVc1UlZVbnZIdm5QR0M0eUkxYmhPUnBCWUxQZWttckRqRlk4a3JwU010RzJOVmR1S05haGx6TWh0azMxUnpleVZuZElJdkQ2amF3aXhlU2w0XzhaTVlpT2o5Sm41dV94ZFN1U1k4WHc?oc=5",
+   "source": "Chosunbiz",
+   "sourceUrl": "https://biz.chosun.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-02T01:53:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4efd8442d335",
    "title": "Lagos to sanction shops for non-display of prices, sale of counterfeit goods",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNURJclluV1ROdGtpbUFObjdKQkk3RkFFYnF0RmVFaHRDNldHX3lUNi1FcloyVkh3a3AzYUMxaFRQZGVBdXB5Y0F6RGZtUVMzVFIwbFI3U0owTklkaHBBdU5RMXJXcHEzX2VzcGJWR0ZQQ3FXbDVmRW9mNDRFa3R0TUs0aHVYdXF0Rlp4bWVoQy11dTRIYUlwS05ESHpDcXVyOEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGxSMGZHTjdXNmZxemFHRWloNHBReE9kME81eTJlU1JuVE5QNUVqdmtUbWJVYVdIZXlvWmZQMWlqTDFlQkM0Z3ljYnVZRUdhTmpiNjY3cG9tS2h0U243NG91WlJseTl2blY4a3ByR0RmOE1sc2oteG9EajBtMWZLRlhubEhRZmd2WDFHaERheEM5dE03Q2h5MEJUcWw?oc=5",
    "source": "Punch Newspapers",
    "sourceUrl": "https://punchng.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-01T21:11:15.000Z",
-   "summary": ""
-  },
-  {
-   "id": "353405519418",
-   "title": "وزارة الموارد البشرية والتنمية الاجتماعية توقّع مذكرة تفاهم مع الهيئة العامة للأوقاف",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IQkxIemxNRkxJRGUzQTQwZzR6YlRhLWpjSEJ5T1BCMlNLazhfS1gySE44Nm9oaFVvZHlwLWlaOE54eTE1V3FSeHdzLXZYRnVKWnY4?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "sourceUrl": "https://twaslnews1.twaslnews.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-01T21:02:27.000Z",
+   "date": "2026-12-01T21:25:04.000Z",
    "summary": ""
   },
   {
@@ -99,6 +183,18 @@
    "summary": ""
   },
   {
+   "id": "4456fa3a6a8f",
+   "title": "Incheon Customs Warns of Counterfeit Goods in Year-End Overseas Direct Purchases",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjRqLXBPMEM1RXRuRmhWeDVud3JRZ095Tmp4QUlZZXM3TnpRUHc2M01wSFJDX3ZtOXMyTkhPM0k5SXVQSzVFYnpzTnREY0NkTXduUzVvQVdkQkE4TFRCblAzLWZBVkJIdElsVXlqcnVDQ2ZTWEI1WFlsUjZHWWY5OHAtSXpNaHFsMjdlY3B3?oc=5",
+   "source": "조선일보",
+   "sourceUrl": "https://www.chosun.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-01T18:20:21.000Z",
+   "summary": ""
+  },
+  {
    "id": "d600bdb7b4c3",
    "title": "\"Copyright in China 2026\" exhibition held in Geneva",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55c0tpTzFDdC05S2IyaWlTeV9QZEgyOHdaZEVjdjdscTlKMjRtaGpQNTY5VXJwc0U2ZFUxRVNjWkFCYjhsQUpmZmtOV3NqaUdqaG9VZXROaTJ6NTh0MExPaUpUSXlKNGxteUE5RWJCNHZEeldMSHR3aFRsZmk?oc=5",
@@ -123,18 +219,6 @@
    "summary": ""
   },
   {
-   "id": "eb581fe8527b",
-   "title": "Amman Hosts 2nd Arab Intellectual Property Day Conference",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR0FCbUpYNi1kdXotZFZxNEUydmVYQjh6VnFkQzdfMXV2bUt3ODJGbFp6V0laLWMxMnVQaFc5am9rZW9kcmM1ZUZaMUFhemFWcmtyTzhMR01lekZzWVVaWGNwZ0JlSExuRGJTS0RFdFhBZlRRMUNIVTNka0o0NklLSGFyZmxMR3Z0UGUtTnpRaw?oc=5",
-   "source": "وكالة الانباء الاردنية",
-   "sourceUrl": "https://petra.gov.jo",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-01T14:47:48.000Z",
-   "summary": ""
-  },
-  {
    "id": "d82c8dfa1c98",
    "title": "PrimeLending sues CrossCountry for trademark infringement",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnY2QUVwVmhGcmU0Q3BwRTYtZ0xCaV8ybllfakk4bjFrajNmWGVlYVE2a1g2MHdUVUJmLTVsSDA4dWY3dEdSdmY4VE41dEFOV0hhcGhoN0VpNTlUM25yd0hQdnljWV9hTWEtQkNMOFpSbTZ1T2dOR0ZxNGFHT1dkMlBqX3BHVDRtV2lETkg1X0g3ajk0UU53cGZOQV9uMktM?oc=5",
@@ -147,15 +231,15 @@
    "summary": ""
   },
   {
-   "id": "b74e4e1ff1b3",
-   "title": "\"Copyright in China 2026\" exhibition opens in Geneva",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xRkZrS3YtNHM1WDg3UWVUZ3J1ZERYNk9aVklzS0VFT0p5LW03eTJxMl9jVGdXT0tmS194bklNZHRrY1hOSmNoMG5PemhoNWREa1NGOEJvdmNnS1hlUzc4T2JBaEc?oc=5",
-   "source": "People's Daily Online",
-   "sourceUrl": "https://en.people.cn",
+   "id": "32cb92a5a2ab",
+   "title": "Strengthening international cooperation in copyright enforcement in the digital environment.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWs2eVI0S1p2d1ZPNmpQX09zcExfTWQxUjRseUxRVl9SV0pmUnlsSGFFVmMzbGhzbUdhUFBWVzZEUVFwanUyRW13ZnVyUVl1Z0lnUlk1dzExVV9YSl9wOTdBcXA2djhaMldGYVRUc2dleXNpYkV6WElvMW5FVHloWnQwQUI3eWozWF9yQUtadWVNNzFKZUt3OGFudGtLVkxTV1E?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-01T07:26:00.000Z",
+   "date": "2026-12-01T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -183,18 +267,6 @@
    "summary": ""
   },
   {
-   "id": "059f12f6d630",
-   "title": "SWITZERLAND-GENEVA-WIPO-COPYRIGHT IN CHINA 2026-EXHIBITION",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzRpMGZfaUNuR19JTzJQRVBCQV82UU9SNjdOUHpoSFB5dzhaY0RFVEJFU1U4bElSNTdmZWozQTdxM1BhZUhuUmJ0X0ljVUtnWDBLa1RpbDZRNmlqWWtJMkJYSXdQODA3S3FkSWNEZmhUektBc1QzMmtiR2RXVUJSMlBZYnNzQnpvRElkZ29WWkRyYkRqSmR2VjV1cHFQV28?oc=5",
-   "source": "www.irishsun.com",
-   "sourceUrl": "https://www.irishsun.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-01T01:41:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "76df403698a9",
    "title": "Supreme People’s Procuratorate Reports on Intellectual Property Prosecution Work",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmpfaGhCUEtqM1ZaLS1EeEhzLXN5OUtCRy1YWnBsYWk1V0ZSM3daXy1uMllhek04czhoT1d1czhlc25pWkxJTFk1NXJkd1VKWkhDbmM2YjhNYzQ3c3dRSHFrWGRMWk53b1RqUUhIdUM0N3UyOGRhajBranVkRFdINmJVOVhMWk9NalFrYTVxSVlvbHN5eklKVnZfb3pzSGk2NFh1aEZGU2JHdjJHNFHSAbMBQVVfeXFMTVpnNGJPbVcyZUxNdTYxNUtsTnlFeE4tNEhZZEl0bV9NTDlTMXUxdWwtcmYxUkRnX05aRGh5QXZVdEJmaDd2aXBhdFQyQWZKX0hDWmtycENNMC1pcFNMUmtHSTl3UVhxWG56SDBIaWJuaE50Q3ZPazhCcVFDdW8yeFVaMWd0ejdKMUtHSFRpWkRJb2pTX3NqNWxkMGVTcjVfRGdEWC1BSEc0eWZia0ZTUjJ0Zms?oc=5",
@@ -204,6 +276,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-01T01:00:51.000Z",
+   "summary": ""
+  },
+  {
+   "id": "36472ffbbf7f",
+   "title": "Coachella sues Walmart claiming copyright infringement",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3pxdjlISlNYSVV5Um81cFZTTEE1T2pVUUJrb3paMEQtNDNqV1E2bWM1aGpzUDNkc25OTldISXh6eFhRMjQ1LU5LQk1oUC1tRjQ1TmJ6ZkRtUUZ1M1o5UHRwQVdabnp4Yzh5VU1ISDNxS0lybnI4X3JESFBJV1B0cjNTTDFVR1I1SlAwaXRISmhmX0JM?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "sourceUrl": "https://www.arkansasonline.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-01T00:00:00.000Z",
    "summary": ""
   },
   {
@@ -219,27 +303,27 @@
    "summary": ""
   },
   {
-   "id": "881cadd47051",
-   "title": "National Stakeholders Workshop - WIPO",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOXdHdFgzeUQ4bFFINWJlR0ZSQVRGVE9hTHA5ZVlnek8zSVEybW11V3B4MktVWG9mWlhHU2Y0cXBLczlPOTY2SXl1N3E3TnE3UXdmTXd2NjlwU0Q1LXhMZGtaTGx6WGUzdTUxZk5Zek5xUzlVM0k5WGNVTVNMUXB0RmZNWER4OWU5Q2JqRExKTQ?oc=5",
-   "source": "Inventa",
-   "sourceUrl": "https://inventa.com",
+   "id": "421a42671f86",
+   "title": "Coachella Sues Walmart Over Nearly a Decade of Alleged Trademark Infringement",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXSm5xNUNZbDgzS0MtZ2d5eHpPZndCU2ZfMnpxVF8xQkxLb0x3MUZHdzB3emFqckljMHBSUlJOaFo1NlVBdnh0TjVCSW51cThJUmNrWVN1aVlXUHV4NTg5ek9GSVhZalJfal95UFBrclc0X2Z5NUdwdHp5Zw?oc=5",
+   "source": "TicketNews",
+   "sourceUrl": "https://www.ticketnews.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T15:22:56.000Z",
+   "date": "2026-11-30T19:46:20.000Z",
    "summary": ""
   },
   {
-   "id": "da6e19308e98",
-   "title": "Revenue seize six weapons and over €743k worth of drugs & counterfeit goods",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnZjTng3SDgwV0FycTRrNWdOTEZudDhiRG8xVnlZaE1QajVyX1J4bjc0aENhc3JUM2hQN3RwaElwQXN0VUxnWU43X3lleUxnZ1p2QmVTZ2VqSXBmQ18zWWZMRUdvXzMyVXI1UWJ1MTJ2WnZqRXYtX3phZjcxQXB0ekZTTTBBclVXa0o1SWI5alo?oc=5",
-   "source": "The Irish Sun",
-   "sourceUrl": "https://www.thesun.ie",
+   "id": "ba7e56cd88a7",
+   "title": "Same Globe, New Script: Madras High Court Holds That A Vernacular Look-Alike Cannot Escape Trademark Infringement",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObVRxNHdYZlRqNWlvWWxTOUZ3WXI2OTcxQWJyLVNwZ2hvQ2ZmSDVWVjhUckVvUk1sS01MZ2hielI1ZG1qUlFKSG95aEpoYnhCejg1SkVGcm0yelplcGd2dnM4N2loaXRJaUZ2Q0VmZTBiekdxcXpfSVVKbzNOa0V6UFExSThZUGR3MnA2MW5zZmNjdGZVNVd3bGVpellsSVExOWFkSE5VMTZySUhyMEFkMHBGVlB6ZXh0Nlh6TFJKYndOSWxhR2t0a3RxaU5icnB4Nk9MaWNxVmZITEhCTzJFTVhHcHdueC14VHNUajlFTUFTTjNqaWJud20yaHdUZWh6U2Z3UkVHbjM?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T14:02:49.000Z",
+   "date": "2026-11-30T15:23:23.000Z",
    "summary": ""
   },
   {
@@ -252,18 +336,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-11-30T13:35:38.000Z",
-   "summary": ""
-  },
-  {
-   "id": "1a173670ea99",
-   "title": "The Guide to Copyright 2027 - AI-assisted software and copyright registration in China",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUItN3E5ZmpteFo1RFVOb3A1TmxQVGttNWhNcjVDSUdMX2N2QWdEX3NZWnp1N3dzMlFqNm1FQ05zNG5TdmxkbmZjcVBLOWRJcUE4TktJNndrT0I0ZmJfOGRpYzNuRlc3dFgyMEF0a2Y5V2F0TzRrR3BRWTVtY3dzTi02V3J1R3RRc04zeUNWT1FLUHBGSkp4aW9CdTd4Tl9QbmxtemxTTVZUamg3aGNBNFVsVzYwclc0MFV1TFpB?oc=5",
-   "source": "IAM Patent",
-   "sourceUrl": "https://www.iam-media.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T12:17:30.000Z",
    "summary": ""
   },
   {
@@ -291,63 +363,39 @@
    "summary": ""
   },
   {
-   "id": "1704b02e629e",
-   "title": "Romania: copyright system offers robust EU-aligned framework for protection of creative works",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQajlyQTJwel9DaURwdWZqQlEzQWIydi1Jc0JrTXY1bTh3ZzNJTzZ1Q05qTHBNWDdvc3NNbVNEbURxWkhDTlhKRTlKTGJfSnlLSGJNa0tJTkRsWEF6ektKNXljZVo0T09zVTJTekVrNlZGRmY2bzhjWGZ2aDNyQ0VuMlJ2WjNfbUVjWGp0YTJXcWtHVm9mZldMZjNESlU3eXg5UGlyT2hQYjJac0JlQnFjbzZzV1ptY3BNTERzUnRnSWxoYmpUVmJ5eTd4SXJ3R0JLczd1OFlTYV9ZQTNtWUZjU29TdHE0TlhR?oc=5",
-   "source": "IAM Media",
-   "sourceUrl": "https://www.iam-media.com",
+   "id": "f896e976cd13",
+   "title": "Use Of School's Registered Motto As Motivational Slogan Not Trademark Infringement: Delhi High Court",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd20zNm5LRE1GQTRjZzFpSlFwV0Rfd2w3dEhTcTZsbE1qWmdpelNMSWY2S3B4dE9lYnJEa25ULUJDbm55VzZ3emJ5ZWU4YWVKazhlYmMyQ1lzWUtTdzA5elV3VzFuUmtuRW5WZVdWb1cxMmFIRTNpb1F4Qnljdy1lTzVDY0c2U1Y4UkRZRDVYcUlOQk12M1RxNElWNVNNd2ZDcUowZGcwWDZnQXJ4aUFXWmxSalFkNUl5VmoyLVVTa2F1NFpJVVFmbVNhczRLOWZPZ0ZlNWduY0p2QdIB3wFBVV95cUxQX09oWEN4MVNDY3d0ZzlvY2JrTmJaSGhENnQ1MkpaYXY4ZWRlVlhZSEp0X1VxbWhGaTUtcHpiVHdqclZFR0NDa24xVmw5Zi1EMi13VkFjbXdXajJubi1TZ0NpdHZWMEVnVGpvYXJfekhQQUN1R0pCSHc0blRRclI4MHJrcEk2U0xzLVdUeTAwSmhERzJfSmJvZXNHLXh5U0dSbkZtdGtvYlRtV3VjY2Rad21iaVNWc2dldVBwcGd2UG9iZGJSZTJpSmhhQ3poLVRJaVVJd0dKb09QREExYl9n?oc=5",
+   "source": "LiveLawBiz",
+   "sourceUrl": "https://www.livelawbiz.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T11:03:32.000Z",
+   "date": "2026-11-30T10:48:50.000Z",
    "summary": ""
   },
   {
-   "id": "6b486578903e",
-   "title": "Tongji University, WIPO renew joint IP law master's program",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdnNMejVSbXlxS28xY3VtR3hlQXFWQm1IVlhwV2RCTm8wdjFMdXRNb0dfbUloMXlpR19NTTVrbS1scGZoYll1Znh3RF9tRmFmT2RmVG5NMUc4d3lCRHRHZWU0SmJaeXVhZnhrV3lEcTNKSy1jUXRWRU9MZ1JZQQ?oc=5",
-   "source": "China Daily",
-   "sourceUrl": "https://www.chinadaily.com.cn",
+   "id": "5e1b35b5a46e",
+   "title": "South Africa strengthens intellectual property and technology transfer expertise through 17th WIPO Advanced Summer School",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQVF4WmdJck1HN3pLMXhMVExuTlhiRG1BalQ3S3dXODJldFdDeE1JMFNsVWZXbm5meWhWQmhSUWlvWXdmOGpwMHFZWHJLRDZZZmdkRmtQR2xyaHlJZzVuaXFOQzd6aTVIZ2E4OFdOeklLMUpYTFNpZDhpX29JS1lNbWpfMEEtSDRsNV9mM3FXaHBpRlJ5Y2JDXzRjZFdSNUtmUDhsdXFxb0NybGRZaEdiaEFSZE0tbkMwMWZyT0dwMXRIQkZHc0tUZlhOYUJwdVktZTNyRGpRajFGMEpEMF9ISkdWZVN3M1hsZ1FETW5POEVqUQ?oc=5",
+   "source": "Tech Review Africa",
+   "sourceUrl": "https://techreviewafrica.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T06:54:42.000Z",
+   "date": "2026-11-30T10:15:14.000Z",
    "summary": ""
   },
   {
-   "id": "66e2f2759793",
-   "title": "WIPO adopts Korea-led standard for intellectual property name data",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW5pYUpCd2RZTk55UUZ0akdtMWdtN1RMalE2LUFFZXBnZkg4MFhCWXFhS0ZTMmlIb2hFNGRXWFJEWlNWVDVFM3QtU05tTFo4VjhNMENYZF96b04zaFZCSlhjYm5MX29XdHlnQmdZdl9Na1FlWEp3UzM0NTFQS3Y0NtIBlAFBVV95cUxPMmp2WTdSc2N5ejFQRDZ6UDZYdC1jRUxZV1VzU0s5bzBfRXhzMUJidmU2TlhKbzFZdTlaUWFaWVR2V0RjckY2bDU2dktha0ZGWTk5c0VFMXBIRVNYbHBMTW9tZUZEVHRrVjJUcEtpZ3llN2RTWTVaVjZIMDNBWFEtTnRaeGtEOURHWUU3dWZYRWU5anN0?oc=5",
-   "source": "Chosunbiz",
-   "sourceUrl": "https://biz.chosun.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T00:24:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "d86c9c3b7fea",
-   "title": "Morocco seeks WIPO support over Algeria’s UNESCO bid to register Zellij craft",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkwtaW42dW5JX0RRV0hxZkJFM0JCQnBDTGJEYXpfcG9QQmExNW1XMnlzNUF2clEtaWJoNjZPZHJmV0hXeU1lSElaeGxEYTdGQ3N1UXdvaGczTVpjclRWSW5heEpWeWhRTGJuU1djRFpVbWJ4S1ZFZHNsWTBKYnFxemtDUGlmaW1WaVRxUEp5cUtWaVJVSWxUai13NVJFZk5sY3FsOXFTNE91QWJtRUlnbnN3?oc=5",
-   "source": "HESPRESS English - Morocco News",
-   "sourceUrl": "https://en.hespress.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-29T14:19:45.000Z",
-   "summary": ""
-  },
-  {
-   "id": "441357e8657f",
-   "title": "Deputy Prime Minister Pham Gia Tuc: Combating counterfeit goods must be substantive, without allowing cover-ups or complicity in violations.",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRUw5RlpyVGctaGRrbm51c0lPZkRteHdLZjNIUWlSWmR1TlE4dWpBcnloWklBOG1panZWcEpyQ0JOLWdCV2VuM1hTWWs2Q1Q5bWtCSmpfdGVaSzI0cmplNnBwZ0QzMFlvOEQ2NnB1SjdQaGNzOVY5akpvQzRTVm03RFZaQ2pNdENLQXB5MFZSS2RySzgybm5CbXNnallPQkN3NzNfVEZKRGVueUJSYkwyS3VRR1NzUlAwM3oxNndpRkRleTlLQmsyakNoNk0?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-29T11:33:37.000Z",
+   "id": "e3685fdce91f",
+   "title": "السعودية.. الموارد البشرية تتيح للمواطنين والمقيمين الإبلاغ عن مخالفات نظام العمل مجانًا",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iTHZJaXNXanpQNGc0aWJfS1lUN0R0WFA5SGxCU0ZadFNLRGhrc3NWZmtNbm94cVFNYk5TN3lYX1hsOTd1YVlVbG4xeEZ0aHFlNnhva2tBLVB3OVNXMzd3NU1jYmlLaUJoaEUteTVrSDd5XzEzakhZR184bXRjUQ?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-29T16:09:42.000Z",
    "summary": ""
   },
   {
@@ -387,63 +435,27 @@
    "summary": ""
   },
   {
-   "id": "75d031b25dab",
-   "title": "Digital Piracy: Copyright Commission Seeks Stronger Enforcement Capacity",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzJXNjlMbld6T05HM2thd1VZbjIzajVJNkR2VU4wN2dHUXZkaEhYMTBkVUQ2RGNaOWx1ei1iTTZKOUlma3dqVkplNDJHNm0yNTJYampqcC1NUGJXcks2SU94RXhrb3pmcG5raVFHck1GbS03eHNveXBiRWE3bUFmOHYzWHp5MzhWOGs4UzF6OEE2S0hVczVXbWRn?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "sourceUrl": "https://leadership.ng",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-28T20:11:21.000Z",
+   "id": "fc7699cd5ab8",
+   "title": "بريطانيا توقف بعض خدمات وزارة العمل والمعاشات مؤقتا إثر حادث سيبراني",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPNHEyclZDU2pFS09ib2hVZTlucU9XSmphNXhHT2N1V1Y2SWZMaTNabjgycVM5YnJDREY4ZllSOVkzeU1iTXUwNC1tUUNiSHNEdDcwZjFJalZ0Smd5bGJ6SGpja1VNYURCZUNwZUk3RnBtMjljLXFsMkxUUzNaZnJ4OVJscF8xZTZKTXlOWW9Rc3kxLVlJcGlDVGw3T21sQV9UYzA0cTc5WUh5aHlPQmFYNjcxNTRONTRfLUdiTjN4UXhUc05zTW9vX3BhU191MjllN1FXb1hRQW5CSEZEZ1RTX2tkWHJlN1RTalBXMWtyVU1ZSXpBNXp3WmFzZ1ZUZEhzZV9sZWkySm9wUm5HUDNoaVY3Z1pETW5fMU92Zzd4eTZiRUQxUzdVSlJXZHFmRWZmLTFBT2FVc2JTVE51ODlWaTBRZHIyQ3Nzcm5YZ2x3?oc=5",
+   "source": "إقرأ نيوز",
+   "sourceUrl": "https://www.iqraa.news",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-27T15:34:05.000Z",
    "summary": ""
   },
   {
-   "id": "f7b136cdaaab",
-   "title": "بريطانيا تؤكد تعرض وزارة العمل والمعاشات لهجوم إلكتروني متعمد",
-   "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOTEwzdHdHSzRXNHVkRVRUNkd4OHlQcXhqZ3dyTHFad1Z2NUx5eFU0b2hRSTZzUENoVU5vSy1UN2dxaU9HcU9QejhKeHpycFd4ZjJzUzc2cjBHQlpKcXNJcm9oQnlxRGVGODRBMXdRLWdhbktfVzk0enlCejk0UjhMelJvUnFMZ1djQUVLWkxmQ2lJUUlOcTlnUkI1REJZRWhZWDVhakw4T0tvNVJjMzdqeDUxMGpnUUNoY0l5OGRyVE1OY0pXal9kLVJTVkFJV2l2a0J4M3dYMTI1bFgzcUsxTDZkVkdsR0FXdE1aVUlKTGg4aFk2dWRDTy1WMkhHWFdWVVJta21RUFZtSmpBVkJMWU9MeTJDc0NQVWljb29LTUh0bVdXeW1jLVlfSTVjVVg2NGtULXdYcXliREY0WjlhRklHa21RMmU5bDJSR3FubVpCSHd4S3R2eWRSSE1UOE5La0JDYmFSS0J3MWYxZElsWjNfNG5UYnJ0VmN2NTlNY0wyanh0MWFtYS1mQlljN2ZWcjhQU1VreFFnczdtdkwwTkVMcVJubndZYVJVZ1JjUmRpR1QyYlNfVzhwTlRMQlVHUTY2TUdkaFFSaG9lck9acjhGYVF0eU1ndnY4T2Fkd3dGekZfWm5GMUJQOFU3U1BqUmdVWVlCSGZjRTRjejhBYTlBN2JtZDVmT1EtakZtMGNheUNqd2FpeDhRMNIBmwRBVV95cUxOTEwzdHdHSzRXNHVkRVRUNkd4OHlQcXhqZ3dyTHFad1Z2NUx5eFU0b2hRSTZzUENoVU5vSy1UN2dxaU9HcU9QejhKeHpycFd4ZjJzUzc2cjBHQlpKcXNJcm9oQnlxRGVGODRBMXdRLWdhbktfVzk0enlCejk0UjhMelJvUnFMZ1djQUVLWkxmQ2lJUUlOcTlnUkI1REJZRWhZWDVhakw4T0tvNVJjMzdqeDUxMGpnUUNoY0l5OGRyVE1OY0pXal9kLVJTVkFJV2l2a0J4M3dYMTI1bFgzcUsxTDZkVkdsR0FXdE1aVUlKTGg4aFk2dWRDTy1WMkhHWFdWVVJta21RUFZtSmpBVkJMWU9MeTJDc0NQVWljb29LTUh0bVdXeW1jLVlfSTVjVVg2NGtULXdYcXliREY0WjlhRklHa21RMmU5bDJSR3FubVpCSHd4S3R2eWRSSE1UOE5La0JDYmFSS0J3MWYxZElsWjNfNG5UYnJ0VmN2NTlNY0wyanh0MWFtYS1mQlljN2ZWcjhQU1VreFFnczdtdkwwTkVMcVJubndZYVJVZ1JjUmRpR1QyYlNfVzhwTlRMQlVHUTY2TUdkaFFSaG9lck9acjhGYVF0eU1ndnY4T2Fkd3dGekZfWm5GMUJQOFU3U1BqUmdVWVlCSGZjRTRjejhBYTlBN2JtZDVmT1EtakZtMGNheUNqd2FpeDhRMA?oc=5",
+   "id": "605e4b5e867a",
+   "title": "بعد تعرضها لهجوم إلكتروني.. وزارة العمل البريطانية تعطل بعض خدماتها",
+   "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQSXlBOWxHdnJZS0xOanFCVDhwdkQyQ0VlZ0dsSjgzSlEyaTVBb3JDMGwzcXA1NklpWFFPUmV3STh4Ny0weU9fN3hWbFpwdnF6ank5SEJ2eDhwb1I2NE9YSXg3LXJIb3FRYXBYdkRSc0NnbWRUdmhBdXhreU5zeFUxQjZacS1GejZYSXd2cHpFVkZ0VEpyM3FLR05DdHlHTk9obHp4NlRFWmZDM0JUV0EtMG5SZGo2blVDdlgtSGxmTm5CTFNvRE9EWHhqeWRlbDlQMTRsVzZ5TjhJQVBDT09ud2cxempSQUkzZGE4T2FOZFdxdnFSODhsaFdqLXl0VVpraXNUUDlBYm1QRnUtYVBNcmJaTmJZZEU0YmJvXzE2alNNRTNvcWd1UW1hM3lRLUVKajNvc2E4V1NfczFfZzFrZEJxdEY0QkVCcU0wMEUwcFBDMUVBeHJ1UW9HeVF6dHNFcGNHbkRiZGZRam05cGpQQ29yWFZSdGZTV29FQ0RTUEdsSXRGcjBkdUZBM21kb3hqak1GbXR3ZmRzNlVFZ2hoODZ4cFY1SFA2eXdGRzMyelJXRUtPeDk0bE5ZbWVQS2RxanQyNXE1SlFPR0t2MHRIUjVmSTg0X1B6VzdFcmNQdm9PYXJkMlFkM0ZaYU1oU2ZvaDJtWjNFRi0xUHVzWDloMXZ5cW1sUjdPZGpkVjZNNllNbWlUdldac3oxXzJ4b2R0Rm5YN3V1ZWLSAa4EQVVfeXFMTzgtY0tVeEdtSnFZODduXzRza3h1WVhXWFl0ekN2Q3lRZ2xBbVAzSWtzZWE2ZUZUZUtKVkp6eUFVbXFUeVRGRThpS05uVUlIZGhVOC1VZ01JZXBoTUFKUkI5Tk5fY2RXaTBYcnh0cU94Z0swZVBXbzZIbzI3NXNQM25SOFV1SGNwZHBjUW1idHhjME9HNGxmZWRkOENGQjczbzh3TVZpc0Q3WmtNalplWUxPRUhnaG9hbWNSaFlTUkJwN1prazBVRmJqc2ljMWp1S01wNUZkQm5zNUtnTGtKLWs1TldjOEloaFpzLXdpTnE0Sk5qTFozQlEyazlFOEFOb3ltYk91MkJSeEpVM2NteGVwYzc4UDZfbWhfeVBhcVNVTUFiMURRdTF0Umc2X1JMY2lmMGl4WnNlMlNldVBGMmU4VUtHdG9jUnNsX0hDRW45bFVrYnJxU2YwdlhNSmhaZGE5eDJWTDVhdnRaREhJTUhvdDFhelpfckZDUjdfZGFMSWpHTjdHbTZvcmVpeW1BMlJFclRsclZrX2lrbWY4aWpwakJZZnZ6YzNqRFRmQ1FqeU1EdHJaZDQ4M3Fpd0t4WlNaQnNSRzVSRUd4VzNKMnJYRmpHM09XSnpPc25USkltQjhoMWotSkxOWHFSYV93R2kzTHFJSFdmeGxjSmZVSmxHZEZoTmVUX3dmeEplakh1ekx2dlVNeXlsN2dSNnNyalkzekhNcXFwTHdBZm5n?oc=5",
    "source": "العربية",
    "sourceUrl": "https://www.alarabiya.net",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-28T20:02:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f2eb07dd25e0",
-   "title": "هجوم إلكتروني على وزارة العمل البريطانية يتسبب بتعطل الخدمات",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIXzQ2azYwTTd0b3A0Q0JCVy1ZM1ZscWdSVmtfeVhRTm9UZVQ3azFJZkY3dl8wWTJNSi02VmlocjVzdHVkeGVfbFBFZXFJTWwtQ0ZDM2xkb2kwTU05ZWlKTG1VTDFVN1VqeXdpRV9XSFdiV29wN0NoT3NEYw?oc=5",
-   "source": "أخبار السعودية | saudi news",
-   "sourceUrl": "https://news50.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-28T12:08:08.000Z",
-   "summary": ""
-  },
-  {
-   "id": "89c4197141b3",
-   "title": "New Grassley-Backed Law Aims to Keep Counterfeit Goods Out of Holiday Shopping",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTFsSmhidHhUNTB2MmNxOTdMOUs4dk15Yi1WX1d2YnlRTnNIY28zOFd0N3lVYllVNnlkaEQ0X0pKSkhoTFhpcE1HendVZEhlYkh0c1AzRWlmWHBHbnc2UHBtV0NlcXdMQ29NbUtqUW5lWXpLY1VaYjhINm9STW5fdl9BMHZ1YmQxN3paWWZzYTZ2cThnWmV3ZF94dXpwYWsyRjNidUIyN2ttZw?oc=5",
-   "source": "KIWA Radio",
-   "sourceUrl": "https://kiwaradio.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-28T09:54:49.000Z",
-   "summary": ""
-  },
-  {
-   "id": "6d55e0303e93",
-   "title": "تأجيل الرسوم السنوية لطلبات براءات الاختراع في السعودية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UlphRUduOUdoZHZNbUVOSWdNaWVlZWs1WnVNRjE3QXYtdmRra0dlV1RVWW1XVmRMUkx4eFlzM2NMMWtsRFJfRjE1RXBaWFRxQ3RR?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "sourceUrl": "https://twaslnews1.twaslnews.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-27T17:23:03.000Z",
+   "date": "2026-11-27T12:15:00.000Z",
    "summary": ""
   },
   {
@@ -483,15 +495,27 @@
    "summary": ""
   },
   {
-   "id": "31b787db3e96",
-   "title": "وزارة الموارد البشرية والتنمية الاجتماعية بالشراكة مع الهيئة السعودية للمراجعين والمحاسبين تعلن توطين (17) مهنة مالية بنسبة 50%",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vb3A4MEJOdXRWbVg1UWRsaHNlS1pFbzE3YmVabTdJTG1QeFpiNkE0aFAzd2FiRF9TUEVyNmFpVlp1VHUyQU1LWjhVUjdCTHM?oc=5",
-   "source": "صحيفة مكة الإلكترونية",
-   "sourceUrl": "https://www.makkahnews.sa",
+   "id": "b0861f0a4fc1",
+   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُحدِّث الضوابط التنظيمية لمراكز ضيافة الأطفال الأهلية",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pQm5Ldk5ZQXI0QmRkNzdId3BMbnVDcWVRRmV2Q3RIYnM4VUFaZWZXTGRqU1ZHejFsTldv?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-22T13:23:19.000Z",
+   "date": "2026-11-23T08:06:39.000Z",
+   "summary": ""
+  },
+  {
+   "id": "d2900cd7e86d",
+   "title": "«الموارد البشرية» تقر توطين 17 مهنة مالية في القطاع الخاص بنسبة 50%",
+   "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxNOHl6R2VsNlpZeW10aUxuMmpVRS1YUUQtekNNVG5mM1ZzWnJSbmZ2SFZQdk9wbS05S1VLMk5QZmVGUG1vaUtRTjJOUEV4dWZuY3B6U182RGVDanRsY3VVeE9EZzdwV2JycDREczdyT3EyOHQxalZiRXJvOEljcUZ0T1NXQnZCZmFPRXdLcFRaUFlvN1NNajdZTUFKNjV4MnBXMnRMQWh4bTZ4bHU5dmZDZTRocHR6LU9vZllDRzJMaXYxLWFZTEY1WGJLUHFZWXYtSE1iT1B5MlF4NWxjQmZ6MTRvOTA3ZVVqZ2JabF8weFY1UlhQblI1UHRyQXV5RmdvMk9acmtZX2xBenQxbjc2cTZ4NUJWSjktLUhYcVAzN3hLeGJJQ2R6Qk9RUXduT0FwLXhvTm00OFNaVjZhMTJzdzZ5a0xwd1UteVJBQ1hjM0VDR1prSVNncU92c0d6VC1VYTVDalY4c3B5MFRSSFNRN0VyYm5YQkhrdHdWcHZWMndxQmYxeXdCUHRjeklGNVVGdGQ0ZDFLWml5Tl8xbjY0NGx1LWtjU1RzNVY5VXJvLXlMa0wzOEt5ZUEwcmM2UDBtWUdBcnIyZXVOT1NUSWFydDRtMk93Q3NPd3VBUHlfYjhtcTFMc2FNR3RoNU9IMW5VNENTeFpfZEtWUWxpY250Z1dDZ3RFaVJKV1BERWN2ZF9ka0haRFI2OFFlQVEtbXJ5T0J4MWZhV3NwalVmRWo0NWFVSWxWY3J0ODY4Z3BMVGQ5QzZWOF9zeG5fZ1Zjc0JyMmxyVUo1dmJlY2I5ekFlcl9VQWZ4T2NxMlVOOFhLUmlpZUpnNUFEbEt30gFTQVVfeXFMUEJ6QTZnaXY3aDBzV0hDQm9nSjJpMHV4MXg4bDJIMzJSYXRBMzRUSGFkVzZWanpLVXJ0eGpETzBoMjdyaVVqOHJlZHFsV1dXWWxNZkk?oc=5",
+   "source": "alyaum",
+   "sourceUrl": "https://www.alyaum.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-22T10:54:00.000Z",
    "summary": ""
   },
   {
@@ -507,11 +531,11 @@
    "summary": ""
   },
   {
-   "id": "8f670c785c1e",
+   "id": "05de0895ba9e",
    "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تتجاوز مستهدفاتها في التنمية وتمكين المستفيدين",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Ic2h3RFJPeDBKZktSTllfeGhqNUN0SmFaQUxGMHd4c19KMEwxSzBzT2t4a1dLRGVQTGFLMmhtRThWOEZnN1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE12ck1xdjJqOEJrcHFQSTQ2YTl1VXNscm80dUdiUnBOdWVzUVE2d3QtLXBqblBpMTg3NzZRYTBKRng?oc=5",
    "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
+   "sourceUrl": "https://spa.gov.sa",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
@@ -519,39 +543,27 @@
    "summary": ""
   },
   {
-   "id": "8d2adf908244",
-   "title": "إحالة وافد للنيابة العامة بعد ضبطه في مركز مساج بالمدينة المنورة لممارسة أفعال منافية للآداب",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pTUYtaGsyNlh3T2JJbHptUjJmVXh3WVVuVjdyNlBWSUxIci1yelF3T09vUTdzZzIzNXJUVFV3SUEwbm1ZM0JTdXpDWkVYdGdI?oc=5",
-   "source": "https://alsaudi.news/",
-   "sourceUrl": "https://alsaudi.news",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-11-19T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "1af3b1a14e5b",
-   "title": "عام / وزارة الموارد البشرية بالشراكة مع وزارة الرياضة تعلن دخول قرار توطين المهن في المراكز والصالات الرياضية حيز التنفيذ",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VMXlueFhnaU9KUjRRaW5oMTBkTnBfcmVaemowRjR0djFpWWFacVpzZEVhNW9IdjNmWFowbzRocmRSekRXeWc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
+   "id": "ff6b737883d6",
+   "title": "السعودية.. الموارد البشرية توضح شروط العمل المؤقت عبر أجير وإعارة العمالة بين المنشآت",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLThMQUx5bm9Qc3ZjdXZwMjV4a0FuR0RZcWtIb2FyX3N3WGlkeFBLMjFCLTBIX2d4RzlNa0FJN01qUkFLdEpnTGlGbV9EbXExYkotWTJ2Zk0tUGV4QVo2VnZQSVBuZ05aZW5xbHl6X1lxSDRRUm1pbnk0cw?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-18T08:00:00.000Z",
+   "date": "2026-11-21T13:46:01.000Z",
    "summary": ""
   },
   {
-   "id": "2998adc0be46",
-   "title": "الملكية الفكرية تطلق تقرير الأصول غير الملموسة في المملكة لعام 2025م",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EUEhKcEFwem1sci1Qd0Z2QkZsR25PaUJXZ01KbFJhNDFySXJzaXJCeUJUT05BUnBKdko1ZHkwdWlVM3UyOG1na3huOVBZREM1RXhpR9IBWEFVX3lxTFBHS3cySXJYR2FwYVdkU2s2N3g0TEU1SnZjSE5ncWstVUdVLUU0UnBOcy1zSXNzYWd3QVNrcmMycGF1azNuUVpIbUZtbG9aTEpfMzByUXpVZDA?oc=5",
-   "source": "جريدة الوطن السعودية",
-   "sourceUrl": "https://www.alwatan.com.sa",
+   "id": "05284b84d120",
+   "title": "السعودية.. الموارد البشرية توضح شروط إصدار وتجديد رخص العمل للوافدين عبر قوى والرسوم المطلوبة",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jd3RISFB1ekNpOFZLeEhoZTVYMUZjd1NOTjV2UC1fUkhZSDFpWHc2NV9zZVF3Y1ZFM0J0c1JmQ0h4Nk13Y3JZcnVpdHB2YUhVRktXb1haVk5lUHNLN25feW16TnAyWndiNmg5dFM5eHppRFJrSDRQag?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
    "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-17T11:07:00.000Z",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-20T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -588,18 +600,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-11-12T08:39:27.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f4f8ccdee731",
-   "title": "«ملكية فكرية» سعودية تتجاوز تحديات زراعة الأسنان.. اختراع آل تومان ومنار العمري",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GR1lkdXZtUklPYVhJUDhVZnVqci1uaWFVWE5wV3NNUHAxNWdRdWZVTElsc1JpYUJYdjNmVmZRWDFtOU4wSS1UT0RnNDVvdENicktCTdIBVEFVX3lxTE5CeHRaMDFVOFhNal90OThYa2tmME5NbTFPQlZjRlpGT1llOENTUWJicWpwS1VVN1cyMEdBMFlSRzJPc1ZJOVJJN3c0Y3lYOXN6NmtUVg?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-11T08:00:00.000Z",
    "summary": ""
   },
   {
