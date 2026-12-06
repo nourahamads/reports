@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:26:19.149Z",
+ "updated": "2026-12-06T20:27:12.500Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,47 +9,107 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 70,
+   "fetched": 69,
    "kept": 9
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "kept": 0
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 67,
-   "kept": 54
+   "fetched": 71,
+   "kept": 55
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
-   "fetched": 84,
-   "kept": 20
+   "fetched": 82,
+   "kept": 19
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 90,
-   "kept": 66
+   "fetched": 88,
+   "kept": 62
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 59,
+   "fetched": 60,
    "kept": 6
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 63,
+   "fetched": 65,
    "kept": 14
   }
  ],
  "items": [
+  {
+   "id": "be7cb643d952",
+   "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM1pUR0cwbVZmVFQtTFdjb1dObnBZSWxEdFlhbDJaRzFkOHpNM3dtcEpTcUl0NUNuVUhsbXJOMXZQMEJFVGdiLXdWMlZFTVB6X1pJVlNEQVk4R2pNejdwMkdiVjM4YzZ3MGZjVFR2TXRxVW93UzdrOFRScXJ6YWg2blltYl8?oc=5",
+   "source": "Opportunities For Africans",
+   "sourceUrl": "https://www.opportunitiesforafricans.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-06T17:01:49.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7b0de716a803",
+   "title": "Strengthening business management on digital platforms and preventing counterfeit goods at the source.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVhVM3RjNmdycVdaY0xXU0Z4NFpmelFvVFc4X2FoeVZvVHFZUkNUc1pnandmR09aTTVyLXJYU2NEeDV2ZnBISGFOUUtCcDdKdDE1STBfc2x2QUFlc3c4OExyT2RGTVlPNEtsYmVJQWYwTl9nZzBJUGYtUWgtRFZkU2lYQzZteFYxRWVkSVRNWVpCbWpOcHJ3Mw?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-06T16:59:05.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1d40c4420d35",
+   "title": "Suggestions for the development of Ho Chi Minh City: Taking decisive action against counterfeit goods and building a strong brand for tourism.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUNmOGIwQXdqMnVReWpscmVHcmRDM29nYzhWdjV3VkpyWlRndWo5RzB3OUFnRWNIX29VWEdCaTFLZkdXUnk4ZUZUclZaSHFtSHFTeUExVzdCQldfYlo2N1lOZWlCUFVTd0FTS1pGaUpLelJZQ1J2ZE0yVEN1VDlNX0ttZkMzTXE3M3I2LXBvOWhtVDNQVWlJa04xUGlpNHFIVUk2S1JNdnNrWGhCdVNFcm1Id2EwaEFGTkV0WjZ4dWQ?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-06T12:38:28.000Z",
+   "summary": ""
+  },
+  {
+   "id": "27603455edfe",
+   "title": "Should Patagonia Have Sued Pattie Gonia? Trademark Enforcement, Rogers Test, and the Cost of Being Right",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmVVM0VzZG9DdThhdDRtNVF5cHd1R2tjdEppUzFpY2hlUDZrTXNZVnhrRk1DMHpWdlFhc2hXMGFmWkhvWlJBcW4zYUlldnVxU2xFVXBYMU15RFVUczNMZTFoRzBwSXFUaFMzSmVEMHItcmZGcnVTckRvcGhBZjhobFJBWlFhejhWRXZrNVlvRVM1YWMzNENXYQ?oc=5",
+   "source": "JD Supra",
+   "sourceUrl": "https://www.jdsupra.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-06T10:27:22.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7748553258ee",
+   "title": "'Copyright in China 2026' exhibition held in Geneva",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlhjSl9hcG9lVlN2b095NFdSVzZlZGJpQjRqMzJTZXlOenVGY0FxRHBaSWxtUERaR0pyWHh3aE1SR01pa2w4NGt3dEVuU2t4RkpBdEIzUzFMRGtXdlNLQWtsOEhDRi1JSUhhYk1hTkFmNWl4ZlA4cEQySUM0MGdaRkZlVExYVE1pWmVJN00wU3o0dTBYaFZuc2oyZDNneFR4RGxFT2lNSzdUTzJqM3owLUhUbW95UQ?oc=5",
+   "source": "CGTN",
+   "sourceUrl": "https://news.cgtn.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-06T09:05:04.000Z",
+   "summary": ""
+  },
   {
    "id": "2c71c0bfbf1e",
    "title": "النيابة العامة ووزارة الحج والعمرة توقعان مذكرة تفاهم لحماية حقوق ضيوف الرحمن",
@@ -227,7 +287,7 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-04T16:59:18.000Z",
+   "date": "2026-12-04T16:56:13.000Z",
    "summary": ""
   },
   {
@@ -327,6 +387,18 @@
    "summary": ""
   },
   {
+   "id": "833d01bbaa4b",
+   "title": "BMA Webinar Report: Calls For Stronger Copyright Enforcement And Tech-Led Content Protection",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUzI5NkhVMi13cjVpN01HQkJxeHRhbGt3dURVQXh0SmtkZmVFWVEtRVVmRjE5YWdNeEx6Vlo0NW1MRTRUcFp0YkVjUmhVMW9OZmpmcWRoUnFZVnI5OEt3ZDNyaVpacWdpTnM3ZEhUWTRsYUg4ZVB6NEI5WDFkLTRBVzJmd1FGNW5GbjZNOGdFVEhUQTg1SGZnVFhhdzFsWEIycU5ueUYweHBPTVdkWmdQbnltbk9vb0ctQkhIeXZ6ZFhhWUoxSmFpbXY4Qzh0RmwwazdVVFRGTjVldXRDcmZmNE5GUmMyY2FSdDNWbFBR?oc=5",
+   "source": "Broadcast Media Africa",
+   "sourceUrl": "https://news.broadcastmediaafrica.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-04T07:14:33.000Z",
+   "summary": ""
+  },
+  {
    "id": "694393b876c6",
    "title": "WHO, WIPO and WTO Examine What It Takes to Sustain Local Health Product Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXduZ1lGTmVxNDRPSTVIanNVeVhwaTEySTZuYzRsd1lVSE5NZFR5VkFWR1lrcHBrOXRmRlowS0pSRkJPc1Bxcm5lQ2IwbmFFWlVNVjNyTlhmdXpXTldGZ1RIa0pJRElmMGs0ZEtFY0Z3djY3a2d5ZENVQUFxSnJUa25pU2NXVlNYMktuVFFWZlJUcy1zRnVjWXBiLU9INGdqV2ZTUVZXYjhKNThlQnJpbmNyb2tWUW0zYk1VWkM3QklQOE13ekhEcjBqMzdNWV80NnE4MDgyWdIB1wFBVV95cUxQSXduZ1lGTmVxNDRPSTVIanNVeVhwaTEySTZuYzRsd1lVSE5NZFR5VkFWR1lrcHBrOXRmRlowS0pSRkJPc1Bxcm5lQ2IwbmFFWlVNVjNyTlhmdXpXTldGZ1RIa0pJRElmMGs0ZEtFY0Z3djY3a2d5ZENVQUFxSnJUa25pU2NXVlNYMktuVFFWZlJUcy1zRnVjWXBiLU9INGdqV2ZTUVZXYjhKNThlQnJpbmNyb2tWUW0zYk1VWkM3QklQOE13ekhEcjBqMzdNWV80NnE4MDgyWQ?oc=5",
@@ -387,27 +459,27 @@
    "summary": ""
   },
   {
-   "id": "00ea1277fadb",
-   "title": "Tiger by the Tail? Personal Jurisdiction Can’t be Manufactured in Trademark Dispute",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVC01cWlkcC1WakpfYWdiRHFSMnBoSWQ4aVN2OTkycE5zM1lOZk1MUkpWVGJXSUJkUV95NkpqTmx5X0tDRVliaVR5SDIwTXVkZXNlU0kwaDdxUkU2aHdVQnBDX1BKX3MzQ0VmSFdRbWZ4ZFFYbC15eVJMNWhDM2hIOVk4RE9lR19KaXhZVWVfTGtMY0V6ZUY0MkQtQ0RiNElXekduWW1Za9IBrAFBVV95cUxPMkE5c203NWtKRFhsNUI0V2w4TnNLeFBNWDVXXzVlRnYxV1JrYXNucjRPY2hZcVJyenVndUVaXzRMWGk5ZWlVaGVUS19RYkFteXgtVmd1Wjk5cTBxQ05XZi1HWEdvbW9jS3NTb2NSUW5YUkxlWURVWUtYbXUyWlFkVlF5R1JUWm1NZ1A0U2tfaV9rbE85Vk1ObXVxSVpuTDVhS2ZUZGZ2Ul9yTFhi?oc=5",
-   "source": "The National Law Review",
-   "sourceUrl": "https://natlawreview.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T19:36:34.000Z",
-   "summary": ""
-  },
-  {
-   "id": "18fed8d6dd18",
-   "title": "مذكرة تفاهم بين النيابة العامة ووزارة الحج لحماية حقوق الحجاج والمعتمرين",
-   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPcUt1UzFWTXhyR1hWYUkwSk5pWVFyZDdCTm00S1NaUFV0RmluZmlnd0p0SC1uVy1DbW9JNWJGSGVQbm5WZVNuaTk0YzRMR3IyYkg3TC02WEZpSzRoSTZIQXRYZzViUmxJbDYxSjctUTZBaVhXa1BhV3FQOG4tZmpRUTVwQWoydWUyUndEbDFVR0c3NTRvMEhnQ3Rfck1GQWNTbEF5WG1pNjYxUlVrSFowOGNKU0NxT05jbmcybHBqNEN3aWJJdmpVQ1NSMURkaTRCN3VnZHpxLWprN2YxNGtHOGxZRHM2OUlSTnFUc1dkdjFHMkN6M0FxTnZaMDhaSjhQODlPdWNUWTN2SVZYVy1JdnB2NFFGaTFpd3VUMFF0OS1PTm8yN0MzcmlYNjNiWGZfdG5fU1VBZ1QwWWZZMi1OOFZoVmQ1Z2xNNzBtZzhB?oc=5",
-   "source": "الاستاد الرياضي",
-   "sourceUrl": "https://www.alestad.com",
+   "id": "8fe13da4535c",
+   "title": "وزارة العدل تستدعي محامياً وتحيل مستشاراً قانونياً إلى النيابة العامة على خلفية مخالفات مهنية",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rMXNNeDhZd0poYy11YVhFT3RzdHVZTUNWUTFFX1dxTV83bHZsY28yLTBVTmdqWkFOTHNkSExzMnFvZHJEdXlXaXZXNFRVR24t?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-03T18:37:19.000Z",
+   "date": "2026-12-03T20:15:06.000Z",
+   "summary": ""
+  },
+  {
+   "id": "08dfa73b1d00",
+   "title": "Tiger by the tail? Personal jurisdiction can’t be manufactured in trademark dispute",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmJzanNkdkVkQlBCUmtYWjZsc3F6WTBxUTlKNEdxOEJ5R3dKdGVkNFRVYnlQcU9kRHdpSnh6aFI2X1VlMDZmdGhnUktHNWR5Sll6SzU5bzlRSXlGWjZDSmNwcjVtMmpvc3FsM1JTeGdZRWNHQmdKVmlJemhQWFZ0Z3pBbzhjZ3p1MWE0?oc=5",
+   "source": "Lexology",
+   "sourceUrl": "https://www.lexology.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-03T20:10:09.000Z",
    "summary": ""
   },
   {
@@ -432,18 +504,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-03T15:44:28.000Z",
-   "summary": ""
-  },
-  {
-   "id": "02ac861f360c",
-   "title": "WHO, WIPO, WTO Symposium explores enabling ecosystems for local and regional manufacturing of health technologies",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVmlWV1dzOU9Ba3lvMmRwOWh3MVNYZkFXaEt4QXlNaUR2Z3JTb09JN3N6TzlJZEM3YjRrOWdLUG5fYWRQbjc3d242TEtTVmNTTFUtbWtaaXZGa00xSVNhcWdWUFBlV19wSU5kQ3NlYlF5VVY1U1ZVMmd1SWJyOGJBVUROdlNndkhSZ0JZVmxLNmFiMEM5OUlUQjc2V0xleFN1WTdNalhZbll4NFZ1bmd1ZkNZbkdsSDBJT3pQVlUtekE2TzQ4X1Rtem41U0RFZXBKa19PcGxXWElKMHhTOE9FMWUtOG5Jd1E?oc=5",
-   "source": "World Health Organization (WHO)",
-   "sourceUrl": "https://www.who.int",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T15:13:45.000Z",
    "summary": ""
   },
   {
@@ -495,63 +555,15 @@
    "summary": ""
   },
   {
-   "id": "7c54b842fa00",
-   "title": "AFD China Intellectual Property Newsletter - November 2026",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmRlX3VKSjNxcURZZ254VWZxWW96RTJ3ZjNhRm1FRWZJbXdOeHZDeS1TMEEyLUNpLXVXODJKYWxrMEdJM3NaMVd2Wk51T1hXR3JFbkJqV3hrSnc5X1NhWGZaR0ZZSU5RcHFnVUpmOExuWGU3Rk9sRVVJZWZUZDRZU0dRRmtTdy1lM05kTDExdl9wb3NULVAtY194QXlndElFZjFuN3RvN2E3c0htQVZmZVlnb2ZxQ1pYSnhZRXFCcw?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T13:36:36.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f5b65f51ac88",
-   "title": "UNESCO, WIPO Release Open Science IP Factsheet",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaFh2THV5VmFIYmxDTVR5UkJSOUFvZWw0MC1QUDlEMW1FbVRORDFBWUxqVE9SYmRhOUluTTBKa2dIcmM2QU9YcXd4VnEyM3QtZTI5VmpkQzQyTGJwazRZdkJQWXZsMUktak9HcVZfQU1IclhKSkNtM0ZJR1BRVndEVmFGOVVLSHA2MFRITU0xRzhid1FTQjVMOWllRQ?oc=5",
-   "source": "Wisevoter",
-   "sourceUrl": "https://wisevoter.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T11:59:36.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f0f6a824cd3f",
-   "title": "Learning and knowledge exchange at WIPO Summer School",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWtiblBzcmNhOGlkRzNZd3o2RFQzejh4c1FQckZrOFJDanl1RlBkeWhpZjVrRENnZkpMQXB3Zy1JaEFfejI1ZS00WGFTdHJoV1I4RHJqcnpURDVHNjN6R0NIMi0tcjA2X2Z4MGhVaWk0OW9tb1I0bGZvZU5hS3FXRlNXNTFON180cjZxZHZ0TzdQUllKYmNrazFVWlE0dDlFSUE?oc=5",
-   "source": "UCT News",
-   "sourceUrl": "https://www.news.uct.ac.za",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T11:29:43.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ac6ed3d80e59",
-   "title": "【China Daily】Tongji University, WIPO renew joint IP law master's program",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UGloLTZodVJhTnNMTVlkbTRFcE5kNFlZalF5TFF3eHJ1RHNpOVlfUXBCQ2dpbHRGX0tlZ1pUQTRJbkNEU294V2huV3ZKVmNQb2xmTnVobWJRUQ?oc=5",
-   "source": "同济大学新闻网",
-   "sourceUrl": "https://news.tongji.edu.cn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T10:44:26.000Z",
-   "summary": ""
-  },
-  {
-   "id": "67ea140cb935",
-   "title": "UNESCO and WIPO launch new factsheet on intellectual property and open science",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDZpcGpLYjREMGRUR28xRzA3MkVGY2xla2NybVEzRFZGbUYwbDg0bDc4R2N5QkdEdmZtUWsyZVk0d2JrOTB0ckk5ak5fSUlFcXE5MEdPVEkwY1VzcnczMFR6bFBYc2dWWkc1SWlHSmpUYkV5NE9LQTRNaFVWUTltWElQVkJFUmFLdXBuNDZ6bzFZSlNxNXF0U1gtSmlGYmVNQnNDcnB4UHpwTkR6aFln?oc=5",
-   "source": "UNESCO",
-   "sourceUrl": "https://www.unesco.org",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T09:41:21.000Z",
+   "id": "05403f176ede",
+   "title": "السعودية.. الموارد البشرية تتيح إلغاء تأشيرات العمل غير المستخدمة واسترداد الرسوم المدفوعة آليًا",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LM2ZYTzdaRVc0TjdFbGcxeGJ1Z2ZGWkdnSUphbWZyT1gtS1ZlY0xqNlc3UE16Y2J1cWd6RUd6NWYzRmVtaGRwMG1ldUxIaVJSYzg1bHNScnd3cU9wNDEyMExRQThaVlBNZlhGZFo1azNfTmswVUcyaw?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-02T03:57:40.000Z",
    "summary": ""
   },
   {
@@ -564,6 +576,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-11-30T18:56:51.000Z",
+   "summary": ""
+  },
+  {
+   "id": "fc7699cd5ab8",
+   "title": "بريطانيا توقف بعض خدمات وزارة العمل والمعاشات مؤقتا إثر حادث سيبراني",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPNHEyclZDU2pFS09ib2hVZTlucU9XSmphNXhHT2N1V1Y2SWZMaTNabjgycVM5YnJDREY4ZllSOVkzeU1iTXUwNC1tUUNiSHNEdDcwZjFJalZ0Smd5bGJ6SGpja1VNYURCZUNwZUk3RnBtMjljLXFsMkxUUzNaZnJ4OVJscF8xZTZKTXlOWW9Rc3kxLVlJcGlDVGw3T21sQV9UYzA0cTc5WUh5aHlPQmFYNjcxNTRONTRfLUdiTjN4UXhUc05zTW9vX3BhU191MjllN1FXb1hRQW5CSEZEZ1RTX2tkWHJlN1RTalBXMWtyVU1ZSXpBNXp3WmFzZ1ZUZEhzZV9sZWkySm9wUm5HUDNoaVY3Z1pETW5fMU92Zzd4eTZiRUQxUzdVSlJXZHFmRWZmLTFBT2FVc2JTVE51ODlWaTBRZHIyQ3Nzcm5YZ2x3?oc=5",
+   "source": "إقرأ نيوز",
+   "sourceUrl": "https://www.iqraa.news",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-11-27T15:34:05.000Z",
    "summary": ""
   },
   {
@@ -600,30 +624,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-11-23T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "cf1bf69e8e2a",
-   "title": "\"الموارد البشرية\" تُقرّ توطين 17 مهنة مالية في القطاع الخاص بنسبة 50% اعتبارًا من مايو 2027",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95U3NIMlFzWGFSeElka1NqQnZNME5VSlNsLVFQeUEyZjhIZ3hPYkhPTTg2cHJOYU9ENXc2Q3B1NmRzR2paNHZz?oc=5",
-   "source": "صحيفة سبق الإلكترونية",
-   "sourceUrl": "https://sabq.org",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-22T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "9b421198a6ad",
-   "title": "نائب وزير الموارد البشرية والتنمية الاجتماعية للعمل يلتقي سفير جمهورية بنغلاديش الشعبية لدى المملكة",
-   "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQdmNkd0hVcHlDTjRzSUo2V2w3NGlaSHZVRkdtQTRfSkgxMDJyT3REbl93cXlITDFqMWZheThfa3N6U1BDQjd2ajJSQVBvNlMzRmp5ZUNfakFSREJmeFNvZ1Y5LTZYNVpsYTFXOWVRSW91RVJVMkplYjZHeFhGMmtvcnJJMGNTc0hWdFlteWF5UXQzVlFKVERzUE5fempyb1hpclF0MzhZTl9GQjF3S2hSRXhfZG1WSV9CaFphT0pzSDNiVWZQRERtdWRQTGtQbG1adWlEU2tYcGp6aGtYdzB6WHdjYlhoWkRRbHZVclo5TkRNNk5OaDlkbGZWb19PTF8yTDhneWQ0NjBWWHBWU0NJSXpyamNCeEZ2eVlrNlNvNVBEeHhSX0FLSklIVGl3aFliV1drM2ZKMXNTTUdDaG8xSS1MVGtQLU9UajkzeWxZNnRoNi1oQkhnRVlHQ2JueUFhVDRNN0J5MW5aOFhPT1hZbzZOaHM3Y0tqUUdud01SeFltdzY0ZGZHNVpnXzIzaUhZdE4zMlY0YzVJbHluUUV6MGx4QVlxcjg3Q01ZMFRreHVaOGJ1YzRCVWdiTFpLTEtuOTJsRkRSUVZwM0g1OVE?oc=5",
-   "source": "الموارد البشرية والتنمية الاجتماعية",
-   "sourceUrl": "https://www.hrsd.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-22T08:00:00.000Z",
    "summary": ""
   },
   {
