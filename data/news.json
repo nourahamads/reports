@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:27:12.500Z",
+ "updated": "2026-12-07T08:00:25.298Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,7 +9,7 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 69,
+   "fetched": 70,
    "kept": 9
   },
   {
@@ -21,35 +21,59 @@
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 71,
-   "kept": 55
+   "fetched": 69,
+   "kept": 54
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
-   "fetched": 82,
-   "kept": 19
+   "fetched": 85,
+   "kept": 18
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 88,
+   "fetched": 86,
    "kept": 62
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 60,
+   "fetched": 61,
    "kept": 6
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 65,
+   "fetched": 67,
    "kept": 14
   }
  ],
  "items": [
+  {
+   "id": "f83a2ef52cb5",
+   "title": "الاعتراض على مخالفة نظام العمل 2026: المهلة 60 يومًا والخطوات مجانًا",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRlZudmpPeUhicFJzQnVtbXFBYmpyVDc4MDh0cndnZjN6cmNndDhGZW1jTXl3Q21jUlBYbU9Rb1FlMW45WGJTUmFLWDg4VDNhTEdoNGJ1TE5hOGlOV1BicE5HdHpDX0E1MWpRNV9WRTBjUW10RzN2cGc5R0xrbE1DSGNBYlNsN1R5aWtLajJBa1NQVk1ZRVdKTmloaUluanpjOS0waXNEN0IwYUpUdzhpYndSQ0N2QXZJTm85MUltNkZ0emNqR3R0Um8wOTdzcmhmUFV5SVZidnpMdzQ4RnV1TTVQR2VrTGRlZzdjREY1bFVNWm5XMVk3d2dndkktaXVyb2lUWm1odVozTWRBSHNBeDlmYlZ5TlZfdmtmVUNxSGtKOFhkTTFRSWlMTmQ1ZmpzTTdnWEVQcGxINGtoRlQ0d2UtSkhoR2c?oc=5",
+   "source": "أقرأ 24",
+   "sourceUrl": "https://iqraa24.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-07T07:51:29.000Z",
+   "summary": ""
+  },
+  {
+   "id": "528ea2e0bc4b",
+   "title": "Turkmenistan joins WIPO pact on trademark protection",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBndGlmQlE4T1dBZ1NMTUFNUmxpZ3hjaWxvWm5uQ2ZoSzBFV1ZsbFhtY251b2xGNW84b2NIa1pyNWo1OTFwQzNQOFF4OUxsV3BwNzRnR2hiSjJZaGZuTmZOR2l3?oc=5",
+   "source": "Trend News Agency",
+   "sourceUrl": "https://www.trend.az",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-07T07:07:15.000Z",
+   "summary": ""
+  },
   {
    "id": "be7cb643d952",
    "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
@@ -75,18 +99,6 @@
    "summary": ""
   },
   {
-   "id": "1d40c4420d35",
-   "title": "Suggestions for the development of Ho Chi Minh City: Taking decisive action against counterfeit goods and building a strong brand for tourism.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUNmOGIwQXdqMnVReWpscmVHcmRDM29nYzhWdjV3VkpyWlRndWo5RzB3OUFnRWNIX29VWEdCaTFLZkdXUnk4ZUZUclZaSHFtSHFTeUExVzdCQldfYlo2N1lOZWlCUFVTd0FTS1pGaUpLelJZQ1J2ZE0yVEN1VDlNX0ttZkMzTXE3M3I2LXBvOWhtVDNQVWlJa04xUGlpNHFIVUk2S1JNdnNrWGhCdVNFcm1Id2EwaEFGTkV0WjZ4dWQ?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-06T12:38:28.000Z",
-   "summary": ""
-  },
-  {
    "id": "27603455edfe",
    "title": "Should Patagonia Have Sued Pattie Gonia? Trademark Enforcement, Rogers Test, and the Cost of Being Right",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmVVM0VzZG9DdThhdDRtNVF5cHd1R2tjdEppUzFpY2hlUDZrTXNZVnhrRk1DMHpWdlFhc2hXMGFmWkhvWlJBcW4zYUlldnVxU2xFVXBYMU15RFVUczNMZTFoRzBwSXFUaFMzSmVEMHItcmZGcnVTckRvcGhBZjhobFJBWlFhejhWRXZrNVlvRVM1YWMzNENXYQ?oc=5",
@@ -96,6 +108,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-06T10:27:22.000Z",
+   "summary": ""
+  },
+  {
+   "id": "fcc4287526e9",
+   "title": "Suggestions for the development of Ho Chi Minh City: Taking decisive action against counterfeit goods and building a strong brand for tourism.",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZmhOQ1lwOGRzMFpJZXMzWm0xR3o1U2hhd2NmS2xnTDBvbVFvY2E3MVhxb2k1WExFai13U1luMEN2RGhOTkF6YVdJSVQ1QXotWC1RY1ZHOHJfcEtUUTNnZUNRMkkzYm5KcHl6UmZEZ0JUOE1IRFRFNHY2Q0YxMjg0ZzdBVU9uTC1wdjdLcHdfUDBwU3lITW1FU0RHQlBPUWwxUG5NNnRtSkV5TFFLSnhoMTQ4MU1ES1FhNURuWDA3OXBkSG5V?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-06T09:49:43.000Z",
    "summary": ""
   },
   {
@@ -123,6 +147,18 @@
    "summary": ""
   },
   {
+   "id": "280f8d8412c5",
+   "title": "UAE Trademark Office: Key Procedural Changes From 7 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFQyclVMc0ZRUE5jZWFYYkx0RHdyMzVkdlRCZEFzR0gtVmpKOW5FTVlsVUpMVkZoQ2VLakRxa1lYZ0psckxJWmx1YkdTbEdGQkFxdjA3TnJKSjJNalBfZ3lDNXFBaVBMOGdyMUpvdkVJdnlmU0hGRkFvc2czVVZub0Nockw5bHlBYktKdmd0Qmg3V0MxWG1rZzh6ZVVnWDg2Zkdfay13bk9fTWxiOEZJcjJNem5YSS0yVXh5U2IzdDgtVjlYZkRGT0FHeHdpS1JNeDhWUnpkV3QyZGo0OXc?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-05T22:42:45.000Z",
+   "summary": ""
+  },
+  {
    "id": "268611df7837",
    "title": "Hanoi strengthens intellectual property rights enforcement and tightens controls on violations in the digital environment.",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUw4Z0NBUnlDVnJmdzJMdTBORGpLMmtNdlNGRUpvUWF4dzFRZ2pSZk5TYWJIS2lMUXlOaWRyV1A1SGVhLUlfQThrd240aU42bm1QODNiVUZiUlNqVU56eTIzNmxMLW5COGZLUTZtY2otTHBaUnE5RWFDSE9oRGthNHlRc2wwc19XMzlFNVJRSWNpTUZHOVRfOFFLUkNRWFNXanZFUk1IUjA?oc=5",
@@ -147,6 +183,18 @@
    "summary": ""
   },
   {
+   "id": "98fc2f15e27c",
+   "title": "FKA Twigs Countersued for Allegedly Using Fame & Money to ‘Destroy’ Indie Band’s Trademark",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlZZTGlHd3lIZGw5VEtmSzh3djVOTXNuVHdFWThQb2d1bmxPTjIxeXlMVlIweGwzYjUwU1Y4WGE1UDhBaDdRYi1HWFpZZ3hfQldXWjhxeWJkbTl3MjdXNVl3U3g5b0FMYnV5ZlQ0eHVjc2U5Z3ZOMWF1VVBKeVNycHBWVko2VjFJWTR2QTNDRno?oc=5",
+   "source": "Billboard",
+   "sourceUrl": "https://www.billboard.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-05T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "54171bd57a4a",
    "title": "Mahad Fake Copyright Raid: Ramjeet Mahadev Gupta Named in FIR Over Alleged ₹2.20 Lakh Extortion",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXVqQnFONld6bWFHMzlySjdhTjhhSk9Ub1gxcXVoZFNlRHBWYVBGQlBUdU4xWnF3YmJDVGJZZ2dPQXpFbXdiZ2hqQnBvT19UYUpaZTJVRTRISUlVdkFLekZqTG5XYTZUVDlDblpKMUV5WkgySndtNlRpMnVXZy1oN0J1THo?oc=5",
@@ -168,18 +216,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-05T07:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "98fc2f15e27c",
-   "title": "FKA Twigs Countersued for Allegedly Using Fame & Money to ‘Destroy’ Indie Band’s Trademark",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlZZTGlHd3lIZGw5VEtmSzh3djVOTXNuVHdFWThQb2d1bmxPTjIxeXlMVlIweGwzYjUwU1Y4WGE1UDhBaDdRYi1HWFpZZ3hfQldXWjhxeWJkbTl3MjdXNVl3U3g5b0FMYnV5ZlQ0eHVjc2U5Z3ZOMWF1VVBKeVNycHBWVko2VjFJWTR2QTNDRno?oc=5",
-   "source": "Billboard",
-   "sourceUrl": "https://www.billboard.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-05T04:18:59.000Z",
    "summary": ""
   },
   {
@@ -291,18 +327,6 @@
    "summary": ""
   },
   {
-   "id": "5c64070055ce",
-   "title": "6 مجالات تجمع النيابة العامة و'الحج والعمرة' لحماية حقوق ضيوف الرحمن",
-   "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxNLWxGekMtRnE0N0lZMU42TXVlZHE0MWdzeUlLTWU4YWVFSGh4aS1tVDNUdWpPUFp5NlJ4bzhMWDM1dG5fN2VrblVURkxNZ1dWblBxWjZiY0F0OUZZampSVTZZSUlmNE9vUDI3UTBFRk12RWJlZ05LR2xrOWpDTGk0RkhDSGxwby1FUEhfWkYwdUxQODJaRFVWNTlmRUVodFNqemtDUzZLUHU3Tkxtallla25DZTE1c0pyeTRVRkZNWFFVNG9HeFhiUWt0Y0Naa2tOSlE1VTQzZ1p3VmluOXprTnQzeW9mRmVFRDFWU0tKbDN0RDF5Q0xTdmRMcmJGbG5iekJYNW5kbG5XRXF3d3hOUVBaU1A4MFhuTFVHZTRQaUc1WWhTTW4zT0lJaUlmdzlBNEtxLVlHWi1vWXZFdXFLSVhwU3ZIT3lhMU9GS2FqUXZLQUpLb1g3ZkZCT1UzbzM3bzBuOXFibWQ2Wi1mVWtiN3o1QkZGTlF0aTZRYWlGcHJKbnJacEdhcFBaa3NCczRCMFk5TWdxMlI1VDdvUURudDQtbGRMMkVqaEFCWVR5d2ZnSHYzdlZCd0dycU9DWGJFWmpYUDZqNHFMX2MwRDJMNktZMGxwMHFyT0hXcmh4eXVEVWNtVm01Q1NoT1U3Zk40MU84Z2dTUjZCODRha0pOTjdQclBuSGM5WHl0bDVDYVMtTkNGZVkyNTBtVGNfT3pSaGcxWkZMYTJsX1hrVy0tbHYwMUczNjFnVnNXSUd4V1F0YkZDVlV4NmY1ZkRlZXI1NHBzRU1YT2lGNmJ2Rkg1RTVlTFdNTXlCcHFCdkxUeVlXd254TGQzNjZmaWl4NExGNWVpZ0pMWHhxa2lPb2dYTVBBQ2pFZjMtOExRVGNnb0VONmVDOTkxNlN3bkx0RGtFN25CT9IBU0FVX3lxTE1Uem5RbzdsV0ZscWtiRDhWRVpjWGFqR1R1UHJ4UVlCclNXUVlwTzU2OHVVcHBCSnZNSGkzZXFXa2JlbnVIMXl4V0lUN1dkLWc5N3dr?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-04T16:01:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "0b85861b36b2",
    "title": "السعودية.. الموارد البشرية توضح ضوابط إلغاء عقود استقدام العمالة المنزلية واسترداد الرسوم",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zY2MybDctSmk1UzNUTG5kQ2Q1NE4yZHdLazRjNFV4ZWY3Z1pEX0h5c0NpUklvaUlIVGJvTkU0Wm5XT0lHcUUycUpTcjdXUnNxUmdZUlFxOWtTSUlxd3dvSVNsNkxvamdqZGhvU0xxZFNrNE9vYmpZMQ?oc=5",
@@ -351,18 +375,6 @@
    "summary": ""
   },
   {
-   "id": "3a4d9779438c",
-   "title": "Kenya moves to strengthen Intellectual Property protection, fight counterfeiting",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUZTTGhGWnJJMHdFZzdHZWRMN0h3RnM2YlFMSEtNSms1OFZFekl4TGRoRVpYdnJvQUxGYTA0ckd2S05iR2Q4Vm9jT213UngtMzcyVjhVN0VXdFMxVlFfcHpBQnotQVRYbE9xeUI0bEFqNkk3bTloWEhLT2pEMXVsYjhJOWtpWHFzX1FWUUR0Wi1naHFwN3pucElOVzFTS0N4Rm1Kbm1IV1VJQW5f?oc=5",
-   "source": "Kenya News Agency",
-   "sourceUrl": "https://www.kenyanews.go.ke",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-04T11:26:38.000Z",
-   "summary": ""
-  },
-  {
    "id": "3a54510e420c",
    "title": "Webinar Urges Stronger Copyright Enforcement for Africa",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFN5V1RvN0liaXc4RFpOWUV1dEtWOS1yYzFZSkVIdG1JT1V4bDNqaE9FS3dMbTNfbHJDNUtrS3VycFZjX20tSjFSNWpXUW5TNFVDQnpsOVpwNmNsQ3dmUXdwZ2ZFZ0dkajlDNWpmRzdldXNMU3JudWgwaVZLRUE4SXpOV1VvV09LV1E?oc=5",
@@ -372,18 +384,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-04T07:55:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "3fdbf9f13f7c",
-   "title": "عام / النائب العام ووزير الحج والعمرة يوقعان مذكرة تفاهم لتعزيز التعاون في حماية حقوق ضيوف الرحمن",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PamZ2Nko5T1pNNUlIR01ueUxORzJHUGRSSE9LLU9kSDJQeGtNX0p4VDV5a0MtSDBDaEtjNTN1VHNYMVZFU3c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-04T07:29:37.000Z",
    "summary": ""
   },
   {
@@ -483,6 +483,18 @@
    "summary": ""
   },
   {
+   "id": "f206c2c9f695",
+   "title": "النيابة العامة ووزارة الحج والعمرة توقعان مذكرة تفاهم لحماية حقوق الحجاج والمعتمرين وبرامج توعوية بلغات متعددة",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NRFNnTjhwUjBCakplTkhGUVhUV25HQTUtaUFWUjRiQlRDX2dvd3FPek45eVF6aG94d0lVdTg2VDhDandmdTNfdDFwUXlWUHhQRWZr?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "sourceUrl": "https://twaslnews1.twaslnews.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-03T18:34:10.000Z",
+   "summary": ""
+  },
+  {
    "id": "87522e482df3",
    "title": "النيابة العامة ووزارة الحج والعمرة توقعان اتفاقية تعاون لصون حقوق الحجاج والمعتمرين",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nVzcwYXdCVDlqZFVUaWtjQ1Uxd0VaSU56OVh2MWxfTTVqQmFmMmZ3U0g0Wm5LbkxlaXlSeld2OVRrSHNOanhSVmlCN1ZmZ0dt?oc=5",
@@ -495,15 +507,15 @@
    "summary": ""
   },
   {
-   "id": "c3a858dd7c61",
-   "title": "KEI intervention at WIPO SCCR 49 on AI and copyright",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rbmZqdGJrUU9yMTlzN3VBWTdPdWpMUXJheFlBRGlFV1VtZVRtVHI2MDJIdV94UFBuNE1qUm03MHdKZEtSVGc?oc=5",
-   "source": "Knowledge Ecology International",
-   "sourceUrl": "https://www.keionline.org",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-03T15:44:28.000Z",
+   "id": "3fdbf9f13f7c",
+   "title": "عام / النائب العام ووزير الحج والعمرة يوقعان مذكرة تفاهم لتعزيز التعاون في حماية حقوق ضيوف الرحمن",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PamZ2Nko5T1pNNUlIR01ueUxORzJHUGRSSE9LLU9kSDJQeGtNX0p4VDV5a0MtSDBDaEtjNTN1VHNYMVZFU3c?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-03T15:11:08.000Z",
    "summary": ""
   },
   {
@@ -612,18 +624,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-11-23T13:13:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b0861f0a4fc1",
-   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُحدِّث الضوابط التنظيمية لمراكز ضيافة الأطفال الأهلية",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pQm5Ldk5ZQXI0QmRkNzdId3BMbnVDcWVRRmV2Q3RIYnM4VUFaZWZXTGRqU1ZHejFsTldv?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-11-23T08:00:00.000Z",
    "summary": ""
   },
   {
