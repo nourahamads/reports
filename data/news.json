@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:15:35.993Z",
+ "updated": "2026-12-09T03:45:25.789Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,13 +9,13 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 70,
+   "fetched": 72,
    "kept": 10
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 62,
+   "fetched": 63,
    "kept": 0
   },
   {
@@ -27,29 +27,89 @@
   {
    "id": "ip-global-piracy",
    "ok": true,
-   "fetched": 93,
-   "kept": 26
+   "fetched": 88,
+   "kept": 23
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 85,
-   "kept": 60
+   "fetched": 81,
+   "kept": 57
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 61,
+   "fetched": 59,
    "kept": 13
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 59,
-   "kept": 15
+   "fetched": 60,
+   "kept": 14
   }
  ],
  "items": [
+  {
+   "id": "3a0b374243a7",
+   "title": "​New York Times Sues SpaceX AI Unit Over Alleged Copyright Infringement by Grok",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczlYWWtWaWs3NWRLTDdBVHhTMVNsOUluZVVKeFJBTHlYMjd3Y21ncThUSGJ1SDVjb1JEQ3dyYUltZk9TWmlSWWRaWmo1X2dGbHhtakJPZjNOY3daRW9YTk1UNWJKWG52U3VlcDNrLXAzN2tnWVJhV3dkT21WLVJPTUxzRkxvQ1YzOVlwX1d2ZXRaODRwd0dwTGdoQjJKdw?oc=5",
+   "source": "The 420.in",
+   "sourceUrl": "https://the420.in",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-09T00:22:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b253a761e7b6",
+   "title": "MLT Aikins expands its intellectual property team with addition of trademark agent Kimberley Cunningham",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaFNvQkNVOThvWGNFdGdwTUJDTmkzaVdMR05CZHNkUzZndF9OQnhMWEhlalZzM09xbDhkYUZGNjU4SUhkNVNCYXViMi13MHBueDhUT1RqMWV1WlM0ZV8zMFRZNUhac0FjNUpmdGItWlZIX19IYXNIbGFHVlN4SWRwamRPdnpFSEpIZ3dmcVlVbTdWOFZDQ3pmNy1TT2RzNlpBbFl4eFVmcWtiWFpmXzRLeW52TWpjRkdBTGJCN2ZnWm5yM09iSm1yNHluMmlYN0NU?oc=5",
+   "source": "MLT Aikins",
+   "sourceUrl": "https://www.mltaikins.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-08T21:36:56.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7f5ccd3c8695",
+   "title": "Ten Websites Held 43% of the Creator-Content Piracy Traqeer Detected in 2026, Annual Report Finds",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWTlQMVZEanM2ek1La3pOTUdvYlNQYnJCNGp0M0tpc29uSHdaQXYyeWNTbDYtalRDRGFSX3NjdWx5UF9zdUtrODlSNjNWWkVEaHZGVzVLMWVZQUlFYlJBSlFUYkkzWG9FRzJSRENkMjMzVHdySHVfNnV5bjNMdHFCbExvSmowYkRGUnpKcUVILW5qOWJhVHlYdktlNUludThUSklCMmt3UVFOUHRUd3pzWmlwYWM2dVhtdDl2cW9ETWJaV3p3cHcxV2pwZ0ZqcDFsZWktdG4zdG4yWk5vRmRpZ0xFcE8?oc=5",
+   "source": "Cincinnati Enquirer",
+   "sourceUrl": "https://www.cincinnati.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-08T19:46:16.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5bec1d55bd4a",
+   "title": "السعودية تُقرّ «سياسة الملكية الفكرية» لدعم الإبداع والابتكار",
+   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQZ0YtZGktbzZrQ29ldGEta3hnX19yUzRCZ0h4LVJNSFVEUkw0bGUwSVdnVXI3eFVrYWtpYVRtd3FER0ZlaFNrQWtHeXJMV1hPNmUySy1NbmxZSkxaRjFrSnlwdjhwUnVRVHYyZEdDa0NaTExJbXBlNXFkYzc0em5hcHdNVW5aNmo0cGtZdGlQZ2IyRVBrMVJ6dGhvT0tEU2xPaG9tQjlLUW9GSUdYeEd0Nk92Uy1BNXZyQVlsb1A3SlFUTDFKMHlfd3UtVWtfUVlSODZaTDd1MUZIUVltWTBCQkRfM2p5cmZ1amVEZUpHNmxkUTZSY0VvY3RxLTVSaVE4eW9yQV9tY212WlJjSzRlb3VyTl9IU1FLUVViSHRQdTBhWERwVVAtMC1EN3otbm9HeFA0NVU3NW9hSnFnWWU0bHZFYU1zNjFmOHJ0VElSRXFOZGI0SS1YbW14ZzZSd0JEZ1ExdVZfSDJUcXppeTlaQndSOExWbVVvc2MtSDJwWDQxNzhFZXpuWEIzamdyX3ZxbThnbzRManZoQkYzSTdsRndtcW1CVnhMeGUyTkVNajdSOE1JUnB4cTYwTDRveVR6Zi16UEhONlAtV2FWUzJJVjVRbnQtcXI2ZEtEX002ZWJ4Nnl3RXh1NFozQVk5dGVDR0s2enZtWlBrYUphcG1lSVhITUZGRFdfY0Nybk1iYVlmdDZxS2VsbU1GMnpXRkl2UnFoa1MtNmx5OUxET2hXMWNfTTZSMTdVNEN4R0llUkdRTU0x?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-08T16:13:27.000Z",
+   "summary": ""
+  },
+  {
+   "id": "41e90772010a",
+   "title": "السعودية تعزز العدالة الجنائية بأول استراتيجية للنيابة العامة",
+   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOYzZHNkdqcnRlaGlocEtSbG9ZUXIwT2lXZlJ1NmpGR0dPaFpnZkhJbUlOT2xodWZsZDhnYWVOMWxTMVZPbDk5WlllZVRFdUQxYmZISXFKTURaalRTZ1I4d2IzYWhvbTMyQl9aVjRGWnV1ZlRKa0xzelZ6MDFnblFLVmNfeHhXUnBPUXNCY20xRnA5QjNqWU02TkVFajZtLUt6eUhEdFlIV3pSVFZKelBVdVRLSWxWTmRzVm5oNTFkeXdPa1NKbHhOanhvN0VTay1FbmgtQ3k1bVRSODlJUVFSRjBXNk5QZEdBT1NpclVWVkhONERjN3VPOTBkeEQwblVqZDdzS2U2bHZoU2NBV2c4c2RHamhVdHlUV1dPaGVmWGpuRzQwa3IyQ3lVSDVRbjdKdTJCMDJubTJsLU9Jb0YtU1FLZUViMVFDTk1XSEdmZi1lQXBEN0R4OXoxRnJVOUtxclRoVi1fR3FkbmpFRmFWRlN2SXdER1RjSTVBaUVtZzFPcW5PcThYQ3pteGdWS0dhbk1IODd3NjBacUZsZDBtd0szWnZ5TTFJRWZCRmp0Z3NlbEhybVI4TVdPcmU3S0hrdDZOZXZyZ29iaVFDWE93YnM5eHQyMXRSY25UZ3NVR09zQi1hWU5MY1huQ3hnQmVNLS1ZLXVjWUNJTVZsVkNwM092RjQ5Mlprejh3eXZleHQ5U2dyN0pjaC1EZ2dPTXEwWFBwaVJkalptbWdnMW5wZ1JBaHdMN18yTThrZ1hWNnBmWkVMSXJGZ0xKaFZndi10Q1I1UDVwMlVMNjhkMFl0X0NnejcxSG9HVkVSbkxpRG9XSGhXVzdUN3pkdFBqRUhkdmY1dExZamllY1EwcVE?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-08T16:11:40.000Z",
+   "summary": ""
+  },
   {
    "id": "68da21b7a615",
    "title": "“موهبة” والهيئة السعودية للملكية الفكرية توسعان آفاق تمكين الموهوبين في مجال الابتكار",
@@ -60,6 +120,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-08T15:39:27.000Z",
+   "summary": ""
+  },
+  {
+   "id": "93c9274fd721",
+   "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
+   "source": "Press Gazette",
+   "sourceUrl": "https://pressgazette.co.uk",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-08T15:32:52.000Z",
    "summary": ""
   },
   {
@@ -99,18 +171,6 @@
    "summary": ""
   },
   {
-   "id": "0a182cfdd472",
-   "title": "Ten Websites Held 43% of the Creator-Content Piracy Traqeer Detected in 2026, Annual Report Finds",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnlOUDUzVHA2dGFFcTRMbDVFVl9JYTctVjBHM0phSmpPWlNoNzZsdERLWENtY0NrQk5oRnRkUDdpcDVQcndzbmFYaFk1cGJ5dGJVYzBZSHI0bWptM0NzbnlOczd1YnFodTNWM2pMQ2N5bGM4eFUtVDhCa2hqZGhYNDF0T3hJSTlySHRGWDZ5YkJ6R2M2Q0VONlpoLXcwUWFYSzBHVlJpeERjc3NMZk1QR1kwQXZXUDdnU0JRWk82WU15R3JmUVFUdDlNTU4tVEdmRmZ3RnF2a19DUQ?oc=5",
-   "source": "EIN Presswire",
-   "sourceUrl": "https://www.einpresswire.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-08T14:00:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "07bf241f1675",
    "title": "Patsnap Supplies Patent Sequence Dataset to WIPO",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUU4eVh3U1NVV2cyMlJHN180bW5FX1RpYldnbkN0azRrSldUczdESzBPOHJWZHJfUUxUcGtfaU5vRFBWSFROdm5ENW5kQTlEamtGWXN1WmhaUXJtblBYVjhaM1BHWVNTME9mYUxSWlpSd0NpWHZmZW1zMDVBRzAwSg?oc=5",
@@ -120,6 +180,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-08T13:45:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5fd1ddd3d128",
+   "title": "Colour Trademark Protection: Lessons From The Chocomel Yellow",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmxPMVktd2RmWHZqdGh5OWRld2tGWThQd2dqM2NiMnd1TTJFeExtdElCLWVXRnhTVlE2cmVfNDI2OWJBeUlZcUVGUGg1ZERKbkxSaVlLS1V1XzRwQk1aNy01MmFfSzZyVEljeVI2SHJIUTdwaGNwb1YwNmRFRzU1ZWJLeFR6UVVQSUJSallXUUI1bzlGUUJfR1laSTUwcDI0RWYtU2YzQUNxQnlzckhHb3p3dUV2NGh1ZWZxT0MtTXRiamlYcnpJR0JMQkU?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-08T13:22:56.000Z",
    "summary": ""
   },
   {
@@ -147,11 +219,11 @@
    "summary": ""
   },
   {
-   "id": "5ccd6f5f51e4",
+   "id": "77c2a91704ca",
    "title": "Patsnap Provides Almost 50 Years of Patent Sequence Data to WIPO",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2Q3VUQxOVJabkFldml2MEdvNlZzX0hzejBoMkxYZktweENyZHdkaDA1dUpPS0Vfeks3T1YxQklsM1NDb0pod0tfMWctc3pFNUloN0tYbjB5Q01ScWRocEwwVHdZdVh2UFJFWlVQTmg1ckQ1Vjc4a2V1SUYxWVVQbURwcWU3a1I1dFFnUUo4aGZtTUxjQ2t5XzRZeGpwVHpsS2VWYllwaThEbVJBNG81YlNFc1pydFNaUWJodndmTnp5RnZpYWs4Y1U4b0tIeG9peXVmajFMTEFNZw?oc=5",
-   "source": "NTB Kommunikasjon",
-   "sourceUrl": "https://kommunikasjon.ntb.no",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVU5hTVIwMjVHaDd5Um82cnNLdFJieHBUQWJhQWZNWW5zdkVGbXJYOTA0TzM2aE9uOHotS1ZYeFNCeFNTc21NNF9fenNTR0Z3bk1PZWdLeURkMHhZNzZfdUdTbm9qYjA2WXNZaW84aHAwY2swM2FDVmxtdS1rbVE3UUNRdm82YndsU19yQ0V2QmJPVElJV2tpUEFDTGluSVJaVDlHczZjaGVSUHJGNTB0X1dlMHlqSDF4Y1E0U3Vn?oc=5",
+   "source": "Business Wire",
+   "sourceUrl": "https://www.businesswire.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
@@ -255,27 +327,15 @@
    "summary": ""
   },
   {
-   "id": "cb88c1de9a72",
+   "id": "0246cc48cb82",
    "title": "New York Times sues Grok for copyright infringement over AI training",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEwwd3plMUllSGprMk9fa1dSc19FakloR1h6YjJCQ1dRRTVLTXByeS11R0JGUUdWOTROUXZiSy1HVkRQcE5JTkJTYWVXTGF0aGQwZ0k4R3N3LU5fUnJTeHd4YWl0cnhoTGZIZFViNmpjazlxLTJES2c2RWZteGVyUVZ0cnI2S05XanpubnVQanZnMFpZZUxCY2xvSExaeDhyV01nOHpfS3dsUU9yOXRXVm01MTJrRzg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSXF0N3dEVXdmajJaT3prME5wcXpXOGpRd1gwT0I4dUs3YmJISEY0Yl9Yb2w0Qy0wamk1bXNRXzlLd2FjTGtUQkJlZFRaNzNYcVhCRlJNN1dYSzlRRGdGcjdEWnB5b2h1ZVVGeVl0QmplRWVmMGcxZkdTVXE2S1Y4WnYxM3hOSzJfaV9uRTBMTy1kX0taTnFLb0lYeHZaSUhxN0ZNT2YtcVh4a2hLMTBHNUZNZ2dMRHBOYmFlQUcweHA2S2IwWW1XR2RYWkxJcm5SS3VyemtidnQtYUFaQXZ1ZVg0amRmVmF1TWFfX2oyUFVMVWc?oc=5",
    "source": "The Jakarta Post",
    "sourceUrl": "https://www.thejakartapost.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-08T07:18:05.000Z",
-   "summary": ""
-  },
-  {
-   "id": "9f0078062288",
-   "title": "New York Times sues Elon Musk's SpaceXSI for copyright infringement over AI training",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEsxb0dmT1hvUXJuNGdNSTVVRHNaeUpldEU5U09FeVBRUFFDNzJodE1JWTV1OGN6NnR1dzRVa19JS1o5TndBOEdaLTRxYXJSMEUwVHBZdldtemFhWVNJN3JzNzZKTkJZREY5Y1pEdUNFQ0I3cTRGOXRwVzNqbHlFOU1ualZDa2s?oc=5",
-   "source": "LBC",
-   "sourceUrl": "https://www.lbc.co.uk",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-08T07:03:55.000Z",
    "summary": ""
   },
   {
@@ -336,18 +396,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-08T01:05:25.000Z",
-   "summary": ""
-  },
-  {
-   "id": "41e90772010a",
-   "title": "السعودية تعزز العدالة الجنائية بأول استراتيجية للنيابة العامة",
-   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOYzZHNkdqcnRlaGlocEtSbG9ZUXIwT2lXZlJ1NmpGR0dPaFpnZkhJbUlOT2xodWZsZDhnYWVOMWxTMVZPbDk5WlllZVRFdUQxYmZISXFKTURaalRTZ1I4d2IzYWhvbTMyQl9aVjRGWnV1ZlRKa0xzelZ6MDFnblFLVmNfeHhXUnBPUXNCY20xRnA5QjNqWU02TkVFajZtLUt6eUhEdFlIV3pSVFZKelBVdVRLSWxWTmRzVm5oNTFkeXdPa1NKbHhOanhvN0VTay1FbmgtQ3k1bVRSODlJUVFSRjBXNk5QZEdBT1NpclVWVkhONERjN3VPOTBkeEQwblVqZDdzS2U2bHZoU2NBV2c4c2RHamhVdHlUV1dPaGVmWGpuRzQwa3IyQ3lVSDVRbjdKdTJCMDJubTJsLU9Jb0YtU1FLZUViMVFDTk1XSEdmZi1lQXBEN0R4OXoxRnJVOUtxclRoVi1fR3FkbmpFRmFWRlN2SXdER1RjSTVBaUVtZzFPcW5PcThYQ3pteGdWS0dhbk1IODd3NjBacUZsZDBtd0szWnZ5TTFJRWZCRmp0Z3NlbEhybVI4TVdPcmU3S0hrdDZOZXZyZ29iaVFDWE93YnM5eHQyMXRSY25UZ3NVR09zQi1hWU5MY1huQ3hnQmVNLS1ZLXVjWUNJTVZsVkNwM092RjQ5Mlprejh3eXZleHQ5U2dyN0pjaC1EZ2dPTXEwWFBwaVJkalptbWdnMW5wZ1JBaHdMN18yTThrZ1hWNnBmWkVMSXJGZ0xKaFZndi10Q1I1UDVwMlVMNjhkMFl0X0NnejcxSG9HVkVSbkxpRG9XSGhXVzdUN3pkdFBqRUhkdmY1dExZamllY1EwcVE?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-07T22:23:42.000Z",
    "summary": ""
   },
   {
@@ -555,42 +603,6 @@
    "summary": ""
   },
   {
-   "id": "27603455edfe",
-   "title": "Should Patagonia Have Sued Pattie Gonia? Trademark Enforcement, Rogers Test, and the Cost of Being Right",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmVVM0VzZG9DdThhdDRtNVF5cHd1R2tjdEppUzFpY2hlUDZrTXNZVnhrRk1DMHpWdlFhc2hXMGFmWkhvWlJBcW4zYUlldnVxU2xFVXBYMU15RFVUczNMZTFoRzBwSXFUaFMzSmVEMHItcmZGcnVTckRvcGhBZjhobFJBWlFhejhWRXZrNVlvRVM1YWMzNENXYQ?oc=5",
-   "source": "JD Supra",
-   "sourceUrl": "https://www.jdsupra.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-06T10:27:22.000Z",
-   "summary": ""
-  },
-  {
-   "id": "fcc4287526e9",
-   "title": "Suggestions for the development of Ho Chi Minh City: Taking decisive action against counterfeit goods and building a strong brand for tourism.",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZmhOQ1lwOGRzMFpJZXMzWm0xR3o1U2hhd2NmS2xnTDBvbVFvY2E3MVhxb2k1WExFai13U1luMEN2RGhOTkF6YVdJSVQ1QXotWC1RY1ZHOHJfcEtUUTNnZUNRMkkzYm5KcHl6UmZEZ0JUOE1IRFRFNHY2Q0YxMjg0ZzdBVU9uTC1wdjdLcHdfUDBwU3lITW1FU0RHQlBPUWwxUG5NNnRtSkV5TFFLSnhoMTQ4MU1ES1FhNURuWDA3OXBkSG5V?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-06T09:49:43.000Z",
-   "summary": ""
-  },
-  {
-   "id": "7748553258ee",
-   "title": "'Copyright in China 2026' exhibition held in Geneva",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlhjSl9hcG9lVlN2b095NFdSVzZlZGJpQjRqMzJTZXlOenVGY0FxRHBaSWxtUERaR0pyWHh3aE1SR01pa2w4NGt3dEVuU2t4RkpBdEIzUzFMRGtXdlNLQWtsOEhDRi1JSUhhYk1hTkFmNWl4ZlA4cEQySUM0MGdaRkZlVExYVE1pWmVJN00wU3o0dTBYaFZuc2oyZDNneFR4RGxFT2lNSzdUTzJqM3owLUhUbW95UQ?oc=5",
-   "source": "CGTN",
-   "sourceUrl": "https://news.cgtn.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-06T09:05:04.000Z",
-   "summary": ""
-  },
-  {
    "id": "427c46783a2c",
    "title": "وزارة العمل تعلن عن وظائف بشركة تيتان الروسية.. تفاصيل",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0dzQ1RmZTSnpVX3RPUnVOODlYZ3Ewb0hKenZoN00za0p3c0o0R3pkb3hBQ2NZNkU1UlZ5YjJQT19TcUdmZ0Q4SjU4VVV4ZjJ0YW5r?oc=5",
@@ -612,30 +624,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-04T13:44:54.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ff670afa0c16",
-   "title": "يجمع بين شغف الفيلم وقوانين الملكية الفكرية كتاب \"سينما الحقوق\" للمخرج محمد راشد بوعلي",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPbW5aRk56c0lwbkJEbXlhaWdndUM1UWdoTkhIa2pVSVVGRGNIMHNZMjdBSWZCZ3hFUko5VFRZSWt3endlWU40YTdkbXhVbFpoQy0w?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "sourceUrl": "https://twaslnews1.twaslnews.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-04T13:42:57.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5f81c2c2e3d4",
-   "title": "النيابة العامة: مصادرة 140 مليون من 4 جناة احدهم سعودي وسجنهم 24 عاماً",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNR3RwY2RNWnFiN25oeFctdDhwTm9nYllFMDEwbmtjQkctNGdrXzltNURMVjMzSG1TZldMeERmLXY4cWt2QXVTaUNaWGotdE5hS3dtMXpsU0paeHpTQnZua1oyYmJmT2VNVmFLNU1uMWxLR2FCM3ZudnNtcl9kaU5YMWhQMF9ld3AyQWJjN2xhc3Q3b1BIZnJYSzUwMExmMWdETURVY2VPckl4Sl9tRGJMVjlZY1VzWGRVN1M3RjdMNVIteUsxQVNMWFMyUkpGV3hNc3F1T2FzYXJuYWI5cmJmS0NEVWRLdEJ0QXJwWVpWMlZDaHR4RlFRSlZWM0JZUHRN?oc=5",
-   "source": "صحيفة مال",
-   "sourceUrl": "https://maaal.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-04T12:57:47.000Z",
    "summary": ""
   },
   {
