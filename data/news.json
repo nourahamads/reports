@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:56:49.134Z",
+ "updated": "2026-12-17T22:00:10.700Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,69 +9,165 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 63,
-   "kept": 5
+   "fetched": 51,
+   "kept": 10
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 66,
-   "kept": 1
+   "fetched": 52,
+   "kept": 0
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 70,
-   "kept": 57
+   "fetched": 56,
+   "kept": 46
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 35
+   "kept": 32
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
    "fetched": 73,
-   "kept": 46
+   "kept": 47
   },
   {
    "id": "labor-local",
    "ok": true,
    "fetched": 60,
-   "kept": 13
+   "kept": 17
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 54,
-   "kept": 19
+   "fetched": 53,
+   "kept": 20
   }
  ],
  "items": [
   {
-   "id": "a3b1ea31b739",
-   "title": "عام / \"الملكية الفكرية\" تمكّن أصحاب العلامات التجارية من تسجيل علاماتهم دوليًا عبر بروتوكول مدريد",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8tOE8tT0cwX1ByNXc2YXIwVld2aWpsSVlYRFVXVE5NWkQyVDMxeUJiRC1VX2tTU3YxRUFTLUhfY0Y?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://spa.gov.sa",
+   "id": "c6f3c4862c39",
+   "title": "الهيئة السعودية للملكية الفكرية تطلق التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TVWcxcnlRUVhTYWtuakFqMG9JMktVTDhfSDM1aTNoeHNKWm9sUW9RZ2ZRT3ZrUFB6aUpEZktZb1NwUzRyb0Z3ZWI4NUY1TVVI?oc=5",
+   "source": "صحيفة جدة 24",
+   "sourceUrl": "https://jeddah24.net",
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T12:20:50.000Z",
+   "date": "2026-12-17T21:38:09.000Z",
    "summary": ""
   },
   {
-   "id": "fa9e0573be26",
-   "title": "العلامات المحلية: برنامج بمليار جنيه لتدريب 7500 علامة تجارية",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TYld5T3dOVUIwZU1UTkppd0p5ODB4UzRCbVRQZU1EUER3OEpseXhZekN6dm1BelRlOVk1U0tMMzM5dUJXU2p0S0Rqb0pDZTBVQ1dSTHZfdXdBLVdpZG9HUGw0T1FaY014RjA4?oc=5",
+   "id": "1534bd7c382d",
+   "title": "«الملكية الفكرية» تفعّل التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MOGw5YmhZNGpOMmpOWVZKdEpJZXRvNUcyNklPc1ltdmdENkhPWEVOaGhQaVBTVDFSLWVWRWxoVlVqVFRXV2NkaTUxbG1aX1B4?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T21:35:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "9972bfabb87a",
+   "title": "الهيئة السعودية للملكية الفكرية تفعّل التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QbjUwc3dmd2hoeXdRU3A0eFp0WDhyeV9zT2NueFdxOHdpTms3S2l1UGctd0tFblExMTYwdzNfQnBsblpZLUtYVzBpaGhOZVozbDB3?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "sourceUrl": "https://twaslnews1.twaslnews.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T18:21:53.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1f061671597c",
+   "title": "2,600 ‘dodgy box’ accounts shut down in garda operation targeting illegal streaming of Sky TV",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjFZSVNldk44ZTFJajQxSHdyaV9hajFzZDhDRl9xU28xdHJFaFoxTHVielE4SGo2QkV3YXo2NEszWFlDeFV0UUwwWW1JWUZWNVhEVU5pLUlrSFFaUmtRbUgyOTJkRDkwVUxTMDlZYmdpUWtob0U4Q2d4eTI3eFFnMVFHWmtQOWd5MDFLWHVMeDBpa0pZMEE?oc=5",
+   "source": "The Journal",
+   "sourceUrl": "https://www.thejournal.ie",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T17:41:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4f9de25736e2",
+   "title": "Major illegal streaming service shut down following Mayo seizure operation",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSzhySmxCNFlmekdtSDA2aGZXUHd3T3NmV0drVjU1UFFTVHNRYkpxMWpPUDN6RHo1aEhTTlYyQ1dVT1J0Q1ZrMUl6Qk52eXFfc0pvR0U4ODdaUGhPdll2QmplUlJVckNjU1B3U25UWUlOYXh3eVJlYWotNTd1d0xMcjVPU2hyQ3paM01Da1k4V0xkTEd0T2RGekN4OEZROVMtODZvVkg0WUd3RlVLeDlwRUtza3JEMV9Zcms2OGpWNkI2cVBJQkE?oc=5",
+   "source": "westernpeople.ie",
+   "sourceUrl": "https://www.westernpeople.ie",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T17:16:52.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4405ddf357ff",
+   "title": "الطالبة لين اللقماني بتعليم مكة تحصل على براءة اختراع في الطب الدقيق من الهيئة السعودية للملكية الفكرية",
+   "url": "https://news.google.com/rss/articles/CBMiqgZBVV95cUxPTXFuallEdGZGY1pLdWVLTFZjYVdFUGd2VDZtUGtlTkNZQVJrOUk4S3EwMm9yUUlOaktnUlNkeGlnbEZUWDZRSUZqUjdVT2lEYVV4a3FpZ1pxdTV0NFFZMzNHdjJDVHMwWGJhSjcyWXZTbjhXbnBGaE9fX3I0Q3dpWTB5Sk1SUm5mbUk4R05PYXlybHdhc0hpOVJjRG00N1E0T3ZNV0xGc1hXWTQ4NlE5SENKMFFVQXE5anQ0bHZjT3prMmZ3d0JJdVdMWjc1SHBJTHR3QU05TGlZZUIxYTI0N05UejNnN3RrNUVJOXFlTW8tWVgtVE44RkVDems3RG1GUXpwblNjU3RELWNDUW5iY0g5R0hXQ0psYUNqTm1hYXlXRzlrZU11ZmlHcG9rLUNRR2NPbkpXYlBWUWRZTVJJODZrNFZUQzR4VTBDVWp4Z2FzXzdSZVJBQ21waUYzcEdzSjVZZUV4c2NmbmduMEYzeWgzUG5IeXlLMGZ1X1N5ZTBDcDZhMmR5S25pQ0ZJSDVyWUxqMmJwaWdQcVU3eDVQdmhkMGpwd3o5SjZTN0J4d1hRZkU5bVowZEozY1ZFRmppN0VpUVNGY1B2SjdLSEdUelVxRnZGdUhTa0FrS09FOHlQQjA1aUxMNjB4YzFiT1JqYTZqY253US1RMmlQeV94ZlBMN3hkaVpiellPM3czcFJFR0hIV00yZ3NyQWJMRmJKR2xqVnV2S29BVExUR3FZVU5pZGZiV1RueG9Qa2NYZUhURHdnWmFIRmV2bmpDTVZYZFgwWVF3Wnd0WEF4U1Fvb0IxYU9FUGdvajdlS3RWalNTaXYyNDBoTWdNLVY5bkNuZHNldGk0TGxnQlkzZkVoVEphZlZaR2hPSmRWUnpZcnZhUkdYSkVqdGVqNDFLQlgtMENlMXV1UWJTYXRzbndiellNT0Jac0RRUU9DSDlZN0lWSDNnSTlULXFLdlNXMnBsMnU4YzIySmJhYmtONThzYzgwWGd2dzExYkhFUHJHRXNWYXlRYjlhY215VG1LdUF6QkRyNDFpa0I3YVhmR3ZYWFR5cVdRUWxoTGc?oc=5",
+   "source": "صحيفة الحدث",
+   "sourceUrl": "https://al-hadath.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T17:07:09.000Z",
+   "summary": ""
+  },
+  {
+   "id": "f2737305527e",
+   "title": "SPFL press release: Illegal streaming",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WLUZKNGpQcU5QcWs4bXdmemtWMzRJOEdsWlJ6WjNOTEFoMTdkTWZadmhYLWhWZTR6T3VURUVOZDlPOFR3ZER5V3A1M2lVczViSzVlYlI0X2hDX2lRYmhodXV6dnJ5TTAzcnBSQw?oc=5",
+   "source": "SPFL",
+   "sourceUrl": "https://spfl.co.uk",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T16:03:26.000Z",
+   "summary": ""
+  },
+  {
+   "id": "c30e70b1da58",
+   "title": "Peer To Peer Network Advances Patent Enforcement Strategy Following Discussions With Intellectual Property Litigation Firm",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEh0a0tqbWxfVGdKVWthNlFESl9YR3BONjF3VE9VeUVGNXF4bDh5bV9KSUsta01ueEEwZUpMZmNGSVJVX3hMV240d2xySXA3bHRRX05pZ25CcV8tdzN1X0QwVmsxb3p0LXZJWWJYSEtUZkYtU2stRFVCVW5ERnRIVGd2dTRjVGQ0QVpMZWpmRWs0VmxETXNpdVhQb2VpY0NwaGwybFNEbnkxclFCYlV4Y2RjZ29sTDRXRktCLVdZUTRtZ2d2UWdtQmhhWXBuRWZhcnBHaHJHOGRrUnJqWjdmeXl6dnI0YnJqV1Y1NnlEWU1mb1gwZHJPRUczOUt4NGU2TEE?oc=5",
+   "source": "Detroit Free Press",
+   "sourceUrl": "https://www.freep.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T15:44:54.000Z",
+   "summary": ""
+  },
+  {
+   "id": "553050906127",
+   "title": "ECOVACS Robotics' Journey from Suzhou to a Global Trademark Empire",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFA0WDl4QzkteE1mclkwUXA1aFdhQTJjeFk2Vms4SUtMczNlbXB2MVBKZlRtLW1tN0Q3UExYTzg3c3d5VExBbnZEMmdZSXBiU0gtU1I2VU5kX2pzdGRyTmNOdVJvUTJGMXFRcnVkdWZ0UFB1dVpac1k5QVE3QzF1ODFrTElGa1N2Rkw1dFpwZ2xWUDJHbVBRZTA4RXhuWEZtSVJwZDZnbFBuNDA?oc=5",
+   "source": "WIPO - World Intellectual Property Organization",
+   "sourceUrl": "https://www.wipo.int",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T15:14:20.000Z",
+   "summary": ""
+  },
+  {
+   "id": "944667eff8ad",
+   "title": "الملكية الفكرية تتيح التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb3loR1drUUNQZFJhQV96SGpkbGhER1pDTVJiLUQ5dDNBaUk1MUpjLWZNX1NwUTRXQjI5NWhTTmVhRjBqTWcyTXBGZ0dlU1didVJoRXZ4eUVKWGJOdy0xWklqVjFlbjVaTWdXU0FSaC1CYmRQb2N6VmFGWGFBUXlXR2xzOXhRdXhCaktPRQ?oc=5",
    "source": "أقرأ 24",
    "sourceUrl": "https://iqraa24.com",
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T11:08:41.000Z",
+   "date": "2026-12-17T13:17:11.000Z",
    "summary": ""
   },
   {
@@ -102,7 +198,7 @@
    "id": "87bce96d72ea",
    "title": "النيابة العامة تكشف ملامح استراتيجية تطوير المرفق العدلي بالمملكة",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02RjNxVEVkNHc4b181N013bEVNQy1pelFwcVB1Y3FIWVFCYUhDY045M281N3VVQm5fOW1UYmttY0h6eVRZVHNB?oc=5",
-   "source": "سبق",
+   "source": "صحيفة سبق الإلكترونية",
    "sourceUrl": "https://sabq.org",
    "scope": "محلي",
    "topic": "prosecution",
@@ -131,7 +227,7 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T06:51:05.000Z",
+   "date": "2026-12-17T07:13:31.000Z",
    "summary": ""
   },
   {
@@ -279,30 +375,6 @@
    "summary": ""
   },
   {
-   "id": "20169c0cd059",
-   "title": "'100 Days of Deception' also pirated in China as professor calls out illegal streaming",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM0xjaXJUb0tEMjdUZExSY1NxWExsenZWdFg3UTlUXzNpVGRFeFp6Rk5DZzhiZ05pQWhtTkFTUWZfeFl6OEdySzFaLUVWT0x3ZVpXREJCdDljTTl3bTZUeEpNcmlybjFCZVRJZ2NqMXlIc2lHcjBfRTRGQm0wVm1QcjZqTFY0WU0zOEhMcDlvelhDd3puYTl5UkVPaGlqbHc5VzFXY1RzMnBfZW1UMVppVE9odEllbGx5R1UwNUx1TTlaQQ?oc=5",
-   "source": "allkpop",
-   "sourceUrl": "https://www.allkpop.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T16:48:48.000Z",
-   "summary": ""
-  },
-  {
-   "id": "bd481c267db5",
-   "title": "Yamaha Pakistan Readies Legal Action Over Trademark Misuse",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTlZYMjdIWkdSd3laZ0FfTmZZUUEwbHJtcDdyNzlKb0x3blNSN0VKckVuaER4WHoxcjhqeXAxUjYxQTdZaXpFb0pwMkFOenRzWV9oaGFaczBjeVVVRmNvZ0FobGJvWjBfbzUySG9yd0lVOU11NU90MkliOTBIajRjbFJ4alItZ0FDeHhQWg?oc=5",
-   "source": "TechJuice",
-   "sourceUrl": "https://www.techjuice.pk",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T16:41:50.000Z",
-   "summary": ""
-  },
-  {
    "id": "4e077a3e3bcd",
    "title": "WIPO GREEN Welcomes Mr. David Brandes as Ambassador for Switzerland",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GX21nYVVrQlpKQVRjM01hMzBrX1hKWGRITnduVVIyVnFQV2ZVcjVxZzdCS0JBb09ldzBEYS1DejdGZEh4NTFxRFh0OWM5bURsX1N1eE5VdTlKNjU2MW5RdzRRMDhlSWNIaDNmYg?oc=5",
@@ -312,18 +384,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-16T16:38:36.000Z",
-   "summary": ""
-  },
-  {
-   "id": "439cc947518c",
-   "title": "Taylor Swift Accused of Using Copyright Threats to Shut Down ‘Showgirl’ Lawsuit",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEh3WDkzZndBckM2U0t1M2FXb3BPLUQtdU9rQjNNZWRYbnV2czlOLVZmMnRnRU5zQmNrYy1HQmwwOWZ4WWNHanBaM0dVNnhJNDhfeDVDSmExYzhUUEdWNDFHNUZ5bGxicTlTa01wb285Zm9LV0lUa3JoZFM3NVhsejcyM2hiX0poZi1ya05jaV94OXZoZkc1OGpMNmI?oc=5",
-   "source": "Complex",
-   "sourceUrl": "https://www.complex.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T16:35:40.000Z",
    "summary": ""
   },
   {
@@ -399,30 +459,6 @@
    "summary": ""
   },
   {
-   "id": "8e7b36145ff4",
-   "title": "Clinical Trials As Patent Litigation Triggers: Key Risks In Enforcement, Validity, And Launch Strategy (Part Two)",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYjdNOUtBZEpsMTJLYm5HRUJHc1BFYVlrMHdEcWxMbERmaEFBUHRMb2JVSzNlaXJ1X1NCam9oWXNORkdlbW1IcTBLRWRfUU5nWWYzSU13c1hVaVpBNFZUNHplYzZybjZnbVFibjFWZE9seU5maDBjR21WdDRQR1ZHblEwTWI3UGdfMTYxeEl5eFBWTWlCN0hReWVCOVZLYzc5WlhyUC1iNHhwQ3llQ25qN2VSS2RHMnZUX2xCWFVObnptRDlsTFRsZzJ6OVZ3cVB6Q3hOeEVDS010LXgxQk5iYjMwWUZ3Umx6V1oxUFdOdlhRVGZ6UWljdnBBMS0tZ1ZPTXRKTzl3RnVNeUF5clFJ?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T09:32:29.000Z",
-   "summary": ""
-  },
-  {
-   "id": "49d8f0a06475",
-   "title": "Kim Yoo Jung and Park Jin Young's \"100 Days of Deception\" Also Hit by Illegal Streaming in China, Professor Calls for Government Action",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXY4aWpQVEZfZjVXN2RFVGhKNzBVYXI2d25hdlpWUjAwOHRyaVdfVE0tRTM4UmxORnlneFlQdG1rbnZUdk1CaE9RcDBpdXFGOEgyeDI5Nk1tNkVCcmxabzh1Wk1lV25BUFhhYjlldmJuc2oyV2ZUcWI1S2J6aExCMV80bGlmUQ?oc=5",
-   "source": "KbizoOm",
-   "sourceUrl": "https://kbizoom.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T09:28:28.000Z",
-   "summary": ""
-  },
-  {
    "id": "d87c5a2bba60",
    "title": "وزارة العمل والتنمية الاجتماعية.. قوى توضح استثناء بقاء العامل بالسعودية",
    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSFdyVlBURUlwT3RnZWlhVzl2X1BCUWd4bWlNdVJjbHhUTkV5bDVIRjg1N0VJbUEzTXNubXVfTXMtM0dFNzMzLVQtT2hQUGZONFcwY3BxZjNFX1RQeVd6QTlYWGFOc2J0X1U4MzM3NW5uRW1FY2N3dGlZcVFwNzJvLWdHNEJ1R3ZHMWh5Z01CX2tMSGpPMUZrcXBLRFV3TWhaOVlmd3VldFNWa1IzRnlVQjhOYmVUT0tENlZKY05fNU5PNWtxaHdhdG1vN0xBX2c5ejNQa3h1RF93YzUweGxrOGprbUd3TElORmZqeklDdFpTcy0wZEd3dHlMNHk1YWRxdE9vWWhTSlpqcUQ0bFhUS1lwajc4eGlNbFVoR19qMmRzcUMydE1tUTB4aUdCRWZKMjg1TmRkT1VxT0Zy?oc=5",
@@ -471,15 +507,15 @@
    "summary": ""
   },
   {
-   "id": "41e5ddaf388c",
+   "id": "b1a0edd9e7c0",
    "title": "النائب العام يرفع الشكر للقيادة بمناسبة موافقة مجلس الوزراء على إستراتيجية تطوير المرفق العدلي",
-   "url": "https://news.google.com/rss/articles/CBMinwZBVV95cUxONFVjbmM3T3I3MjV0by1NTzNKQVByeDRGcEdrY0lfZlUyVGdCQWN0Ukd0d2VnSHR4ZkctcjdLZTBqQllhZkZEdEtnZ21QVmVadjhRLW5kQWNrSTc1czh6VVFPTlR5WVhqT2pnbkNYMDlaeXhDSEZKTEkxVk1QU3FlMEZhaVMzYzRDNHVTdVRuSzNweHZxaUhKWGJ1THI2ZFJqNXZ5YjItamc0X0otYjMwc1JFWDdQWkpadkZVTUhMRWpHam5haTM4WndOMWxXMWVic09wZUVRS3BCeVE5RXRUaHAtQy1fTDFocjJFZmZuM0o2S0s5ZXpidEF6a2xia0pWMG91RkMzZ010em9UTWxDaXFidFY5Nk9VTWp6WmRsWmhyeERpRW8ycFVycV9CTEFiZXRla1RxbUg2QVIyUzRka3U1elZGeGRrWjRHU3c2d2xnZTJpVXpkMElpREpWRzdaS2QyS3N2MnB4STZRV1FNbnBqTzdoWHBpUC1qeDFkLVMxTlp3NHNIS29vZUtXYlNUZEluZDBPZzlEa1RZUHVuZTFOVDV1Ym1SZXNwbXg5UVFBOXBtbkd5ZF83V0phRlBUVE5PcTB4NG8tcmJVRTRTajMxbkFkRDh1REl1bF9xbEQtYndrZmZYdTZqNTQ4QUxvdlBDNnYtTkdEX0l2WWM4MU9QQ21XMTE5TFgyZjRsMDZ1Q3I3VWtOWkNtLUFKZU42cE5vWXktbFh5UXpLTmhWN0MtcUR4SjNFS29tTjh5S1lVczF2VFVrcDNibXpVZ1E4VTZOX0VRTUlzUWNWQUMwWHplQi1reTl6ZS12Q25LZVZ5RVJGSHlHcGMzRXBYejdUQnZlTnFuQnNQYWlSaUV3LUNfU3VlcTJSZEtZcnotRlIzM2l0c29zWFZ2enNRTmEzYjlJckk0QW9JdHB2SElDNkNCeXN3S3ZkWEhMVEhoclhuRnhuUjBQU2RFZjJybmtSbGRFYjVtR1ZDeEVTa2pjSU1zR01teHRYU0ZkYnBoU1ZtX3NqSWEwYjZwR1drN2hXeFpFQ2NSUU01cWowd3Vn0gFXQVVfeXFMT25wai1NRWZ2dURzV09pQXdPZGQtWHo5R2ozUUxLUUlLVlZIYmUzbkFfaUNabF9oblBaeWZMeHoxREZNNXA2bl9FQWtzTGxfaWRqaGw5THZz?oc=5",
-   "source": "جريدة المدينة",
-   "sourceUrl": "https://www.al-madina.com",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50Vi1LNHBPWEhtMVlwWjNMS3dkUjlUZmZHblFpTC1QXzF2RXFteFRFbm5yM0dKejlNSjRF?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-15T19:42:00.000Z",
+   "date": "2026-12-15T19:34:49.000Z",
    "summary": ""
   },
   {
@@ -579,6 +615,18 @@
    "summary": ""
   },
   {
+   "id": "807aa8df30f3",
+   "title": "وزارة العمل تطرح 1410 وظائف بسكن للمغتربين",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xNTVBYkpxRXAxMVRnQVBjeHQ3ajdKYW80bVRRcEpaejZzSlNOcXB5bC01TDFjRGNKalpmazV1c1FqeUxYcHZXOFg1SkdjaUdwMUdB?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "sourceUrl": "https://twaslnews1.twaslnews.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-12T01:02:11.000Z",
+   "summary": ""
+  },
+  {
    "id": "0292ed4d84b2",
    "title": "السعودية.. الموارد البشرية توضح شروط إصدار تأشيرة بديلة للعمالة المنزلية والإعفاء من رسوم التأشيرة البالغة 2000 ريال",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PMWVCdl9QblZJNTRSQ2tQb2dQNXFHQTluT00xYmxvbmVZakN4ZEs2OHktVm4tdmFqZURiX2ZYc1owRm5YNmhod1NfVTVqOFozdk5hZk9jazA2a0dQT1ZkdlRVdlhaSy0tZy1DZ1RheFpaNmdZeFdpdktDVQ?oc=5",
@@ -615,15 +663,27 @@
    "summary": ""
   },
   {
-   "id": "f0f66f086659",
-   "title": "تعديلات لائحة العمالة المنزلية الجديدة في السعودية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZOE5vRWhkaHZudExPLWJwN2pfQ1QzUzVNLWxMR05UQ01oNmwwN1ptNTFpd2tfTEZnTWk3RUFzaUJZdFVPa2RSWDFhSUtNZS0xcnow?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "sourceUrl": "https://twaslnews1.twaslnews.com",
+   "id": "ba844797e5bd",
+   "title": "تعديلات جديدة تنظم سوق العمالة المنزلية في السعودية.. تعرّف على أبرز حقوق والتزامات الأطراف",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZN0JlWTJpTXdmSk9vcFFwUF9SbHhXZU44ZC13WEJ1dlU3eXYxUlhLdEs3aENqR2dxNWMzdnJLX2VmTDVSYVhVcHNuVnVZWE0?oc=5",
+   "source": "المشهد اليمني",
+   "sourceUrl": "https://www.almashhad.news",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T18:05:58.000Z",
+   "date": "2026-12-10T04:51:38.000Z",
+   "summary": ""
+  },
+  {
+   "id": "63a21bfa83af",
+   "title": "السعودية.. الجوازات توضح شروط تمديد تأشيرات الخروج والعودة لأفراد الأسرة والعمالة المنزلية خارج المملكة",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zUzhVRnZraU5NS1hrQU1oTkRCZHBfc0VOVi1WSmZpY2tWYV9RaF9fYmRoWEtZUzFLbmVBemFRSkFDTkU4NDFrRXR2akFSdGZqdGk0VDJSZFo4NkJJd1BXc1ctM2QycEtMckZJYkNrUXJld21kc0E?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-10T02:49:42.000Z",
    "summary": ""
   },
   {
@@ -675,6 +735,18 @@
    "summary": ""
   },
   {
+   "id": "403aa287424f",
+   "title": "10 مواد في نظام العمل تكفل حقوق المرأة العاملة وتدعم استقرارها المهني والأسري",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwaGR4LXZwZTVEdFNFWEhNRElpWGtkX1JSQnpsN18yWjE3T1NWV01IdTBaWXlDdEV5WFJxTlo2MWVKUFVIVS1iM1hhemJuejdEVnfSAVRBVV95cUxOdktPOElOTUVwbnJHQ1k4MGllZDJIdnFPVmxjUkVPOE9IcTRCR09XSEhyaEN6THdiUUVVNHRMYnZoZ1ZDOFpSMFgxM25HVGhsdzVobHU?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-09T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "9caaa9bd32c3",
    "title": "نائب الوزير للعمل يمثّل المملكة في جمعية مركز العمل بمنظمة التعاون الإسلامي | HRSD",
    "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPUFVXWlNaTDNBYk9vZUtSVTJxSm43WDdOMmZ0b1gxdmg2Tk5xVk9OTEhPN0FLMjVjYUlSWHBRZW5Ib25QVGoxUHgxaU5rSy1KMGZrZXA4X2V4SzhadzYtSDlGRF9zTzlPZENWelhXb2Q0eTRrYjdCVUtVNUlJWWFET2dKUUFsYk1haUd1TGN5TjlLbnhtckZzcEV3MVBvVFdKLXNCaVdLNFhtV3ctcE51WUFNbkkyTUtKRlZQbjlwVENkTzFQa1VPdzI1U3o2X1l1eWY5RmU1MzBLWVZFOG85eG5QVHExOUpRLW1CS3I0Z2hOVDZjeUFvOGR4ZDJYVHNteWZxVUNwRTltRy1teG05WGVUeS1GaFdoSC11VW5oOGtIVkhobXhSRmV1aS1mSXpleVFFNkgxUy1BbWpUaHpPc2N2cWp0cmRWZWN6aFFNdHI2MGp4MlN1NjdydkdTcHh2X0V2NTNpbnpXVDBCQmlSX0tSMjVvQlNCY2cwYUpZYmU4XzliYUhFc3htdWZOZ01yU3YxZnN5T3Q4S3lxdFlzQndLTGVMalRxNnV4QzhxU3lseTNMaEhkVUNCUDN0Z0oxT1N1dTFIa3BZbVdIMTJoYXhxaTVRMEk5ejNWZzA0a0RwbDl1NjhuRHBKMHpvX0ZicVJHVy1VVUJDYlNiMkh0OFU0eXN4UnA0SjVqMTJjMmhUNFZQUFk1Zg?oc=5",
@@ -707,6 +779,18 @@
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-08T08:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7dec0a28c8fc",
+   "title": "النائب العام يكشف الاستراتيجية الأولى للنيابة العامة 2027-2030 لبدء مرحلة جديدة في العدالة الجنائية",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVZm9VM0FHbTZPMkRDSFhWUjgzZjRxaFJVajZ1UHRVM3pYbWlxdlc0VzJORlRyOW1fUFd1cUh5YjBIYURzN3BPTFVFN2dUeGxu?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
    "date": "2026-12-08T08:00:00.000Z",
    "summary": ""
   },
@@ -771,6 +855,18 @@
    "summary": ""
   },
   {
+   "id": "f083a03f3510",
+   "title": "12 هدفًا.. تفاصيل إطلاق الاستراتيجية الأولى للنيابة العامة 2027-2030",
+   "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxOLWVTYXZ2MFZOYUtDUzkxSF96UVZZWTZ0TTZnTFg4d256VXFma3VUYm1pUGRDbWxKbmtmY29Md18xV0EyWjJ1bW5Udy1RX0dlSUlFS3lyVHZrQlhENzBpYmg2eHhjWWlqZWs4NUNEMUg1UEVVcUJBSUNfcmNZQW5nanFxbkwxWVVxWlg2aUEwamlHQjhQY3BtbEt5SElkSFhGU0d0UXFmeG9hdFQtcVdpaU9HV3EyVWxrXzZRcGx6blhRdlZaMDMzNk1qME14TTNSOUsxelBCamc3VDMzNmhjcUh5WnhabTFnNWJMV1R6QTV6ZExuRWVBT2ZJaENZa2ZmVVhPcXdKc04tOFJZTllPenFpVzViMFNxUWxNNzYtWEtrSzBRZlpRT1l3TVlGdVczNXNBdmR3N19tSktNNFdCN095em9YdnBac3pYNVE5VVB5am1PVnZfekVMeHd4a09YQ1ZILXlTVEpqY0UydmdkUk03SFlfcFFIVklzQjdxb3lNNWpjM2JFbWRFUTdEUF9QejJ6QUpLQ0hfckpOTlRvOU91eVh1QzlfbXM1MkplazF5T044V3NJNFQyS0FEUk9xTlp6bldJX2J2X2JPb1Y1LV9VaGxCQ3dYc05CTlJBVnBHakFkREJyTjllNUdDc1Y1dVZIeHF5WFM5R3hlbXZGOXFoLVpKeDE1M1Z0c2FORWd6aUlPQUJfVHlqSHBvN0cxdDhqYlpVSzlmMHZBek1Wam9vN0lCeHpqTnQwWlpaVjhkeXVBTzhxbW9UNXJBM09mbmE0VUE2T29IcW9PZUlzQzhCZFZma3NlMXliYThmWlFaWF9FNXNr0gFTQVVfeXFMUGtxU1dUZWdEUTJqVmk0N2MtT1FXWjVzYXc2dzVxYXkzYW5vc2ZUTGJsdk1FeWFNRnFmcHFOZVdZbEFzZWViclV4NWxjcFQ4X1RqRHc?oc=5",
+   "source": "alyaum",
+   "sourceUrl": "https://www.alyaum.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-07T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "f83a2ef52cb5",
    "title": "الاعتراض على مخالفة نظام العمل 2026: المهلة 60 يومًا والخطوات مجانًا",
    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRlZudmpPeUhicFJzQnVtbXFBYmpyVDc4MDh0cndnZjN6cmNndDhGZW1jTXl3Q21jUlBYbU9Rb1FlMW45WGJTUmFLWDg4VDNhTEdoNGJ1TE5hOGlOV1BicE5HdHpDX0E1MWpRNV9WRTBjUW10RzN2cGc5R0xrbE1DSGNBYlNsN1R5aWtLajJBa1NQVk1ZRVdKTmloaUluanpjOS0waXNEN0IwYUpUdzhpYndSQ0N2QXZJTm85MUltNkZ0emNqR3R0Um8wOTdzcmhmUFV5SVZidnpMdzQ4RnV1TTVQR2VrTGRlZzdjREY1bFVNWm5XMVk3d2dndkktaXVyb2lUWm1odVozTWRBSHNBeDlmYlZ5TlZfdmtmVUNxSGtKOFhkTTFRSWlMTmQ1ZmpzTTdnWEVQcGxINGtoRlQ0d2UtSkhoR2c?oc=5",
@@ -780,6 +876,18 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-07T07:51:29.000Z",
+   "summary": ""
+  },
+  {
+   "id": "427c46783a2c",
+   "title": "وزارة العمل تعلن عن وظائف بشركة تيتان الروسية.. تفاصيل",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0dzQ1RmZTSnpVX3RPUnVOODlYZ3Ewb0hKenZoN00za0p3c0o0R3pkb3hBQ2NZNkU1UlZ5YjJQT19TcUdmZ0Q4SjU4VVV4ZjJ0YW5r?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "sourceUrl": "https://twaslnews1.twaslnews.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-05T08:40:30.000Z",
    "summary": ""
   },
   {
@@ -795,15 +903,15 @@
    "summary": ""
   },
   {
-   "id": "46dc2a42e767",
-   "title": "العدل السعودية تستدعي محامياً وتحيل منتحل صفة إلى النيابة العامة",
-   "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOdXhoMW1ZaFlfUnozVzlYek5TZGZlV3dsOE96a3J6WGhqWnE3UDM2QnFpVUtTWHd3SDJiRkVKNHkzRjI0clNOQkRCNHZXNTZ1NkZQVW9GWUx5eVVxYW9WX0hvQUJfTG4xZHI3SkJJM2FVazBORHB5THJFRG5udW14UzdOUWl1SkJDWDYtdUd1eXVuOHB6SmdDUVJyY1g2aDdEVnBjRTF4S3p6TElFaEV2VGU4Q2FKSFhGN0IwdTktSmVvdEJoTGZDM1poWVE1aHpwQmFzUGNGR08tN1RKbUU1TUtaM3Y1N1BVTFVEdHNSTGtudF9VUzV4ZmdPa0ZsQWVvX012Rnc4bUZHMHRVZkE4b0tvdGhYMW1mRXZnLXN6VGFRb3pPTUZjVkktVUxUNG11d3BmMGtLMFhHTUQ5S0xfcHJNZE04dTNqaWRBQlpJcHB6d2g4MlNOY2xfSU9DZlNnSEc1RDZjY3pPVUtNNngtOFpkOGNBQXRCeXdiMHVMcllMZzdqOS01RUNEMzhQbnhxX3FXRWxmVXlMQldyZUZ2anJYRzBxbkYzYlZmdFdsblNERnBxYzRzenBYbTZZT0w3YjRxczZWVjdLRXdIMjkzcnlHMHZPT1B5bDVlSFFhRk9GZTF2R2M3Q042R2lkWmlUbVBWa0Qtb3lDdjRaeTdlbEJ0ZzR4dnpOWUFmam5tS2lrZVV5RXU2TzhR0gGfBEFVX3lxTE92MXZMTHRYSW8xdW9NUTVyME43U1REMTZnaVZNRi12cUlzRFYxZzA0NzREeFN4OG1PblNTQlBHNmRXSkZibkFfWlRnSWhGUWdXY281N1RyQjNGS1A3VHpwLXNubUtKaEVkMG5XVjltN3FvNnZ0NUFUQkNmSnVlUVMwQThSam1NdWRUQnliWTE0SU9aeGV2a3FZdDV1RjFQZm9wRk53Szl3aDVGRm5kRmhSWURBRUhtSExWOEJrN1pqbER3T3lMaC03MnNOVHJySG9VYVp0LVhiNE9CcFNmYzlqbmRqbzdqTWpNZ3RJazkxMWJsX3NLM0RtdzI3RFFEaUw3cklRVVI3ZzlWWlBkWE03YzlKeVpVRDl6VTdEcF91LU9VQW9qNVRFSms4T09Xejh1NUZCT0ZKVUp6VzZZRzdfT3VwQ2ZHQnZsTzF6a29QZ29DTms5VTIwOUVJTVZvUEliQTNkX1FFZVpDZXYyS0RyazBkSjgwcW00YThXcGo1SVBHbzUtQkRuZkFwSllvSElkUVVTLTVDd1FQT1JleTBXMm95d2ZObXRtVmY4QVpqdFliTExuQ0lkYVZLNV82OVo4V0laWE0yME5OWG8zNTM3Rl9fSGdCd3Vya3VteC1iTnNUVGNnSkRseEF5Q19KZUc4azdjM0M2bzJ0TmVpM0c1WWgtbmczQ0paMlFsU241dHFfQlRwNUhKbldEVkttNA?oc=5",
-   "source": "العربية",
-   "sourceUrl": "https://www.alarabiya.net",
+   "id": "f6c6def90ae7",
+   "title": "مجلس إدارة الهيئة السعودية للملكية الفكرية يعقد اجتماعه (الثاني عشر)",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02bjFKZ1B5akxmSjlLcEJhR3E2MEwxeXRGQlhiWnZLMy1iZk5UTEFVamlUTVJBT3A1bmN1bTY2NFZKVlcyTXA1YQ?oc=5",
+   "source": "صحيفة الشمال الإلكترونية",
+   "sourceUrl": "https://www.alshaamal.com",
    "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-03T14:18:00.000Z",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-11-30T08:00:00.000Z",
    "summary": ""
   }
  ]
