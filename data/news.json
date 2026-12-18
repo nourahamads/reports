@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:15:20.394Z",
+ "updated": "2026-12-18T12:38:05.967Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,47 +9,71 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 44,
-   "kept": 9
+   "fetched": 51,
+   "kept": 11
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 47,
-   "kept": 0
+   "fetched": 52,
+   "kept": 1
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 57,
-   "kept": 47
+   "fetched": 59,
+   "kept": 51
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 32
+   "kept": 31
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 75,
-   "kept": 47
+   "fetched": 65,
+   "kept": 39
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 57,
+   "fetched": 56,
    "kept": 14
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 47,
-   "kept": 18
+   "fetched": 52,
+   "kept": 21
   }
  ],
  "items": [
+  {
+   "id": "845b131a271e",
+   "title": "Gardaí shut down 2,600 dodgy box accounts in major crackdown on illegal streaming",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zWEE0OVpUZ2VNbmZ2aTZadkQ0RDNmMDNQVHNBQTdGQmxhVnBST3ZNWEkxTDVfNk9TX1RPb1p3TlF2Tk1GblNUQXVQTElCLUtvdUE5NnNWTlEtYUFoYXVPQ2x3aEJXLWJWaXB2M21SVTZsWm1pRVlDRC04NA?oc=5",
+   "source": "JOE.ie",
+   "sourceUrl": "https://www.joe.ie",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T09:08:32.000Z",
+   "summary": ""
+  },
+  {
+   "id": "040944b1e5d2",
+   "title": "​Newsweek Sues OpenAI Over Alleged Copyright Infringement in AI Training",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXdhaHhYOS1nZkZHRk1TY3d4eU5oRVotMVBHQ0tScnVFNW5jTnRNZkpBaXBBNVh2TVhsZ0JGN2JhMzY5U1dIZHhoejdfamRubjlNWTNhUnQ5Z0JPSlp6NDlxeDlzS0lsemVHYlZ3eEc4blVyR3FiMlV2ZUxOWnNXXy1ub0hwamJWU2QyUGszaGtmT3RQ?oc=5",
+   "source": "The 420.in",
+   "sourceUrl": "https://the420.in",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T05:53:37.000Z",
+   "summary": ""
+  },
   {
    "id": "b40555594820",
    "title": "Central Committee Meeting: Vice President calls for stronger intellectual property protection",
@@ -59,7 +83,31 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-18T02:48:45.000Z",
+   "date": "2026-12-18T02:48:48.000Z",
+   "summary": ""
+  },
+  {
+   "id": "fed5302c1298",
+   "title": "الهيئة السعودية للملكية الفكرية تفعّل بروتوكول مدريد لتسجيل العلامات التجارية دولياً",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5TmxfQXBCcFpSelBxSzZtX2hCTm53M1NVd0pEczlRM3d3YTZIRXQwVmNCWEJRYllmakJpTmU3VTJxZy11YTB2RFJPMS1XQjFi?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T01:04:08.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4f9de25736e2",
+   "title": "Major illegal streaming service shut down following Mayo seizure operation",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSzhySmxCNFlmekdtSDA2aGZXUHd3T3NmV0drVjU1UFFTVHNRYkpxMWpPUDN6RHo1aEhTTlYyQ1dVT1J0Q1ZrMUl6Qk52eXFfc0pvR0U4ODdaUGhPdll2QmplUlJVckNjU1B3U25UWUlOYXh3eVJlYWotNTd1d0xMcjVPU2hyQ3paM01Da1k4V0xkTEd0T2RGekN4OEZROVMtODZvVkg0WUd3RlVLeDlwRUtza3JEMV9Zcms2OGpWNkI2cVBJQkE?oc=5",
+   "source": "westernpeople.ie",
+   "sourceUrl": "https://www.westernpeople.ie",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T00:21:13.000Z",
    "summary": ""
   },
   {
@@ -147,15 +195,15 @@
    "summary": ""
   },
   {
-   "id": "4f9de25736e2",
-   "title": "Major illegal streaming service shut down following Mayo seizure operation",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSzhySmxCNFlmekdtSDA2aGZXUHd3T3NmV0drVjU1UFFTVHNRYkpxMWpPUDN6RHo1aEhTTlYyQ1dVT1J0Q1ZrMUl6Qk52eXFfc0pvR0U4ODdaUGhPdll2QmplUlJVckNjU1B3U25UWUlOYXh3eVJlYWotNTd1d0xMcjVPU2hyQ3paM01Da1k4V0xkTEd0T2RGekN4OEZROVMtODZvVkg0WUd3RlVLeDlwRUtza3JEMV9Zcms2OGpWNkI2cVBJQkE?oc=5",
-   "source": "westernpeople.ie",
-   "sourceUrl": "https://www.westernpeople.ie",
-   "scope": "عالمي",
+   "id": "b26e293552c7",
+   "title": "الهيئة السعودية للملكية الفكرية تفعّل التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QSTVDbVgtcUZ2dmh3NmMwYTg0QW81clpldFVNTnpYNTZNM3NvaE1DWEI4TndSRnZLcE1ZdUxCOVhRWkdxTXpGYTVPb1lFU1FR?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T17:16:52.000Z",
+   "date": "2026-12-17T17:35:08.000Z",
    "summary": ""
   },
   {
@@ -168,6 +216,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T17:07:09.000Z",
+   "summary": ""
+  },
+  {
+   "id": "023b31741b74",
+   "title": "NCC strengthens capacity to shut down copyright-infringing websites- Asein",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXpiOHBZZVBqeGdYeXk4clFIWUZhejRMVldpU0lPNktJYmExNFF1eXd1R0pISzl2LXk1OXJGYmhnaUhpZDVwcVRTSTdPSWg3WWRPb0JhcGJ6ZFRXcHZubGU0RDBJU3N4Rk85SVpaMEpObzE2bTJ0aDViV0oweDhFYUhYU1g4RktZdzV4bDVRdFpvRE95TzVfMTRTMkhKUHFtTmVrYTg2ZTZFNlNyREdyeXgycw?oc=5",
+   "source": "FRCN HQ",
+   "sourceUrl": "https://radionigeria.gov.ng",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T16:24:05.000Z",
    "summary": ""
   },
   {
@@ -195,6 +255,18 @@
    "summary": ""
   },
   {
+   "id": "e89419fcb33e",
+   "title": "\"الملكية الفكرية\" تتيح تسجيل العلامات التجارية دوليًا – واتس المملكة",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82UWZTUVpiSFJUZ0NCc2FOeVlpcmVLb1ktWUVYLWh0bG90a1h3YTNWbTlFT0stYi02X1hZ?oc=5",
+   "source": "Howl.Link",
+   "sourceUrl": "https://t.co",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T13:41:30.000Z",
+   "summary": ""
+  },
+  {
    "id": "944667eff8ad",
    "title": "الملكية الفكرية تتيح التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb3loR1drUUNQZFJhQV96SGpkbGhER1pDTVJiLUQ5dDNBaUk1MUpjLWZNX1NwUTRXQjI5NWhTTmVhRjBqTWcyTXBGZ0dlU1didVJoRXZ4eUVKWGJOdy0xWklqVjFlbjVaTWdXU0FSaC1CYmRQb2N6VmFGWGFBUXlXR2xzOXhRdXhCaktPRQ?oc=5",
@@ -204,6 +276,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T13:17:11.000Z",
+   "summary": ""
+  },
+  {
+   "id": "093121a4d292",
+   "title": "عام / \"الملكية الفكرية\" تمكّن أصحاب العلامات التجارية من تسجيل علاماتهم دوليًا عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fRlZQR2FPaVBhYlRMcXVVS2tCZTVCa1NIYjhaNHJRUUZvdlJnS2FrR3dUdnBPZlJXcmg5Wk5WcUlmVUNrMWc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T12:20:42.000Z",
    "summary": ""
   },
   {
@@ -252,18 +336,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T08:26:02.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4894124c558c",
-   "title": "Safer Festive Season: Gauteng police crackdown on illicit liquor trade and counterfeit goods worth R2.3m",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaW54LXFMcEd0Q1MxRXJ6ZlVSZGhwMUVVZFZsZldOZXJySDZMQnBsSFgxbXNjNjNMam5Tc0dCdnhIN3ZTY2F5ekNDUnJpT0RIcnN5ZUlUaXgzeFluMEM3eG9PMzc3dGprZU5URW1sdHNkbVhXM2U1dEpZN0F4Y0p1S1h3Q3pBS1lzOHdOeWwzLVdSSU5fa1RZY3dQMU9Wcjh2ODhsRlU0dGJMeUREdHQ3Qm1QcHdLa0J5LVFTVVBjYkY5djNIYWpqM010ZTljVG5GVjJ6M1F2WGt6UTZiODFQMTlpZ3l4c19seXc?oc=5",
-   "source": "IOL",
-   "sourceUrl": "https://iol.co.za",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T07:13:31.000Z",
    "summary": ""
   },
   {
@@ -399,18 +471,6 @@
    "summary": ""
   },
   {
-   "id": "16d1f3bbf197",
-   "title": "​Delhi High Court Sets Strict Jurisdiction Norms for Online Trademark Infringement Suits",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjhBX3Z6RzFCNWNUTEo2YnRNWk9pM3luRzQyQkZidk5QWm1BWEZjazM1eDYtb2JrT3VMM0h0ZENFVjFFbEhxdXEwUXdvM2FaZFV0WXVDZGVKWW93WGFWWGRpV09rcUlwV3Nfbm1WOFhyTHg0UE1WNmtZTWhncE5EODZFTnp6T3FKckk3SW00dDRoNUdtc0VKNlRfbGt0M1VwLUZ3Y2FSSmZIQQ?oc=5",
-   "source": "The 420.in",
-   "sourceUrl": "https://the420.in",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T14:18:25.000Z",
-   "summary": ""
-  },
-  {
    "id": "8951023e5c8c",
    "title": "«نزاهة» تبحث مكافحة جرائم الفساد العابرة للحدود مع النيابة الكورية",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hVk1ISVlaSEIxU2pVZWhVcGNvX1FGOVoyWmdUSmRGR3JUQ0tnYzBPblQ1REhZOWZhcGhKN1RmWTFvc3lVY0NDSm92S0lEU1VwckHSAVRBVV95cUxNamtDZ2l3M2NDWUZtb0hHdjdjQ3RPaTFwcjZ4akdrVUFEempza3hKeG40M3dxZ2NGMEt1dGRGR1o2Y3l4TUs2WmJaNEx2MzdGdzFpTzc?oc=5",
@@ -423,15 +483,27 @@
    "summary": ""
   },
   {
-   "id": "c0fbbf3c9923",
-   "title": "Online trademark infringement: When can brands sue to protect their rights?",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQem1fRnp5ejFIQTVTc3JkSm5CaHFDLVBDWk9NUFlyV1g5WDhpUWJFUm1PamluYVdZNVlFaml3anBHdDBCTzBnd25WR1lsM1gxUnQwWnd1X3h2ZkVXbkFENExnQUdZQXctMjNJTHAzeXppcUM0N3R1WTFQT3JyNWxHRzJzSXdMVnhMazRrN1JlVGVWZEM1R2dyWHc1UHVtbEp4U1lxeE1Qbk1ybnpXeDczMWZTMng2VUVQdFB2bV96OTJmbHNreS1FSkZPUDlva1UyT29fctIB2gFBVV95cUxQQ0dPcjNEU2FoYXNLbFNoZlk5eXV6RG5yYWJaSUY4bUsxekh4a21ac3Itell1V1IteFVCMEg0cmFXLUYyNTRDeGN4eHFtUDY2bVp3bGRQY18xUlRFUlBtcklMYy1yU0lYamNTMGJFOGE3VGNzZWJKRXJHTzJqdms3SUVBS1NKaTQ5WjZySnF5SFZQLUJNT2RUb291WjFLYV9IYVdyX0VraFl5Y09oRTIzWFNqbTFSX0RZLXItTFJKYVFPeDc2MGVCQ05ubmdZOGw5dVJTWVByWVZ2dw?oc=5",
-   "source": "Business Standard",
-   "sourceUrl": "https://www.business-standard.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T11:52:18.000Z",
+   "id": "26e8910870de",
+   "title": "النيابة العامة.. عدالة تتطور وحقوق تُصان",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NUWhiYmpRNF9rMWtTWGtnVUJVRlQ5WlVTRmYzbXdBRjJBcUNMU2FwYUhuYVRSUkZocy0xNHJHSUVvcjd5WFpv?oc=5",
+   "source": "صحيفة سبق الإلكترونية",
+   "sourceUrl": "https://sabq.org",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-16T04:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "df7333801591",
+   "title": "عام / النائب العام يرفع الشكر للقيادة بمناسبة موافقة مجلس الوزراء على إستراتيجية تطوير المرفق العدلي",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTNUROdjZacnViWm9YUlluMHE1U080UWVpVDhXMU5qTHNrd05QazdpWkg4LTVUcnhicDRqUmdGcDUwTTVHbUE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-16T02:19:12.000Z",
    "summary": ""
   },
   {
@@ -471,18 +543,6 @@
    "summary": ""
   },
   {
-   "id": "b1a0edd9e7c0",
-   "title": "النائب العام يرفع الشكر للقيادة بمناسبة موافقة مجلس الوزراء على إستراتيجية تطوير المرفق العدلي",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50Vi1LNHBPWEhtMVlwWjNMS3dkUjlUZmZHblFpTC1QXzF2RXFteFRFbm5yM0dKejlNSjRF?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-15T19:34:49.000Z",
-   "summary": ""
-  },
-  {
    "id": "168ba861c660",
    "title": "النائب العام: إستراتيجية تطوير المرفق العدلي ترسّخ سيادة القانون",
    "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQYzJuR3oyMzhBV1FobnBrMnJqVno1Qms3Vk1kbFZYeHBEMWVPR2FxeDFXQ2NscjVNVHRJQk1fckJ3a1o3aVNRU01iQ3p0V2hpdFM2cXltQ0Yxb0F6c1U5dEV1M25UNHZSLWNXTWwxYzVNbmhUQTZPSlNvOTcxcmlJVktfODloTzk2ZVBBX08tQXZJNmxaaWpPYUFUVS1oOUtuN0hZbjdzTEY2WWp5Wm9IbHg5R1UtaWRqaklTRDRhN3pocUc3aUVjMDRhRG8zSTVydjNhakxObm5Cc2xsdVdGcGdkQ3dkbmsxMVRHdGtIOTNnVTZlSGVjbnY3RHYtcWN5QjhHRUJpWUlYN3FzQ09MOTViWEhFdlV1SnRXamJHUlRNNGZUd3lQcC1GUlZpUnc2dFktYVEwS203SjZwbFdYU3RENmdSOHJTZzFrbzJfMkJxUjZ5WW9Vd2g3a1NvcXVvaEVkLXZhZk1hN0RmUGxxU3M3YnRlWXdVZV83ejdUYjVfaGxiQ1BHalVEbGFPelpvWGF1SUM2QW5hSGVBbGdLUk1OZE1YT3FKMXNPaEN6ZWNXcG9rVmRiLXJuelFfS1pyZGNpa1IyYUE2cmNI?oc=5",
@@ -519,6 +579,18 @@
    "summary": ""
   },
   {
+   "id": "46639be4be3d",
+   "title": "الخبيرة الدكتورة انتصار الكيال: نظام «رصين» يعزز قدرات الخبراء في النيابة العامة ولا يغني عنهم",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pOHRtb1FVdEJ3ejlzX2thU3FqQi12WDFCUVBSWEl0WWZTVkMyTXVENjFUWmhGdjdxazktZHJfS0RkOEFxem1SU3BKQUZ4cDU5?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-14T15:55:26.000Z",
+   "summary": ""
+  },
+  {
    "id": "802a37803dc4",
    "title": "النائب العام: العدالة وصون الحقوق أساس العمل القضائي",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZ1dfMnF0ZmhLeXA3SWhaVzZwN2lJdUVyZk10VGNacWkyNnlGZE95djdPMzQ5OG1LRlVQcGRxQ21jT2xvRVlFNDF0bUY3MWtMeUHSAVRBVV95cUxQZUNYaHBtTnF2YlB4ZFhlcFJnTUxqbmoybkJuUngwMGtBeTduTVJhbW9KYzRiMGpLUzZ4dXN4V3BseC1aY2tjQzZRQ19Gc2VyLW9fdjk?oc=5",
@@ -539,7 +611,7 @@
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-14T08:25:48.000Z",
+   "date": "2026-12-14T08:27:09.000Z",
    "summary": ""
   },
   {
@@ -651,9 +723,9 @@
    "summary": ""
   },
   {
-   "id": "832c466bc82e",
-   "title": "تنفذ بعد 90 يوماً.. 8 تعديلات على لائحة العمالة المنزلية",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04bWRCbUFrbjIzdTl5RDJzejZENmk4ZmJPTXBzZERxNXdRWUtIb2RhSXpRMExaNVBXQjhuT3NFQXBYZkZTQV94elc3LWdtZWdwdldvZk1KWGRRNFYzMmRV0gFUQVVfeXFMTlpHTF9BenF2bkZwdVhScmpQQ0p2dzFWNFdoYWk2TWtSZnlNN19uaFdyOTJLZHRsRU9NTEJ6bFVqWHpFLWlnNTNvWW91X1JRaHNrWThB?oc=5",
+   "id": "403aa287424f",
+   "title": "10 مواد في نظام العمل تكفل حقوق المرأة العاملة وتدعم استقرارها المهني والأسري",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwaGR4LXZwZTVEdFNFWEhNRElpWGtkX1JSQnpsN18yWjE3T1NWV01IdTBaWXlDdEV5WFJxTlo2MWVKUFVIVS1iM1hhemJuejdEVnfSAVRBVV95cUxOdktPOElOTUVwbnJHQ1k4MGllZDJIdnFPVmxjUkVPOE9IcTRCR09XSEhyaEN6THdiUUVVNHRMYnZoZ1ZDOFpSMFgxM25HVGhsdzVobHU?oc=5",
    "source": "عكاظ",
    "sourceUrl": "https://www.okaz.com.sa",
    "scope": "محلي",
@@ -663,9 +735,9 @@
    "summary": ""
   },
   {
-   "id": "403aa287424f",
-   "title": "10 مواد في نظام العمل تكفل حقوق المرأة العاملة وتدعم استقرارها المهني والأسري",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwaGR4LXZwZTVEdFNFWEhNRElpWGtkX1JSQnpsN18yWjE3T1NWV01IdTBaWXlDdEV5WFJxTlo2MWVKUFVIVS1iM1hhemJuejdEVnfSAVRBVV95cUxOdktPOElOTUVwbnJHQ1k4MGllZDJIdnFPVmxjUkVPOE9IcTRCR09XSEhyaEN6THdiUUVVNHRMYnZoZ1ZDOFpSMFgxM25HVGhsdzVobHU?oc=5",
+   "id": "832c466bc82e",
+   "title": "تنفذ بعد 90 يوماً.. 8 تعديلات على لائحة العمالة المنزلية",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04bWRCbUFrbjIzdTl5RDJzejZENmk4ZmJPTXBzZERxNXdRWUtIb2RhSXpRMExaNVBXQjhuT3NFQXBYZkZTQV94elc3LWdtZWdwdldvZk1KWGRRNFYzMmRV0gFUQVVfeXFMTlpHTF9BenF2bkZwdVhScmpQQ0p2dzFWNFdoYWk2TWtSZnlNN19uaFdyOTJLZHRsRU9NTEJ6bFVqWHpFLWlnNTNvWW91X1JRaHNrWThB?oc=5",
    "source": "عكاظ",
    "sourceUrl": "https://www.okaz.com.sa",
    "scope": "محلي",
@@ -711,9 +783,9 @@
    "summary": ""
   },
   {
-   "id": "7dec0a28c8fc",
-   "title": "النائب العام يكشف الاستراتيجية الأولى للنيابة العامة 2027-2030 لبدء مرحلة جديدة في العدالة الجنائية",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVZm9VM0FHbTZPMkRDSFhWUjgzZjRxaFJVajZ1UHRVM3pYbWlxdlc0VzJORlRyOW1fUFd1cUh5YjBIYURzN3BPTFVFN2dUeGxu?oc=5",
+   "id": "e9ec8fcf10c7",
+   "title": "النائب العام يُدشّن الاستراتيجية الأولى للنيابة العامة 2027-2030 برؤية طموحة لتطوير العدالة الجنائية",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXeXcyR3NrZ2I5by1DX09tZlBRcGVFZ0cxTkxibGVzSlBfMHltZnVDbWdoYUJiS2xOM1I4cjl4eElCaWFza21hdEF0aUVhMGNa?oc=5",
    "source": "https://alsaudi.news/",
    "sourceUrl": "https://alsaudi.news",
    "scope": "محلي",
@@ -723,15 +795,15 @@
    "summary": ""
   },
   {
-   "id": "e9ec8fcf10c7",
-   "title": "النائب العام يُدشّن الاستراتيجية الأولى للنيابة العامة 2027-2030 برؤية طموحة لتطوير العدالة الجنائية",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXeXcyR3NrZ2I5by1DX09tZlBRcGVFZ0cxTkxibGVzSlBfMHltZnVDbWdoYUJiS2xOM1I4cjl4eElCaWFza21hdEF0aUVhMGNa?oc=5",
+   "id": "7dec0a28c8fc",
+   "title": "النائب العام يكشف الاستراتيجية الأولى للنيابة العامة 2027-2030 لبدء مرحلة جديدة في العدالة الجنائية",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVZm9VM0FHbTZPMkRDSFhWUjgzZjRxaFJVajZ1UHRVM3pYbWlxdlc0VzJORlRyOW1fUFd1cUh5YjBIYURzN3BPTFVFN2dUeGxu?oc=5",
    "source": "https://alsaudi.news/",
    "sourceUrl": "https://alsaudi.news",
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-08T04:40:19.000Z",
+   "date": "2026-12-08T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -807,6 +879,18 @@
    "summary": ""
   },
   {
+   "id": "2c71c0bfbf1e",
+   "title": "النيابة العامة ووزارة الحج والعمرة توقعان مذكرة تفاهم لحماية حقوق ضيوف الرحمن",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MVEZlS3J0WmpxLXlLaGU4MTJic1V3YnhSOHBsT05RVHhVVnllZjE2LU9XZWJudV9nMjZuZVVaTzljX2ZXWUx3OVRiOV9GU3NB?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-06T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "0b85861b36b2",
    "title": "السعودية.. الموارد البشرية توضح ضوابط إلغاء عقود استقدام العمالة المنزلية واسترداد الرسوم",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zY2MybDctSmk1UzNUTG5kQ2Q1NE4yZHdLazRjNFV4ZWY3Z1pEX0h5c0NpUklvaUlIVGJvTkU0Wm5XT0lHcUUycUpTcjdXUnNxUmdZUlFxOWtTSUlxd3dvSVNsNkxvamdqZGhvU0xxZFNrNE9vYmpZMQ?oc=5",
@@ -816,18 +900,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-04T13:44:54.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f6c6def90ae7",
-   "title": "مجلس إدارة الهيئة السعودية للملكية الفكرية يعقد اجتماعه (الثاني عشر)",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02bjFKZ1B5akxmSjlLcEJhR3E2MEwxeXRGQlhiWnZLMy1iZk5UTEFVamlUTVJBT3A1bmN1bTY2NFZKVlcyTXA1YQ?oc=5",
-   "source": "صحيفة الشمال الإلكترونية",
-   "sourceUrl": "https://www.alshaamal.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-11-30T08:00:00.000Z",
    "summary": ""
   },
   {
