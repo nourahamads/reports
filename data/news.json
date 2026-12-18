@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:38:05.967Z",
+ "updated": "2026-12-18T21:55:24.371Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,19 +9,19 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 51,
-   "kept": 11
+   "fetched": 54,
+   "kept": 12
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 52,
+   "fetched": 53,
    "kept": 1
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 59,
+   "fetched": 60,
    "kept": 51
   },
   {
@@ -33,23 +33,71 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 65,
-   "kept": 39
+   "fetched": 68,
+   "kept": 41
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 56,
-   "kept": 14
+   "fetched": 55,
+   "kept": 15
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 52,
-   "kept": 21
+   "fetched": 53,
+   "kept": 20
   }
  ],
  "items": [
+  {
+   "id": "472b9e2e7b6c",
+   "title": "Can Acquiescence Preclude Copyright Enforcement? The Court Of Cassation’s Ruling In The “Bit Palas Vs. Sinek Sarayı Case”",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOeTFCRC1HMzN4bUpCdFNRVi05MXVXRlFtN2Itc3ZOaXhKdmRVelV5eXJtNE1vMTBrV0U5eGJKTnhkVWZPMUlqLWpkejcyb1RDakRHcjZ4VV9kQ1VkS3BVR251bE5QZHlxVkNYSWJKejhpT0RBNDg5T1pvY0pfM2dNcV85MS00S1VMeUVxaVl1TTFkeFRhSW5aLU9tenlHa1pYZjFIcXVqOW1rc1EyMzlVZFY1QkVqYl91X0ZLRHFZcjZfOU1ZOWhZZ1FZX3lyaHVxODRhWlk4eDhjYUhHc3UyZE5qSmQ2ekdPMldZU3ZYR1JhRGZ5YlNWai1uVTE4RnJhNVB1U1d1WHZVMFZsbzRQNHM2bEpKc2s?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T16:21:05.000Z",
+   "summary": ""
+  },
+  {
+   "id": "9246806ebb82",
+   "title": "Hailey Bieber’s Triumph In The Trademark Infringement Case",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblpkcUNCLUtvMFhPV1hyVFQzUElMZWM3QnY0V292SFhuVDdxS0w3bHQtcTY3TVBPR2hFQjY5X0NjOWU1Qk5OTGFVNXVfc2ZsdlU3ZFhsMDJMcVZUYjhITU11b0NVYWZjSGRHWUFvM3psTGZPS01sdTRldS1raGNoaTRjNk9QNm1vSGViNzY2dmdQVjV1dlNrdkpqR1cwMkVtT01IVV9xeUQwbHFQM2lBalNhenM5TkRsZF9HYXRPaXdsRTNIbF9HeU9raw?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T15:24:27.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7b933f253758",
+   "title": "Nick Muhammad Nadari sentenced over counterfeit goods sales",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZUlBNdGtiWHlPR2RGU0VrYXBQWkJ6WlJOMWYyZlRnQzIxanlXaTlZMVE4TlhJMXpRUU9j?oc=5",
+   "source": "Howl.link",
+   "sourceUrl": "https://t.co",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T14:27:32.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b28b8a930900",
+   "title": "«هيئة الإعلام» السعودية: إحالة مسيء لدولة شقيقة إلى النيابة العامة",
+   "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxQVkZwbmpaeG1nVkxYMWxjRWMzZjBQN2F1YlpDZWpVWkpfSkp2TDB6WGl0eDJsdXZUcm1MQy1UZUdLZkJWS29ocE5fSkI1QjFQQTJ4b1pGMEJyMGwzMFd6Tzl0NEpqSHNnTU5Lb0xtM19sc1RJS3RkeC1FZDNXd2ZvaHlKalU5YTA1bnplQ2tvNXloMktRUHY2aHRRX19xVkJqNElxQUthN1Y4Q2d2RUNTQzBxSGpjWDRaa25kTndWcnI4UHpEZWUzVF9QWnlYMktsbnNLeER6WW1iU1ZGTnQ1ZEs0SGNJTV9EYkRubVFUa1QzZ00zYlRmT0I3RFlST2hOUEJGaHhFZEJZelY2dG9LRVpsOUluV2NQaldfMVBNVGRPZFR6TnlsYjZCU3F3U0dPRUpZc2JldEE3Z0EzV0RyMmFnbHQteXNoeFRxekR5UTdubXBxNkx4ZlBuc0UwOTFPNzFfUDBTWEJ0VzF3S1BpaDNNMk5xX2hKZW9fRE9OXzVLakZ3bmczbkRENlI1WVdISGlaYmNlSFgzcGlTd1pUMktKM245MnRNalFydlpiWnJrcVpRRGtJS3FWcjBVM2VqR3pMTGpBVWthMmJRSlZjWE9wY3FzYWZGV195NXQ2VWU4UDFEZmFBekRfdjFBalZQMzJwbHFSUG41MFdsUXYycWE0YU5Hd2RTem9QY214M3lMNmJTeXBWeURSZkQxNHVacjZ4OXZTcjl2QzNxUW9CYmo5cWRKaXZSNjRDVWdtYlVmR3RCVFhuSkNYTWRyNGpOVnJXdVdrT01WS3ZDREdyUkIxcFNkNGZYTklJQjZCcHVnWExxRWRJWHg4ZVBYeGZNNTRCSG9QUWVpckVmRHVSQw?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-18T12:32:31.000Z",
+   "summary": ""
+  },
   {
    "id": "845b131a271e",
    "title": "Gardaí shut down 2,600 dodgy box accounts in major crackdown on illegal streaming",
@@ -60,18 +108,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-18T09:08:32.000Z",
-   "summary": ""
-  },
-  {
-   "id": "040944b1e5d2",
-   "title": "​Newsweek Sues OpenAI Over Alleged Copyright Infringement in AI Training",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXdhaHhYOS1nZkZHRk1TY3d4eU5oRVotMVBHQ0tScnVFNW5jTnRNZkpBaXBBNVh2TVhsZ0JGN2JhMzY5U1dIZHhoejdfamRubjlNWTNhUnQ5Z0JPSlp6NDlxeDlzS0lsemVHYlZ3eEc4blVyR3FiMlV2ZUxOWnNXXy1ub0hwamJWU2QyUGszaGtmT3RQ?oc=5",
-   "source": "The 420.in",
-   "sourceUrl": "https://the420.in",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-18T05:53:37.000Z",
    "summary": ""
   },
   {
@@ -123,11 +159,11 @@
    "summary": ""
   },
   {
-   "id": "ddb5f2058af6",
+   "id": "20f0cfb0b44e",
    "title": "Copyright Commission to Close Down Copyright-Infringing Websites- DG",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMktXZmc2RFk3WFF0T3lGRVBfZWRpUkFHWjNGX19qTEg4R1dtT2d4OUZKZTZfVkRsTUN2dDQtQ0dJVDlWYndmOGhRNDZ5bDdwWHZzdXdjOGdTWVAtZFpMdHdTMG1ySWhRbmhpY3Y0MnFlSDVIWjV0anhyeGpuRVR1V0NPYm5lSEVyNU9jMk1DMk85VFF0WVk1aUdBamhUaDlTdnhEcU1mVlpEaW4zdTlfcldhbnNnRVpSU1FycXpuVVo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV01VeDdfc2lOUDlheGltTTRnWUVRU0d1d1ZtQTk5VFl2WmVIbVNaWXJRdTdLeWJXZnFMZDFmMmNaM3dRS1N4YXo2bThRQmt5bXYxYTllbVZXd2E3ZG9acnZSdFhuS2Zza1UtMmgySi1NaG15dXFPdUN1V09hOTRxNEUtbmViME5CTGw0T2N6U0stbTVWeTNMZ19Pc0VnTzRIWFJ6ZUhLZnhpX2o1Zm5hTUVOZVkwU0JtRnRZ?oc=5",
    "source": "Nigeria Communications Week",
-   "sourceUrl": "https://www.nigeriacommunicationsweek.com.ng",
+   "sourceUrl": "https://nigeriacommunicationsweek.com.ng",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
@@ -291,18 +327,6 @@
    "summary": ""
   },
   {
-   "id": "2bdb5d8f6847",
-   "title": "Protection of digital fonts under Turkish copyright, design and unfair competition law",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1NObHFhdzZ5TTlCdmNTaFZKSHpySENTTk9YRnZsTmY1d0llQXFqaGhIUlFkTXVJc01JSTFzdmtNNnVXcG1GZ21nR2phXzlRN3VXRDRQZ2tCaEE0Y2RsLUFqU3daZEVqMVBHZUoyM2t1d1BjV2N1ZFNmT2xmZWVKT0kzOVFlUVBFSHlaWUJubFR5YWgwR1V3ODB4U2ItamthUWE3c3RLQ0lNMFlnS1cxSDVtenJOMmtZLWVOZkQtSGJTTXhlc2tmVFVR?oc=5",
-   "source": "World Trademark Review (WTR)",
-   "sourceUrl": "https://www.worldtrademarkreview.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T10:45:41.000Z",
-   "summary": ""
-  },
-  {
    "id": "7333c9215a2b",
    "title": "Delhi HC blocks illegal streaming of Avengers: Doomsday, Dune: Part Three and Harry Potter and the...",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbnBnS1pvM2pPR1F4Mm9oZDJnTmxfV29xX3RBcldaOTRFYXNFd2FRdDlVdE1ld2dYNnBrMy1YZWVDZ2diTWQwUGZtaDd4dDNfbWltSzV0NU5ObDJ4dEpueWREeTktRXo2dGU2TTlwelE5XzNxekNSVjJwRE91VTNEc2NBWjVLaVlNNmJnbHVod3VhR3RaZV9EWWJ2WTBwTVh2RjRYMENIXzVlVUsyU2JOQWFvNFpGdjlRZmpYUGg4aFlSdXVYTFpiR3phd3VaMHg4clRBNlZRMWpVYkNQa09QTWxxTE91MXoycHNDV3YwTk1zNU8zSU1pbi0wRDJ4cUxBLWhXSlpzY3RpS0NpdjZJMWwwcE9xWVNQ0gGeAkFVX3lxTFBuSmxmZ0U2ZjRmWXlveWRsY0hqck82Z1VObGQ1VG1mZDdXNHJGRG9ERl82dUpZUmNmRkVCT3lCQzItQ0EyYmxTV3NfNTFDUGVVRXpCWmE3dTJtUWREeGJZMUdZZmpKUFBZQkc0Qzl2QWxGUGxGa0ZOd1BTckhiN2dsaGU3VEVjcmp2WGhXLXFyYkxQUUR1UjBYaHdKOG1hVkZfYi1HLXNsRGstdURJUF8wN1ZacENHdUJNZzNBY2JrWUlwRVUxNi1BQlZRTUZBak1yYUVrTm1uLTZnVWNqaWJsYXluT1JxYjFjZzlEMW5aMnhKVXdmbVh5bnNXRzIxRXRrYkhLRXo0MVdqcE9MU1d2aVRVdlkxODJlTGdmdUE?oc=5",
@@ -423,18 +447,6 @@
    "summary": ""
   },
   {
-   "id": "4241ad7dcc6f",
-   "title": "Compliance Of Intellectual Property Rights Chain In AI",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVlOZHZocnVESFgyNzFYUThEUlVqQ19MVVZ6Mlhxc2liaXFWUnd0OGlOdTR1VlBHWVFoNUJGOXVMWGNzTXBvMDVrZnd1Z2RjNjFocVFJRk00WUVYTUxQTkdlUzNPM2JVOHpMbzcwMERPT21adW94UTVOb3NKTVNwTkV2STV6bF81bThkbmFrSjNBc3BNdWlUTF9lNGJTV1lhcklNN2FJb1ptdUFGZXhkbms4TVJSYnJ1X0c4UEREbl8wd2N4?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T21:07:24.000Z",
-   "summary": ""
-  },
-  {
    "id": "f96f48401b19",
    "title": "\"السعودية للكهرباء\" تسجل 8 طلبات براءات اختراع من خلال \"حاضنة طاقة الابتكار\"",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQa19CTnRaTzNMQWhCYnptWmMzTXVYRHRkeWJSR1NKSmtUYjMxVXMwb29UUkN4cHJGQ2JiU3dvRDJLTkE1MVlZcjBZYm9hRHlRQlMtd1ROU21hSXVmV3MtVjAxOGlyRnBueFIwb1JNbkRZa1NoMko2cXk5cFZZRm5IcmVsWlJVWjVwZVBYWF9GTlg5amNXWTNzb0M2RXFjRl9WVEpfUU9aeFFMTEI5VVFJZG9vZVdiYlBSYnljQ296ODI2cEpuYWJsUEFtLW1iMlF0RmJQOUNiemF2UG1nbExWSVN3cFdZc3BMQUhuci1taFdnaHZzVllzTmtrSThuODQ0d20tQXpR?oc=5",
@@ -480,18 +492,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-16T13:59:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "26e8910870de",
-   "title": "النيابة العامة.. عدالة تتطور وحقوق تُصان",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NUWhiYmpRNF9rMWtTWGtnVUJVRlQ5WlVTRmYzbXdBRjJBcUNMU2FwYUhuYVRSUkZocy0xNHJHSUVvcjd5WFpv?oc=5",
-   "source": "صحيفة سبق الإلكترونية",
-   "sourceUrl": "https://sabq.org",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-16T04:00:00.000Z",
    "summary": ""
   },
   {
@@ -579,18 +579,6 @@
    "summary": ""
   },
   {
-   "id": "46639be4be3d",
-   "title": "الخبيرة الدكتورة انتصار الكيال: نظام «رصين» يعزز قدرات الخبراء في النيابة العامة ولا يغني عنهم",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pOHRtb1FVdEJ3ejlzX2thU3FqQi12WDFCUVBSWEl0WWZTVkMyTXVENjFUWmhGdjdxazktZHJfS0RkOEFxem1SU3BKQUZ4cDU5?oc=5",
-   "source": "https://alsaudi.news/",
-   "sourceUrl": "https://alsaudi.news",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T15:55:26.000Z",
-   "summary": ""
-  },
-  {
    "id": "802a37803dc4",
    "title": "النائب العام: العدالة وصون الحقوق أساس العمل القضائي",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZ1dfMnF0ZmhLeXA3SWhaVzZwN2lJdUVyZk10VGNacWkyNnlGZE95djdPMzQ5OG1LRlVQcGRxQ21jT2xvRVlFNDF0bUY3MWtMeUHSAVRBVV95cUxQZUNYaHBtTnF2YlB4ZFhlcFJnTUxqbmoybkJuUngwMGtBeTduTVJhbW9KYzRiMGpLUzZ4dXN4V3BseC1aY2tjQzZRQ19Gc2VyLW9fdjk?oc=5",
@@ -612,6 +600,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-14T08:27:09.000Z",
+   "summary": ""
+  },
+  {
+   "id": "edbeaac0f6a5",
+   "title": "مؤتمر الرياض للفلسفة يناقش تأثير الذكاء الاصطناعي على الملكية الفكرية",
+   "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQaXk1cllQS0lHVWI5MFhobFFxYXRVVllrcFlLSHU2ZThydjhWamhHQnZsdDAwMHg4T2o0WGRWVVZGaFNYSGFEWmZzMWhFYVE3UU1ieV9pZWlIYVlzal9JYnE0SXdpUEwxZlhZNDBGNHRRcnE3NHF4YWx4TWpuWlQwMUVIYUFZTGtndkZmRktacGdMNXA5SW1vYlZ6bnBKY0JsRkF2RG1QUTNWYVhkRTlyQlhQLUdOS0F3MEFwZmd6cXlheTg4TUdTQkFLcE9jckMzQ2ctbE5IOEw0VVZoaTkwLWd3a19HTWhtZVgzQnZtMDR4ck1Iei1SMU9KVk8zemVVRlY0Nnd3UnpzQmFMZ3lKOE1QT1hRX0s3dFBUdlZRN25xRkFIejFpY0EyaVBBc2JobzY1elhfZ3RYTnlGWVQ5NGdabWE4dDQxUHZTZXJabzRrSFFRVVBkV2VTUDVrWWRPSHZ5YkMtdHFwSnJNWWNvQVlsLV9McmwwV2JHUmRWQUVwLVUwdmJIRGpHSV85cXFpVzhhVUdzd1Q2cEFDbHZJY1VNc1pDeXE3YXRlX1ZyOXZTRUU0VG9vT3Z1Vm9jTG9vYjk3MW9EbEJiZnBHaUEyMHI4LUpLOVpvcThvSmJUTHZrU2tJbU9ld3dXMGVmSkR4UGx2cE93YVRiWnI4bWZJWU8tOFRYdDh4ci0ySHlIS3FUSkdBMzdWYllaTUYtV1VOWVVGOHgzclpNcllGZE1jd2gwWTJoa21Qakk5RVFDc0JVbnVvdnRhTm95SW55Vk1SNFRtTWQ4TWZoU3I4Rjk0QXJrcG5ITkwwVzRTbFZtUGdvWEh2aVBIcUNxVEM4b0JCQ3Fvc2E3NFBHVjRFbGdPVk9mMkNQTjZVNnJBN0xYS04xLUhUc3FUQVU5bUhDeWU0LU1nQW44cVpaMXltQ1Y4OWVMdnhURGR4NXc?oc=5",
+   "source": "alyaum",
+   "sourceUrl": "https://www.alyaum.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-13T20:45:00.000Z",
    "summary": ""
   },
   {
@@ -711,6 +711,18 @@
    "summary": ""
   },
   {
+   "id": "e4b8cb44e03a",
+   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُتيح تقسيط الغرامات المالية لمنشآت القطاعين الخاص وغير الربحي",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tTnoyelF0VWo5cy1Kb2VTOHFha1poR2pzSno1VFJ6blBldmVZWl84ME5XaUprUTdEbWQw?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-09T11:54:10.000Z",
+   "summary": ""
+  },
+  {
    "id": "b226876b773d",
    "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تجري تعديلات على \"لائحة العمالة المنزلية ومن في حكمهم\"",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XYmxmejN0OUF2eThNa3dIcDBhclZiTEtxNXN4WU9ZMFR0NldPRWM2NFdvWHppWHRuXzZsMW84YUhrdG1KeUE?oc=5",
@@ -768,6 +780,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-08T15:24:59.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5995b11ccc2f",
+   "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-08T12:10:32.000Z",
    "summary": ""
   },
   {
@@ -834,7 +858,7 @@
    "id": "393d92392f67",
    "title": "النيابة العامة تطلق إستراتيجيتها الأولى للأعوام 2027-2030 بـ12 هدفاً و38 مبادرة",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BSjkzTDFGUHhhQXdCQjZqZF9yckYxRlZDTDJ0Q0hwdEJIbkZqV3BmRmwzRGFxUWhrVHhWVkZPY0ZPV3lITmd3?oc=5",
-   "source": "صحيفة سبق الإلكترونية",
+   "source": "سبق",
    "sourceUrl": "https://sabq.org",
    "scope": "محلي",
    "topic": "prosecution",
@@ -888,18 +912,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-06T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "0b85861b36b2",
-   "title": "السعودية.. الموارد البشرية توضح ضوابط إلغاء عقود استقدام العمالة المنزلية واسترداد الرسوم",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zY2MybDctSmk1UzNUTG5kQ2Q1NE4yZHdLazRjNFV4ZWY3Z1pEX0h5c0NpUklvaUlIVGJvTkU0Wm5XT0lHcUUycUpTcjdXUnNxUmdZUlFxOWtTSUlxd3dvSVNsNkxvamdqZGhvU0xxZFNrNE9vYmpZMQ?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-04T13:44:54.000Z",
    "summary": ""
   },
   {
