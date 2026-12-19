@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:55:24.371Z",
+ "updated": "2026-12-19T05:04:16.944Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,47 +9,59 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 54,
+   "fetched": 56,
    "kept": 12
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 53,
+   "fetched": 55,
    "kept": 1
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 60,
-   "kept": 51
+   "fetched": 62,
+   "kept": 52
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 31
+   "kept": 33
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 68,
+   "fetched": 66,
    "kept": 41
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 55,
-   "kept": 15
+   "fetched": 59,
+   "kept": 16
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 53,
-   "kept": 20
+   "fetched": 56,
+   "kept": 21
   }
  ],
  "items": [
+  {
+   "id": "55b979a4e557",
+   "title": "Copyright enforcement in the digital environment: Lessons from Vietnam and Japan",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzlCaUhtYmJ0R0NJMjVpaGotWGZsVVUtZktOZlBjdnh4SGFoWmtZZC0wNTNmZk8tYmtLbFdFdi1JR0RvZ0ZUQ19ySWltbXE1MUM5Yk9RMGpHamhMSFVtSmhpMXVaZFdTYUVycUVVRDRkMldyTVB0S0NoTERGbzN2aGdHWnltOUVjclZ1WlAwUzlGSjlheGNpYVlOUlBEVk5Y?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-19T00:34:05.000Z",
+   "summary": ""
+  },
   {
    "id": "472b9e2e7b6c",
    "title": "Can Acquiescence Preclude Copyright Enforcement? The Court Of Cassation’s Ruling In The “Bit Palas Vs. Sinek Sarayı Case”",
@@ -111,6 +123,30 @@
    "summary": ""
   },
   {
+   "id": "326d763c9853",
+   "title": "Trademark Enforcement, Trademark \"Bullies\" And Social Media",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnF3SmtadDVCX2pISXRPYzNIOTc1U1I4c21BTEJ2dVp4eGxVVFVmdkdWeE5SRFVObUl5cDRmX19MOVFfTXR3aFVBeExRMTJZbmVyOTdrRTRrT1lnUnYyaFM5Qm9fMWlDTS03enQ1X0FxREZFdTV2eDF4cVBFZXZ3R1BSSmg1MXVxNzJ2bVFaR2hSZjVJSU1wZTVyY2JJVGF1SlZQRTNjbmwzbHZleTBrbEtGekxOTVlEZmxmTVlzVjNObWFNeEJCQkdfQTRFNy1MeVE?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T06:45:30.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b01f8fb7560f",
+   "title": "Preventing counterfeit goods from infiltrating the market.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DaWw3SmVBR1NUVm5VQlRBc1M1RzN5WkQyXy1lakxrVlJ3dEV3R3JIcTBjWWhFMHQ2d09VdUZfUlQ0RWJvbldxZ0U5dHA3TFF1QXpfZWZXUklLN01KTFk0VG4yX1RuN09udndFa3BYaw?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-18T03:10:35.000Z",
+   "summary": ""
+  },
+  {
    "id": "b40555594820",
    "title": "Central Committee Meeting: Vice President calls for stronger intellectual property protection",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0tvUE44aEdmV0VwcWd3RFVOQWFpcHRxX3JRamJFWlctLTlub3dPbC1BbElyYk4zTFlmT29tQXNzVDE5RWRLa2Q0SUt3TWNwVTh6QUVOcjhtNUkxMWRFOW9vU0IzRkNMT0Z0TVZiV19rU2NvdEdzdjlIamdBeWpzSmcxMm0tZHZmNlJmcEk5SmtSVlBXRnFDXzlaTmdHejNKWmNkNktIT05vS28weFZxZ0pDWkNMMWhNaFMzQQ?oc=5",
@@ -156,6 +192,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-18T00:02:08.000Z",
+   "summary": ""
+  },
+  {
+   "id": "75781e52f156",
+   "title": "«الموارد البشرية»: توطين مهن التسويق والمهن الإدارية المساندة.. وتوفير 12 ألف وظيفة",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTGNnUmVWNW5MZDRzZG96TnJDS2lIZExFb2Q5dGZsY0NWVUlZN1lFZnFsb0VwZlRiSnpibm9heVhhdTViRGVuSTJvSGJtZDV1NktZNNIBVEFVX3lxTE8zUHZjNFJfSFZhaDE0WHNQQ09GdzJ0Z2x6aXUtT245aWZ0T0RhVE0zS0xzTzYxQzdvdnJhQTl2LUxmTWFJWDhmSU1ScHItck5oZ3ZIMg?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-17T23:42:36.000Z",
    "summary": ""
   },
   {
@@ -375,18 +423,6 @@
    "summary": ""
   },
   {
-   "id": "275a2e3f5532",
-   "title": "Intensive campaign launched to combat smuggling, trade fraud, and counterfeit goods during the Tet holiday.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnZleUV5bVBybkl4Q2RmbXNPVUNDbzlkR0N0cE5HZi1aUEJxeFFYZTBDZkZ6M05qcTJjX2RxaDNzVWg3QWlOTzRVdVZVXzNqQkVEV3gxcDdmamVRbTcyQ2p6ZjQzZ0gxNV9WQ29UemxNYk5pajJQc2ZzbVdyY3Rjbm84UW8yYUpseU5maGFIbzdMM1JoS3VyUUhMZy1JNEhqNFE?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T05:39:31.000Z",
-   "summary": ""
-  },
-  {
    "id": "d08ebc4ffe7d",
    "title": "Delhi High Court grants Mankind Pharma interim injunction in trademark infringement suit against Ayukind Pharmaceuticals",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONXVQUUYxcGxTSnlhNDh1RVMyN25LM2paRmlIUnVVT0xLTmxIT013TEVPemJrc2pkd0tEQnpOdFZDLUVwYWJ5MUo1cjlXaEJFeGl6MnNESXlIYmowMjB2NjhsMEdpSEFLZFlDdHBqN05rRGRjWC0tbm11V1EzRUJGRkRBQTVzelotVWhBTjB4QzBlMm9iZThTYnZ2YXVTTGVkUkMwLVBnQmVEZS1xQXFEMjR6V0VUMWl4YTJabUxrRFZLWTdNVXE5WUpnRDhrQ054c3NFR3dmZEc4LVctMEhteW9EMnRNbHJNTUR3aXFRTHBhZ2VnTHBV?oc=5",
@@ -456,30 +492,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-16T19:44:59.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ac945f259b8b",
-   "title": "UAE counterfeit goods cases drop 22 per cent as AI reshapes crime fight",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1RYLVZJZTdwNVBjd2pTOC04YlAzZGFHbDJUNlBwVlNpemtEeS1lZDZDMmlsSVViLTZ2Mk8tY28wSkRGT0xrQWJVaklTRHdWZjBydWdlVE92NEdTNGxpbTRhWGFlRU0wZXcwVFhyaVpPMmV1N0lLYnZJcU9HZGtTNFFSRy1lTWFwR1N5MWF4amdEakYzN19DemhsZmEzaWtPcEVzSmZ4bnJLZmhfQVM1Rk11ZE3SAccBQVVfeXFMTnJRaHNLa1YwNmFFVGZGUmlSd201UDlfT2VKSkpKbXpBa3cyLS1XNXBZQ2xZVktjYUNGWUYwVWtFYTZ1bHNnbWpURFpzVjhwS2tDUmlRUGVvMHRMYk8xU053bWxVZ3pNal9CTkRxbjJORlhtWkpYV1BXc2FsMFdIalFyZWwycGllZEk4My1tZGI1SjE3VXhGWnc1QWp5eE9SOHdHeGVzZDVORzhjNnBXZFhRZ3RHVTRUV1E5cmhCLVJ0MnRtRk5tUQ?oc=5",
-   "source": "Gulf News",
-   "sourceUrl": "https://gulfnews.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T19:03:29.000Z",
-   "summary": ""
-  },
-  {
-   "id": "638e92b80e1a",
-   "title": "Beware Copyright Trolls",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFgwQ1lJXzVPRlFsbDR1VW5HVDZVNC00M2F6aEtydkZqeVZ5MzhlNXltS3FXdHA1WVBEQ0RoWjl1MWdaNWlHVlhoRENNMVBWX2t0SFFGYk1LTEZTSG5PMlZhZ05ZSnNVU2RCNjdYMkl5Z1JyZEhydFVEXy1KanV0WGZpX3lNNDFXbHlsa2JKUmZHR0kxdXNCRHRnVGV6QQ?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T18:01:34.000Z",
    "summary": ""
   },
   {
@@ -567,18 +579,6 @@
    "summary": ""
   },
   {
-   "id": "08e863dd790c",
-   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تدعو مقدمي الخدمات المرخصين لديها إلى التسجيل في السجل الوطني لحماية البيانات الشخصية",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ORVNEWEJkV0tDQ0daeFdXQzhPaHBnZ2haRVRGeVJScTE2bl93aFdnOGZrSHdrOXFlb1JraTJWTE5FNVBsSUE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-14T20:03:34.000Z",
-   "summary": ""
-  },
-  {
    "id": "802a37803dc4",
    "title": "النائب العام: العدالة وصون الحقوق أساس العمل القضائي",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZ1dfMnF0ZmhLeXA3SWhaVzZwN2lJdUVyZk10VGNacWkyNnlGZE95djdPMzQ5OG1LRlVQcGRxQ21jT2xvRVlFNDF0bUY3MWtMeUHSAVRBVV95cUxQZUNYaHBtTnF2YlB4ZFhlcFJnTUxqbmoybkJuUngwMGtBeTduTVJhbW9KYzRiMGpLUzZ4dXN4V3BseC1aY2tjQzZRQ19Gc2VyLW9fdjk?oc=5",
@@ -600,6 +600,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-14T08:27:09.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7c2c6a14e4e5",
+   "title": "النائب العام يكشف عن المستشار الذكي «رصين» دعماً للعمل القانوني",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IZUxDbE44X3htTmg0d3o2TGt6RjVvVlFCUWtCdHotV0NVLW5tX0NtUzduV1R6elVQNk43bEtwWU53YjZlNUpEMmRmcXBCRXhs?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-14T01:18:06.000Z",
    "summary": ""
   },
   {
@@ -684,6 +696,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-10T12:20:19.000Z",
+   "summary": ""
+  },
+  {
+   "id": "da1ac74c57c5",
+   "title": "السعودية تعدّل لائحة العمالة المنزلية",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOQjVGcGhSektTRV9KQ1JOQTFuNlpac0lKdG9zbGcwZVFHNkhCOFp6WnhDZmx2YUE3WExROTJSc1pqaFBJWW1GUnVYMThkX1NqMHVxUk9XXzZReGFyVWhJQnN4WWM1N0ZvUUxhbGNtZHhHdndYakx2dUw4QnQ3Sm1abHNsek9qSFl0R3NqV0Y4LVc4S3NTTW5Gb1VmdHRRaV9PYVJYX3JTRmdqLVlUVm1vejFoMnMwSl9kNnJ0el83aXI1TUJSTWxNY2QzN29HWlBCMmYyMXJ6RHIzVndoOVFldXN0cWptaU9ibHh3UUxXZHhiS2dfcGtYTFZKLWNzbkZXUF9lMXR4d2RvZTVqYjcxMzh0R1V4WmpuQkQtbm9rYkdFWTVaQVdQTnNBUEJjMVlhenJoMGNwT1NRNWZHMDBnMjJpV1dYMEFicDEzZTRhel9SVFZnUldGMk04dw?oc=5",
+   "source": "أريبيان بزنس",
+   "sourceUrl": "https://arabic.arabianbusiness.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-10T09:19:06.000Z",
    "summary": ""
   },
   {
