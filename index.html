@@ -225,7 +225,7 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
         <div><label for="cx-file">ملف Excel أو CSV</label><input type="file" id="cx-file" accept=".xlsx,.xls,.xlsm,.csv,.ods"></div>
         <div><span class="meta" id="cx-msg"></span></div>
       </div>
-      <details style="margin-top:12px"><summary>إضافة رابط واحد يدوياً</summary>
+      <div style="margin-top:14px"><h4 class="sec-h" style="margin:0 0 4px">إضافة رابط واحد يدوياً</h4>
       <form class="add" id="add-site" style="margin:12px 0 0">
         <div><label for="f-name">اسم الموقع</label><input id="f-name" type="text" required></div>
         <div><label for="f-url">الرابط</label><input id="f-url" type="url" placeholder="https://" required dir="ltr"></div>
@@ -233,9 +233,9 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
           <select id="f-cat"><option>بث مباشر للمباريات</option><option>أفلام ومسلسلات</option><option>بث مشفّر (IPTV)</option><option>صوتيات</option><option>أخرى</option></select></div>
         <div><button class="btn primary" type="submit">إضافة</button></div>
         <div><button class="btn" type="button" id="prod-open">جمع منتجات المتجر</button></div>
-      </form></details>
+      </form></div>
     </div>
-    <div class="filters" style="margin:16px 0 12px"><span class="meta" id="cx-count"></span><input class="search" id="cx-q" type="search" placeholder="بحث بالنطاق أو الاسم" aria-label="بحث"><button class="btn danger sm" id="cx-clear" hidden>مسح القائمة</button></div>
+    <div class="filters" style="margin:16px 0 12px"><span class="meta" id="cx-count"></span><button class="btn sm" type="button" id="cx-view">عرض: بطاقات</button><button class="btn sm" type="button" id="cx-xlsx">تصدير Excel</button><input class="search" id="cx-q" type="search" placeholder="بحث بالنطاق أو الاسم" aria-label="بحث"><button class="btn danger sm" id="cx-clear" hidden>مسح القائمة</button></div>
     <div class="grid" id="cx-list"></div>
     <div class="actions"><button class="btn" id="cx-more" hidden>عرض المزيد</button></div>
   </div>
@@ -252,7 +252,7 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
       </div>
       <div class="meta" id="gs-msg" style="margin-top:10px"></div>
     </div>
-    <div class="filters" style="margin:16px 0 12px"><span class="meta" id="pro-count"></span><input class="search" id="pro-q" type="search" placeholder="بحث بالنطاق أو الاسم" aria-label="بحث"></div>
+    <div class="filters" style="margin:16px 0 12px"><span class="meta" id="pro-count"></span><button class="btn sm" type="button" id="pro-view">عرض: بطاقات</button><button class="btn sm" type="button" id="pro-xlsx">تصدير Excel</button><input class="search" id="pro-q" type="search" placeholder="بحث بالنطاق أو الاسم" aria-label="بحث"></div>
     <div class="grid" id="pro-list"></div>
     <div class="actions"><button class="btn" id="pro-more" hidden>عرض المزيد</button></div>
   </div>
@@ -992,6 +992,32 @@ function cardHtml(s){
  ${s.sheetDate?`<div class="meta">تاريخ الجدول: ${esc(s.sheetDate)}</div>`:""}${rb}
  <div class="actions"><a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">فتح الموقع ↗</a><button class="btn primary" data-rep="${esc(s.id)}">إصدار تقرير</button>${s.kind==="manual"?`<button class="btn danger sm" data-del="${esc(s.id)}">حذف</button>`:""}</div></article>`;
 }
+/* عرض سطور + تصدير Excel للقوائم */
+let viewMode=load("ipw_view","rows");
+function rowsHtml(list,start){
+ const hd=["#","الموقع","النطاق","الرابط","نوع المواد","تاريخ الجدول","آخر تقرير",""].map(h=>`<th>${h}</th>`).join("");
+ const body=list.map((s,i)=>{const r=reports.find(r=>r.siteId===s.id);
+  const rb=r?`<span class="badge ${r.result==="مخالف"?"bad":"ok"}">${esc(r.result)}</span> <span class="meta">${esc(fmtT(r.date))}</span>`:"—";
+  return `<tr><td>${start+i+1}</td><td>${esc(s.title||s.host)}</td><td dir="ltr" style="text-align:left">${esc(s.host)}</td><td dir="ltr" style="text-align:left;max-width:260px;overflow-wrap:anywhere"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(showUrl(s.url))}</a></td><td>${(s.types||[]).map(esc).join("، ")||"—"}</td><td>${esc(s.sheetDate||"—")}</td><td>${rb}</td><td style="white-space:nowrap"><button class="btn primary sm" data-rep="${esc(s.id)}">إصدار تقرير</button>${s.kind==="manual"?` <button class="btn danger sm" data-del="${esc(s.id)}">حذف</button>`:""}</td></tr>`}).join("");
+ return `<div class="card" style="overflow-x:auto"><table><thead><tr>${hd}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function listView(sel,list,limit){
+ const box=$(sel);box.className=viewMode==="rows"?"":"grid";
+ box.innerHTML=viewMode==="rows"?rowsHtml(list.slice(0,limit),0):list.slice(0,limit).map(cardHtml).join("");
+}
+function syncViewBtns(){for(const p of["cx","pro"])$("#"+p+"-view").textContent=viewMode==="rows"?"عرض: سطور ← بطاقات":"عرض: بطاقات ← سطور"}
+function exportSites(kind){
+ if(!window.XLSX){alert("مكتبة التصدير لم تُحمَّل");return}
+ const q=(kind==="manual"?cQ:pQ).trim().toLowerCase();
+ const list=allItems().filter(i=>i.kind===kind&&(!q||(i.host+" "+i.title).toLowerCase().includes(q)));
+ if(!list.length){alert("لا توجد مواقع للتصدير.");return}
+ const rows=list.map((s,i)=>{const x=reportExtra(s.meta),r=reports.find(r=>r.siteId===s.id);
+  return {"#":i+1,"الموقع":s.title||s.host,"النطاق":s.host,"الرابط":s.url,"نوع المواد":(s.types||[]).join("، "),"تاريخ الجدول":s.sheetDate||"","المحتوى":x.content||"","الرابط الفرعي":x.subUrl||"","الدليل":x.evidence||"","ملاحظات":x.notes||"","آخر تقرير":r?r.result:"","تاريخ آخر تقرير":r?r.date.slice(0,10):""}});
+ const ws=XLSX.utils.json_to_sheet(rows),wb=XLSX.utils.book_new();
+ ws["!cols"]=[5,30,24,48,24,14,30,36,36,30,12,14].map(w=>({wch:w}));wb.Workbook={Views:[{RTL:true}]};
+ XLSX.utils.book_append_sheet(wb,ws,kind==="manual"?"بلاغات":"استباقي");
+ XLSX.writeFile(wb,(kind==="manual"?"بلاغات-أصحاب-الحقوق-":"تفتيش-استباقي-")+new Date().toISOString().slice(0,10)+".xlsx");
+}
 function bindCards(sel){
  document.querySelectorAll(sel+" [data-rep]").forEach(b=>b.onclick=()=>openDlg(b.dataset.rep));
  document.querySelectorAll(sel+" [data-del]").forEach(b=>b.onclick=async()=>{if(!confirm("حذف الموقع من القائمة؟"))return;try{await store.delSite(b.dataset.del)}catch(err){alert("تعذر الحذف: "+err.message)}renderSites()});
@@ -1003,7 +1029,7 @@ function renderComplaints(){
  const list=allItems().filter(i=>i.kind==="manual"&&(!q||(i.host+" "+i.title).toLowerCase().includes(q)));
  $("#cx-count").textContent=manual.length?`${manual.length} موقع في القائمة`+(q?` · ${list.length} نتيجة`:""):"";
  $("#cx-clear").hidden=!manual.length;
- $("#cx-list").innerHTML=list.length?list.slice(0,cLimit).map(cardHtml).join(""):`<div class="empty">${manual.length?"لا توجد نتائج.":"لا توجد مواقع."}</div>`;
+ if(list.length)listView("#cx-list",list,cLimit);else{$("#cx-list").className="grid";$("#cx-list").innerHTML=`<div class="empty">${manual.length?"لا توجد نتائج.":"لا توجد مواقع."}</div>`}
  $("#cx-more").hidden=list.length<=cLimit;$("#cx-more").textContent=`عرض المزيد (${list.length-cLimit})`;
  bindCards("#cx-list");
 }
@@ -1135,11 +1161,13 @@ function renderPro(){
  const q=pQ.trim().toLowerCase();
  const list=allItems().filter(i=>i.kind==="proactive"&&(!q||(i.host+" "+i.title).toLowerCase().includes(q)));
  $("#pro-count").textContent=pro.length?`${pro.length} موقع تم سحبه`+(q?` · ${list.length} نتيجة`:""):"";
- $("#pro-list").innerHTML=list.length?list.slice(0,pLimit).map(cardHtml).join(""):`<div class="empty">${pro.length?"لا توجد نتائج.":"لم تُسحب بيانات بعد."}</div>`;
+ if(list.length)listView("#pro-list",list,pLimit);else{$("#pro-list").className="grid";$("#pro-list").innerHTML=`<div class="empty">${pro.length?"لا توجد نتائج.":"لم تُسحب بيانات بعد."}</div>`}
  $("#pro-more").hidden=list.length<=pLimit;$("#pro-more").textContent=`عرض المزيد (${list.length-pLimit})`;
  bindCards("#pro-list");
 }
 $("#pro-more").onclick=()=>{pLimit+=30;renderPro()};
+for(const p of["cx","pro"]){$("#"+p+"-view").onclick=()=>{viewMode=viewMode==="rows"?"cards":"rows";save("ipw_view",viewMode);syncViewBtns();renderComplaints();renderPro()};$("#"+p+"-xlsx").onclick=()=>exportSites(p==="cx"?"manual":"proactive")}
+syncViewBtns();
 $("#pro-q").oninput=e=>{pQ=e.target.value;pLimit=30;renderPro()};
 const AR_DIGITS="٠١٢٣٤٥٦٧٨٩";
 const latinDigits=t=>String(t).replace(/[٠-٩]/g,d=>AR_DIGITS.indexOf(d));
