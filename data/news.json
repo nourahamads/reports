@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:57:59.822Z",
+ "updated": "2026-12-19T16:59:26.817Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,52 +9,76 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 56,
+   "fetched": 59,
    "kept": 12
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 55,
-   "kept": 2
+   "fetched": 56,
+   "kept": 1
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 64,
-   "kept": 54
+   "fetched": 65,
+   "kept": 55
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 30
+   "kept": 25
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 57,
-   "kept": 34
+   "fetched": 58,
+   "kept": 36
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 60,
+   "fetched": 61,
    "kept": 17
   },
   {
    "id": "prosecution-local",
    "ok": true,
    "fetched": 60,
-   "kept": 22
+   "kept": 21
   }
  ],
  "items": [
   {
+   "id": "ff6b737883d6",
+   "title": "السعودية.. الموارد البشرية توضح شروط العمل المؤقت عبر أجير وإعارة العمالة بين المنشآت",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLThMQUx5bm9Qc3ZjdXZwMjV4a0FuR0RZcWtIb2FyX3N3WGlkeFBLMjFCLTBIX2d4RzlNa0FJN01qUkFLdEpnTGlGbV9EbXExYkotWTJ2Zk0tUGV4QVo2VnZQSVBuZ05aZW5xbHl6X1lxSDRRUm1pbnk0cw?oc=5",
+   "source": "صحيفة اخبارنا",
+   "sourceUrl": "https://www.akhbrna.ae",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-19T14:35:56.000Z",
+   "summary": ""
+  },
+  {
+   "id": "d193180f6686",
+   "title": "SAPS seizes counterfeit goods, illicit cigarettes worth R124m; 13 arrested",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMGxJWHQ4TjBERHkzRUYtcUFyR0NCOTF5ZFFaeDlwSC0tLVk0THdrMlFuVE1rNU5NUzJwTVVmU3dUUm1va3ktNHZpSEtPVFFvR3hGdzFWUjFXWkN0SE1IeXV5Ujk1VW9RY0xpaDNVUDE2RVdxeHZwTUw0eVh6TjBncW5jY0k4dGRrc3ByWUtveTJfRUlNVVlhaGs2U3JxSWt6eDNj?oc=5",
+   "source": "Inside Politic",
+   "sourceUrl": "https://insidepolitic.co.za",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-19T12:18:41.000Z",
+   "summary": ""
+  },
+  {
    "id": "32167ee250b1",
    "title": "خبراء يطالبون بترقية «صنع في تركيا» إلى علامة تجارية عالمية موثوقة",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQzJ0dlBKeklkTTh0UWY4Q014VUJ4NWtGdzJJRlpXeFBTcnZ6YzVyV05JLXVObjc4SjRFODVlTTh2b0dVdUYzRDdyeFpZWE5FdG9PQmJMb3dLaWc?oc=5",
-   "source": "alsaudi.news",
+   "source": "https://alsaudi.news/",
    "sourceUrl": "https://alsaudi.news",
    "scope": "محلي",
    "topic": "ip",
@@ -99,18 +123,6 @@
    "summary": ""
   },
   {
-   "id": "2dbd737bdbcc",
-   "title": "WATCH | Police seize over R124m in counterfeit goods, illicit cigarettes",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOelAwVUxYMjRVTE90MG9oeEFrWTRwMk95YU5nR0VSS1psQ0w1cEVGRjdMZ083NWhsMFdlLWt0N1JibjI5Z1dPRk9hazJ0YmhFcTBXQWFORUNhWGE1ZzYxeEhwSkdEOWJvOGRUWFZFSWFGMGd5amlyc0RJaUVOM0lobmJrd0E3VGhvdnByYjc1REJsUE1EX1lBeVNXUVBxUEFjYXUzVUZ5YmFxc3Jh?oc=5",
-   "source": "The Witness | Your compass in the community",
-   "sourceUrl": "https://witness.co.za",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-19T07:01:24.000Z",
-   "summary": ""
-  },
-  {
    "id": "1a1c6a23b92b",
    "title": "Two Arrested in Kavre for Selling Counterfeit Goods",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGwwYzBlcTFYaFk2aHBzeVJreXBIaHZCTVlGUGgtOFpKQ1FrMlBVRE83YmRybHFHajNVdllsaXZXbjJfTEtzMEpkaFcwVG44cWYzVzVxTHFaTlVnSDBCaGhIU3FVajVsbkVwSzZYbVZUN29pNGl2M1EyZ21pRXlHQ3JFbWpXNmNET3Q5LVU1VWNtWWtETGc?oc=5",
@@ -144,6 +156,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-19T06:06:12.000Z",
+   "summary": ""
+  },
+  {
+   "id": "2dbd737bdbcc",
+   "title": "WATCH | Police seize over R124m in counterfeit goods, illicit cigarettes",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOelAwVUxYMjRVTE90MG9oeEFrWTRwMk95YU5nR0VSS1psQ0w1cEVGRjdMZ083NWhsMFdlLWt0N1JibjI5Z1dPRk9hazJ0YmhFcTBXQWFORUNhWGE1ZzYxeEhwSkdEOWJvOGRUWFZFSWFGMGd5amlyc0RJaUVOM0lobmJrd0E3VGhvdnByYjc1REJsUE1EX1lBeVNXUVBxUEFjYXUzVUZ5YmFxc3Jh?oc=5",
+   "source": "The Witness | Your compass in the community",
+   "sourceUrl": "https://witness.co.za",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-19T00:41:24.000Z",
    "summary": ""
   },
   {
@@ -204,18 +228,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-18T06:45:30.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b01f8fb7560f",
-   "title": "Preventing counterfeit goods from infiltrating the market.",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DaWw3SmVBR1NUVm5VQlRBc1M1RzN5WkQyXy1lakxrVlJ3dEV3R3JIcTBjWWhFMHQ2d09VdUZfUlQ0RWJvbldxZ0U5dHA3TFF1QXpfZWZXUklLN01KTFk0VG4yX1RuN09udndFa3BYaw?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-18T03:10:35.000Z",
    "summary": ""
   },
   {
@@ -303,18 +315,6 @@
    "summary": ""
   },
   {
-   "id": "e47b9855468d",
-   "title": "Plug pulled on illegal streaming service",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0ZaWGhpVEdteE9GOG1VYkhFQ0FFWHUycnRTOVhuTWg5dFpQZDBEZzIyc1NCSEJYa0FwdWV2SkdpZWJtbHRRRjZFMjJXbENodGNhTTJac01xNkNOTFJHdC16YTZKS2gxMGtrZWllel9rczdhTzhVWjl6ZldaYkJfMGU2X2tfSl9KaHVja0V1RnZPN1VQMnNpR3Facw?oc=5",
-   "source": "roscommonherald.ie",
-   "sourceUrl": "https://www.roscommonherald.ie",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T22:12:01.000Z",
-   "summary": ""
-  },
-  {
    "id": "1534bd7c382d",
    "title": "«الملكية الفكرية» تفعّل التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MOGw5YmhZNGpOMmpOWVZKdEpJZXRvNUcyNklPc1ltdmdENkhPWEVOaGhQaVBTVDFSLWVWRWxoVlVqVFRXV2NkaTUxbG1aX1B4?oc=5",
@@ -351,30 +351,6 @@
    "summary": ""
   },
   {
-   "id": "1f061671597c",
-   "title": "2,600 ‘dodgy box’ accounts shut down in garda operation targeting illegal streaming of Sky TV",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjFZSVNldk44ZTFJajQxSHdyaV9hajFzZDhDRl9xU28xdHJFaFoxTHVielE4SGo2QkV3YXo2NEszWFlDeFV0UUwwWW1JWUZWNVhEVU5pLUlrSFFaUmtRbUgyOTJkRDkwVUxTMDlZYmdpUWtob0U4Q2d4eTI3eFFnMVFHWmtQOWd5MDFLWHVMeDBpa0pZMEE?oc=5",
-   "source": "The Journal",
-   "sourceUrl": "https://www.thejournal.ie",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T17:41:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4405ddf357ff",
-   "title": "الطالبة لين اللقماني بتعليم مكة تحصل على براءة اختراع في الطب الدقيق من الهيئة السعودية للملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMiqgZBVV95cUxPTXFuallEdGZGY1pLdWVLTFZjYVdFUGd2VDZtUGtlTkNZQVJrOUk4S3EwMm9yUUlOaktnUlNkeGlnbEZUWDZRSUZqUjdVT2lEYVV4a3FpZ1pxdTV0NFFZMzNHdjJDVHMwWGJhSjcyWXZTbjhXbnBGaE9fX3I0Q3dpWTB5Sk1SUm5mbUk4R05PYXlybHdhc0hpOVJjRG00N1E0T3ZNV0xGc1hXWTQ4NlE5SENKMFFVQXE5anQ0bHZjT3prMmZ3d0JJdVdMWjc1SHBJTHR3QU05TGlZZUIxYTI0N05UejNnN3RrNUVJOXFlTW8tWVgtVE44RkVDems3RG1GUXpwblNjU3RELWNDUW5iY0g5R0hXQ0psYUNqTm1hYXlXRzlrZU11ZmlHcG9rLUNRR2NPbkpXYlBWUWRZTVJJODZrNFZUQzR4VTBDVWp4Z2FzXzdSZVJBQ21waUYzcEdzSjVZZUV4c2NmbmduMEYzeWgzUG5IeXlLMGZ1X1N5ZTBDcDZhMmR5S25pQ0ZJSDVyWUxqMmJwaWdQcVU3eDVQdmhkMGpwd3o5SjZTN0J4d1hRZkU5bVowZEozY1ZFRmppN0VpUVNGY1B2SjdLSEdUelVxRnZGdUhTa0FrS09FOHlQQjA1aUxMNjB4YzFiT1JqYTZqY253US1RMmlQeV94ZlBMN3hkaVpiellPM3czcFJFR0hIV00yZ3NyQWJMRmJKR2xqVnV2S29BVExUR3FZVU5pZGZiV1RueG9Qa2NYZUhURHdnWmFIRmV2bmpDTVZYZFgwWVF3Wnd0WEF4U1Fvb0IxYU9FUGdvajdlS3RWalNTaXYyNDBoTWdNLVY5bkNuZHNldGk0TGxnQlkzZkVoVEphZlZaR2hPSmRWUnpZcnZhUkdYSkVqdGVqNDFLQlgtMENlMXV1UWJTYXRzbndiellNT0Jac0RRUU9DSDlZN0lWSDNnSTlULXFLdlNXMnBsMnU4YzIySmJhYmtONThzYzgwWGd2dzExYkhFUHJHRXNWYXlRYjlhY215VG1LdUF6QkRyNDFpa0I3YVhmR3ZYWFR5cVdRUWxoTGc?oc=5",
-   "source": "صحيفة الحدث",
-   "sourceUrl": "https://al-hadath.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T17:07:09.000Z",
-   "summary": ""
-  },
-  {
    "id": "023b31741b74",
    "title": "NCC strengthens capacity to shut down copyright-infringing websites- Asein",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXpiOHBZZVBqeGdYeXk4clFIWUZhejRMVldpU0lPNktJYmExNFF1eXd1R0pISzl2LXk1OXJGYmhnaUhpZDVwcVRTSTdPSWg3WWRPb0JhcGJ6ZFRXcHZubGU0RDBJU3N4Rk85SVpaMEpObzE2bTJ0aDViV0oweDhFYUhYU1g4RktZdzV4bDVRdFpvRE95TzVfMTRTMkhKUHFtTmVrYTg2ZTZFNlNyREdyeXgycw?oc=5",
@@ -384,18 +360,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T16:24:05.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f2737305527e",
-   "title": "SPFL press release: Illegal streaming",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WLUZKNGpQcU5QcWs4bXdmemtWMzRJOEdsWlJ6WjNOTEFoMTdkTWZadmhYLWhWZTR6T3VURUVOZDlPOFR3ZER5V3A1M2lVczViSzVlYlI0X2hDX2lRYmhodXV6dnJ5TTAzcnBSQw?oc=5",
-   "source": "SPFL",
-   "sourceUrl": "https://spfl.co.uk",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T16:03:26.000Z",
    "summary": ""
   },
   {
@@ -504,6 +468,42 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T06:11:37.000Z",
+   "summary": ""
+  },
+  {
+   "id": "d08ebc4ffe7d",
+   "title": "Delhi High Court grants Mankind Pharma interim injunction in trademark infringement suit against Ayukind Pharmaceuticals",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONXVQUUYxcGxTSnlhNDh1RVMyN25LM2paRmlIUnVVT0xLTmxIT013TEVPemJrc2pkd0tEQnpOdFZDLUVwYWJ5MUo1cjlXaEJFeGl6MnNESXlIYmowMjB2NjhsMEdpSEFLZFlDdHBqN05rRGRjWC0tbm11V1EzRUJGRkRBQTVzelotVWhBTjB4QzBlMm9iZThTYnZ2YXVTTGVkUkMwLVBnQmVEZS1xQXFEMjR6V0VUMWl4YTJabUxrRFZLWTdNVXE5WUpnRDhrQ054c3NFR3dmZEc4LVctMEhteW9EMnRNbHJNTUR3aXFRTHBhZ2VnTHBV?oc=5",
+   "source": "BW Legal World",
+   "sourceUrl": "https://www.bwlegalworld.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T05:27:36.000Z",
+   "summary": ""
+  },
+  {
+   "id": "daaab26ba04d",
+   "title": "Videos - The Briefing: Should Patagonia Have Sued Pattie Gonia? Trademark Enforcement, Rogers Test, and the Cost of Being Right",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek5zSGFhX0g1ZDlsckVyWWpoTi05bGVsMnFJRFBzbktJazY4aHhyeXRGRHhieGZIbHFpdW9jOU0tajFfazBBYkRzMFVTNHA2YXVLMjdsTG1tX2R6azJhUHJuM1BGRVdOR2ZGelkzSTdOUVJRYW0zeEFSWHd0bHRtTzF0eHROWGlkU0dCTzBxNS1qQ0ZQUk9xNw?oc=5",
+   "source": "JD Supra",
+   "sourceUrl": "https://www.jdsupra.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T02:19:11.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1e5a2bc0affe",
+   "title": "Importing Counterfeit Goods: Changes to Australia’s Border Enforcement Regime",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlYwY181ejlyajlqZUZ2UDh6em5hS2JtOGpmZkFYUGN1WHdlVVU2VjJJZTMwa1EzMFhDQXV6TE1GNWJQREdmb1VFSDdkckJ5YjU2b0JBZUh4R25PT1NvM0ladk1nUUZGQ0liUkM2QUlrQW5jclJ6dXVodk5YSTFqWXY4ZVNTZDYxOUtDRVRRMmlnempLTjBRanJpWDNMZEUtNEE0dE5vYzDSAa4BQVVfeXFMTW5ySWJOMDVHVVh2MVVjUXVNY0RFSkdTSWlsMXBvN0pVbDNRZENobk5QYjBfR1RTNFhWVC13YVRSN0xTaG9GQ2t6dTlWekNGMWtRakZ6SWludzVxMEdYb18tR2pwY0xlRC1hSWFROVNZREQ0NER4Z1M4R3M0TExaeHZYY25CNkFacGJ2eDFnblViUjJlT19nU0RlUE9Ya2dLbjl5cUE4QzNBR0hFdHZR?oc=5",
+   "source": "The National Law Review",
+   "sourceUrl": "https://natlawreview.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T00:00:16.000Z",
    "summary": ""
   },
   {
@@ -639,18 +639,6 @@
    "summary": ""
   },
   {
-   "id": "7c2c6a14e4e5",
-   "title": "النائب العام يكشف عن المستشار الذكي «رصين» دعماً للعمل القانوني",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IZUxDbE44X3htTmg0d3o2TGt6RjVvVlFCUWtCdHotV0NVLW5tX0NtUzduV1R6elVQNk43bEtwWU53YjZlNUpEMmRmcXBCRXhs?oc=5",
-   "source": "https://alsaudi.news/",
-   "sourceUrl": "https://alsaudi.news",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T01:18:06.000Z",
-   "summary": ""
-  },
-  {
    "id": "c9bb6d7b2425",
    "title": "مؤتمر الرياض للفلسفة يناقش تأثير الذكاء الاصطناعي على الملكية الفكرية",
    "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQaXk1cllQS0lHVWI5MFhobFFxYXRVVllrcFlLSHU2ZThydjhWamhHQnZsdDAwMHg4T2o0WGRWVVZGaFNYSGFEWmZzMWhFYVE3UU1ieV9pZWlIYVlzal9JYnE0SXdpUEwxZlhZNDBGNHRRcnE3NHF4YWx4TWpuWlQwMUVIYUFZTGtndkZmRktacGdMNXA5SW1vYlZ6bnBKY0JsRkF2RG1QUTNWYVhkRTlyQlhQLUdOS0F3MEFwZmd6cXlheTg4TUdTQkFLcE9jckMzQ2ctbE5IOEw0VVZoaTkwLWd3a19HTWhtZVgzQnZtMDR4ck1Iei1SMU9KVk8zemVVRlY0Nnd3UnpzQmFMZ3lKOE1QT1hRX0s3dFBUdlZRN25xRkFIejFpY0EyaVBBc2JobzY1elhfZ3RYTnlGWVQ5NGdabWE4dDQxUHZTZXJabzRrSFFRVVBkV2VTUDVrWWRPSHZ5YkMtdHFwSnJNWWNvQVlsLV9McmwwV2JHUmRWQUVwLVUwdmJIRGpHSV85cXFpVzhhVUdzd1Q2cEFDbHZJY1VNc1pDeXE3YXRlX1ZyOXZTRUU0VG9vT3Z1Vm9jTG9vYjk3MW9EbEJiZnBHaUEyMHI4LUpLOVpvcThvSmJUTHZrU2tJbU9ld3dXMGVmSkR4UGx2cE93YVRiWnI4bWZJWU8tOFRYdDh4ci0ySHlIS3FUSkdBMzdWYllaTUYtV1VOWVVGOHgzclpNcllGZE1jd2gwWTJoa21Qakk5RVFDc0JVbnVvdnRhTm95SW55Vk1SNFRtTWQ4TWZoU3I4Rjk0QXJrcG5ITkwwVzRTbFZtUGdvWEh2aVBIcUNxVEM4b0JCQ3Fvc2E3NFBHVjRFbGdPVk9mMkNQTjZVNnJBN0xYS04xLUhUc3FUQVU5bUhDeWU0LU1nQW44cVpaMXltQ1Y4OWVMdnhURGR4NXfSAVNBVV95cUxPdDVxcFVTcW80LWhZcXMyWkNTdGFHMzItREh1TXBYeXpmbWM5SnotWHBqX1AyMFdyUnRsRHdjeXlrMEFQbllKOXBDNEhnRDRuaVhhOA?oc=5",
@@ -756,18 +744,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-10T04:51:38.000Z",
-   "summary": ""
-  },
-  {
-   "id": "e4b8cb44e03a",
-   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُتيح تقسيط الغرامات المالية لمنشآت القطاعين الخاص وغير الربحي",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tTnoyelF0VWo5cy1Kb2VTOHFha1poR2pzSno1VFJ6blBldmVZWl84ME5XaUprUTdEbWQw?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T11:54:10.000Z",
    "summary": ""
   },
   {
