@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:13:29.677Z",
+ "updated": "2026-12-20T04:54:19.456Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,8 +9,8 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 59,
-   "kept": 11
+   "fetched": 60,
+   "kept": 10
   },
   {
    "id": "ip-local-piracy",
@@ -21,45 +21,57 @@
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 66,
-   "kept": 56
+   "fetched": 65,
+   "kept": 55
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 23
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
    "fetched": 56,
-   "kept": 34
+   "kept": 33
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 61,
-   "kept": 18
+   "fetched": 62,
+   "kept": 17
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 62,
-   "kept": 19
+   "fetched": 64,
+   "kept": 21
   }
  ],
  "items": [
   {
-   "id": "a1072b643b3a",
+   "id": "b09695276d19",
+   "title": "إحالة مواطن إلى النيابة العامة لنقله مخالفين لنظام أمن الحدود في جازان",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01NGZqWjNaa05GREVMd1Y1S1ZYTHQzcmwtMlhLU0VmOWRyWVU1Q0VyRzBCNlZFVms5NlZicXc1TWFjSUVVSkJCVTFsMXRUSmRG?oc=5",
+   "source": "alsaudi.news",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-20T02:22:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "c9f2c3b959c4",
    "title": "Police seize counterfeit goods and illicit cigarettes worth R124m, 13 arrested",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFlZSTJPd3pRWHQ1ZDVUUkpSREd5YjM1X2RvNnc5T1Voc0g5UHZGdG9Edm14NWc0UjZhSnQ1eUw2U1JPVWtiQms0Q19GR1lsUXFFbmZ4Z09vbmY0VjR6YWZaNHQxaUkwVjFPYjdUV1podjdka3FkbDh5ZDVYQ3JfRl9xQ3hLeFBzdFM1d1lycERGRXRPdVJ4RTRRTU04ZUY0UHRtbExuNDhhQXpidmlOTTd6eGh3NjlaazZuTFZBM2pKem5z?oc=5",
-   "source": "Sunday Independent",
-   "sourceUrl": "https://sundayindependent.co.za",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2VSa2pvWHpBbm5QaWxqVFZ6SjAxbnpGYWdMdEhTMmxqOHY1aTZiNFpJbkE1c214TTRvQU5SNVFYR0lSVjdQX3Z6U25qUDFSZmozYWtnNkpqcXhyQzg5dGctaHFTUnZhaDQ4aEg1VVdJNkZmLWY5ZWcxeXJzY0VIcENlLVNCYTRnVFJyY0JPdHFLSmFxQmg3RUFaZVh4Skdwc3lMWS1fYTJmMWdpYVJlaWlOS1FNaHoxZkdWNFNkMHJmcDIwUzZjMTJB?oc=5",
+   "source": "IOL",
+   "sourceUrl": "https://iol.co.za",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-19T17:55:30.000Z",
+   "date": "2026-12-19T17:30:38.000Z",
    "summary": ""
   },
   {
@@ -459,30 +471,6 @@
    "summary": ""
   },
   {
-   "id": "430ee43ed249",
-   "title": "Cao Bang: Strengthening the management, protection, and enforcement of intellectual property rights.",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmxrM3hOVFdtY2QwVlhYQ2p5RTZ2NXljTEF2SXZSdVRISnJPZmQ4NDZGckpYeGw0V2RsWnR4VGV3bXg3V0dSbDR3b25INVFSRmNtQXI2RDZQRHliRk82aG56QVBaWDM3NUFOMnIwalhyNFJxVnBETU4xUzRWc3JXNWFwMWh3TTdPVEdPLU5NT0xHRHlOQy1fZg?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "8c3af6254975",
-   "title": "Delhi High Court restrains illegal streaming of Avengers: Doomsday, Dune: Part 3 and Harry Potter Season 1",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUExKRnpCSHAtSjdXUDd3dkpXWndqQi10cnZoQ1VWdFJ4MUVVTXdlZXBVWGFaMk1lOF9uellGeVQtZURpZlhCQm9OTXVOdHUxU0ZKb1pXQ3JVLTRDS2tMN05md2ZZYnpqTkcyXzU4dGtSdk9qdUZHempuTnlqeTJPMEM3M1o1a0QyYTUwWElHZ25YcktXSXRBNmVXaFN2cmhETjN2aG4tREl1aFQyTjhqR0hHSUJWaFRCUDRFeHBWTWdGckY3cERHMjNqX3pDRjNVQlHSAd8BQVVfeXFMTVhySHZ6ejZjeXR5aXpxdEp3YmhjOF9LbWVieHhIVkhzb193YUNyYkNWenRIcHYxUVlrdEU4UWtFcHJWMzV5ZXMyQkJnZU1fSmV4bFQ3a0pCQlNDQThZLTV4OXd1bEswMnZka19CdUVfT0hYLVBnUmtWaVJCalFSNjFhUlcwSURrNmQ0Qi1oNFNUZndFNXl2cGRWZ0d0QzNTeno2Z1MyZkV3Z0p3REJRS2oyYWxaZHBXcTJnTWtuZG56QWoyZjQ3V0dqR2ZydXFiWmJhODBhdGRrOWc1cHRjNA?oc=5",
-   "source": "Bar and Bench",
-   "sourceUrl": "https://www.barandbench.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T06:11:37.000Z",
-   "summary": ""
-  },
-  {
    "id": "d08ebc4ffe7d",
    "title": "Delhi High Court grants Mankind Pharma interim injunction in trademark infringement suit against Ayukind Pharmaceuticals",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONXVQUUYxcGxTSnlhNDh1RVMyN25LM2paRmlIUnVVT0xLTmxIT013TEVPemJrc2pkd0tEQnpOdFZDLUVwYWJ5MUo1cjlXaEJFeGl6MnNESXlIYmowMjB2NjhsMEdpSEFLZFlDdHBqN05rRGRjWC0tbm11V1EzRUJGRkRBQTVzelotVWhBTjB4QzBlMm9iZThTYnZ2YXVTTGVkUkMwLVBnQmVEZS1xQXFEMjR6V0VUMWl4YTJabUxrRFZLWTdNVXE5WUpnRDhrQ054c3NFR3dmZEc4LVctMEhteW9EMnRNbHJNTUR3aXFRTHBhZ2VnTHBV?oc=5",
@@ -504,6 +492,30 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T02:19:11.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1e5a2bc0affe",
+   "title": "Importing Counterfeit Goods: Changes to Australia’s Border Enforcement Regime",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlYwY181ejlyajlqZUZ2UDh6em5hS2JtOGpmZkFYUGN1WHdlVVU2VjJJZTMwa1EzMFhDQXV6TE1GNWJQREdmb1VFSDdkckJ5YjU2b0JBZUh4R25PT1NvM0ladk1nUUZGQ0liUkM2QUlrQW5jclJ6dXVodk5YSTFqWXY4ZVNTZDYxOUtDRVRRMmlnempLTjBRanJpWDNMZEUtNEE0dE5vYzDSAa4BQVVfeXFMTW5ySWJOMDVHVVh2MVVjUXVNY0RFSkdTSWlsMXBvN0pVbDNRZENobk5QYjBfR1RTNFhWVC13YVRSN0xTaG9GQ2t6dTlWekNGMWtRakZ6SWludzVxMEdYb18tR2pwY0xlRC1hSWFROVNZREQ0NER4Z1M4R3M0TExaeHZYY25CNkFacGJ2eDFnblViUjJlT19nU0RlUE9Ya2dLbjl5cUE4QzNBR0hFdHZR?oc=5",
+   "source": "The National Law Review",
+   "sourceUrl": "https://natlawreview.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T00:00:16.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b3de002cc2ac",
+   "title": "Vietnam steps up IP enforcement",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nOW91alFBMmRHZXBYUWRJQVBQSkk0eG8zOFI0aGNjMVBXQkE4cVQ3VUxqNEstN3RIUjAyTElrN2VteS1mS3hwQ0YyLUd5TVM2ak9peTZkSm55YUQ2Sy1YeS0yc2JiaC1MNWxmOWFsTQ?oc=5",
+   "source": "Borneo Bulletin",
+   "sourceUrl": "https://borneobulletin.com.bn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-16T21:11:39.000Z",
    "summary": ""
   },
   {
@@ -615,6 +627,18 @@
    "summary": ""
   },
   {
+   "id": "7c2c6a14e4e5",
+   "title": "النائب العام يكشف عن المستشار الذكي «رصين» دعماً للعمل القانوني",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IZUxDbE44X3htTmg0d3o2TGt6RjVvVlFCUWtCdHotV0NVLW5tX0NtUzduV1R6elVQNk43bEtwWU53YjZlNUpEMmRmcXBCRXhs?oc=5",
+   "source": "https://alsaudi.news/",
+   "sourceUrl": "https://alsaudi.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-14T01:18:06.000Z",
+   "summary": ""
+  },
+  {
    "id": "c9bb6d7b2425",
    "title": "مؤتمر الرياض للفلسفة يناقش تأثير الذكاء الاصطناعي على الملكية الفكرية",
    "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQaXk1cllQS0lHVWI5MFhobFFxYXRVVllrcFlLSHU2ZThydjhWamhHQnZsdDAwMHg4T2o0WGRWVVZGaFNYSGFEWmZzMWhFYVE3UU1ieV9pZWlIYVlzal9JYnE0SXdpUEwxZlhZNDBGNHRRcnE3NHF4YWx4TWpuWlQwMUVIYUFZTGtndkZmRktacGdMNXA5SW1vYlZ6bnBKY0JsRkF2RG1QUTNWYVhkRTlyQlhQLUdOS0F3MEFwZmd6cXlheTg4TUdTQkFLcE9jckMzQ2ctbE5IOEw0VVZoaTkwLWd3a19HTWhtZVgzQnZtMDR4ck1Iei1SMU9KVk8zemVVRlY0Nnd3UnpzQmFMZ3lKOE1QT1hRX0s3dFBUdlZRN25xRkFIejFpY0EyaVBBc2JobzY1elhfZ3RYTnlGWVQ5NGdabWE4dDQxUHZTZXJabzRrSFFRVVBkV2VTUDVrWWRPSHZ5YkMtdHFwSnJNWWNvQVlsLV9McmwwV2JHUmRWQUVwLVUwdmJIRGpHSV85cXFpVzhhVUdzd1Q2cEFDbHZJY1VNc1pDeXE3YXRlX1ZyOXZTRUU0VG9vT3Z1Vm9jTG9vYjk3MW9EbEJiZnBHaUEyMHI4LUpLOVpvcThvSmJUTHZrU2tJbU9ld3dXMGVmSkR4UGx2cE93YVRiWnI4bWZJWU8tOFRYdDh4ci0ySHlIS3FUSkdBMzdWYllaTUYtV1VOWVVGOHgzclpNcllGZE1jd2gwWTJoa21Qakk5RVFDc0JVbnVvdnRhTm95SW55Vk1SNFRtTWQ4TWZoU3I4Rjk0QXJrcG5ITkwwVzRTbFZtUGdvWEh2aVBIcUNxVEM4b0JCQ3Fvc2E3NFBHVjRFbGdPVk9mMkNQTjZVNnJBN0xYS04xLUhUc3FUQVU5bUhDeWU0LU1nQW44cVpaMXltQ1Y4OWVMdnhURGR4NXfSAVNBVV95cUxPdDVxcFVTcW80LWhZcXMyWkNTdGFHMzItREh1TXBYeXpmbWM5SnotWHBqX1AyMFdyUnRsRHdjeXlrMEFQbllKOXBDNEhnRDRuaVhhOA?oc=5",
@@ -675,18 +699,6 @@
    "summary": ""
   },
   {
-   "id": "ac162430e0d8",
-   "title": "الهيئة السعودية للملكية الفكرية تشارك في معرض الرياض الدولي للكتاب لأول مرة",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ob21QRDRPQlpnUkpCcHRIRzJxVmtQZXZ3MmxjYkFWNk9jSU5NR283OEgxRHRQelFRa0RVVGZfd2FpOFkxc0k0?oc=5",
-   "source": "صحيفة الشمال الإلكترونية",
-   "sourceUrl": "https://www.alshaamal.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-10T12:20:19.000Z",
-   "summary": ""
-  },
-  {
    "id": "da1ac74c57c5",
    "title": "السعودية تعدّل لائحة العمالة المنزلية",
    "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOQjVGcGhSektTRV9KQ1JOQTFuNlpac0lKdG9zbGcwZVFHNkhCOFp6WnhDZmx2YUE3WExROTJSc1pqaFBJWW1GUnVYMThkX1NqMHVxUk9XXzZReGFyVWhJQnN4WWM1N0ZvUUxhbGNtZHhHdndYakx2dUw4QnQ3Sm1abHNsek9qSFl0R3NqV0Y4LVc4S3NTTW5Gb1VmdHRRaV9PYVJYX3JTRmdqLVlUVm1vejFoMnMwSl9kNnJ0el83aXI1TUJSTWxNY2QzN29HWlBCMmYyMXJ6RHIzVndoOVFldXN0cWptaU9ibHh3UUxXZHhiS2dfcGtYTFZKLWNzbkZXUF9lMXR4d2RvZTVqYjcxMzh0R1V4WmpuQkQtbm9rYkdFWTVaQVdQTnNBUEJjMVlhenJoMGNwT1NRNWZHMDBnMjJpV1dYMEFicDEzZTRhel9SVFZnUldGMk04dw?oc=5",
@@ -720,18 +732,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-10T04:51:38.000Z",
-   "summary": ""
-  },
-  {
-   "id": "e4b8cb44e03a",
-   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُتيح تقسيط الغرامات المالية لمنشآت القطاعين الخاص وغير الربحي",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tTnoyelF0VWo5cy1Kb2VTOHFha1poR2pzSno1VFJ6blBldmVZWl84ME5XaUprUTdEbWQw?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T11:54:10.000Z",
    "summary": ""
   },
   {
