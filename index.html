@@ -122,7 +122,7 @@ td.c.up{color:var(--ok);font-weight:700}td.c.down{color:var(--bad);font-weight:7
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:6px}.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:var(--shadow)}
 .tile .tn{font-weight:700;font-size:.9rem;margin-bottom:4px}.tile .tv{font-size:2rem;font-weight:800;line-height:1.1}.tile .tv.ok{color:var(--ok)}.tile .ty{color:var(--muted);font-size:.82rem}
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}.chartc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:var(--shadow)}.chartc .saudi{margin:0}.chartc .spark{max-width:none}.cnote{color:var(--muted);font-size:.78rem}
-.pairs{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow)}.psrc{font-size:.8rem;color:var(--accent);font-weight:700;margin:10px 0 2px;direction:ltr;text-align:right}
+.pairs{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow)}.psrc{font-size:.8rem;color:var(--accent);font-weight:700;margin:10px 0 2px}
 .prow{display:grid;grid-template-columns:minmax(140px,230px) 1fr 120px;gap:12px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}.pn{font-weight:700;font-size:.9rem}.pan{grid-column:1/-1;font-size:.86rem;color:var(--muted);padding:4px 10px;border-inline-start:3px solid var(--line)}.pan.up{border-color:var(--ok)}.pan.down{border-color:var(--bad)}.pan.flat{border-color:var(--warn)}.pb{display:flex;align-items:center;gap:8px;margin:2px 0}.py{width:34px;font-size:.75rem;color:var(--muted)}.pt{flex:1;height:12px;background:var(--bg);border-radius:99px;overflow:hidden}.pt i{display:block;height:100%;border-radius:99px;background:var(--muted);opacity:.55}.pt i.b{opacity:1}.pt i.up{background:var(--ok)}.pt i.down{background:var(--bad)}.pt i.flat{background:var(--warn)}.pv{width:38px;font-size:.8rem;font-weight:700}
 @media(max-width:640px){.prow{grid-template-columns:1fr}}
 .sumh .info{position:static}#intl-sum>.grp{margin:14px 0 6px;font-size:.85rem;color:var(--accent);font-weight:700}#intl-sum>.detail{margin:10px 0;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
@@ -184,7 +184,7 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
   <div class="brand">التحكم والرصد في الفضاء الرقمي<span>.</span></div>
   <button class="btn sm" id="acct-btn" hidden></button><button class="btn sm" id="logout" hidden>خروج</button>
   <nav role="tablist" aria-label="أقسام الموقع">
-    <button role="tab" aria-selected="true" data-tab="news">مرصد الإنفاذ</button>
+    <button role="tab" aria-selected="true" data-tab="news">مرصد الملكية الفكرية الدولية</button>
     <button role="tab" aria-selected="false" data-tab="sites">فحص المواقع</button>
     <button role="tab" aria-selected="false" data-tab="reports">سجل التقارير</button>
   </nav>
@@ -192,7 +192,7 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
 
 <main>
 <section id="news" role="tabpanel">
-  <h2>مرصد الإنفاذ</h2>
+  <h2>مرصد مؤشرات وتقارير الملكية الفكرية الدولية</h2>
   <div id="intl-sum"></div>
   <h3 class="sec-h">التقارير المعنية بالإنفاذ</h3>
   <div id="intl-tl"></div>
@@ -583,7 +583,7 @@ function saudiBlock(s){
 function loadSummary(reps){
  const w=$("#intl-sum");w.replaceChildren();
  const ser=reps.filter(r=>r.saudi&&r.saudi.series&&r.saudi.series.length>1).map(r=>({...r.saudi,name:r.saudi.short||r.name}));
- const inds=[];for(const r of reps)for(const i of r.indicators||[])if(i.result&&i.result.years)inds.push({...i.result,name:i.name,src:r.nameEn||r.name,grp:i.group});
+ const inds=[];for(const r of reps)for(const i of r.indicators||[])if(i.result&&i.result.years)inds.push({...i.result,name:i.name,src:r.name,grp:i.group});
  const stat=reps.filter(r=>r.saudi&&r.saudi.status==="ok").map(r=>({name:r.name,text:r.saudi.summary}));
  if(!ser.length&&!inds.length)return;
  const trend=(a,b,low)=>a===b?"flat":((low?b<a:b>a)?"up":"down"),sym={up:"▲",down:"▼",flat:"■"};
