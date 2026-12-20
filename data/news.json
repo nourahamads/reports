@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:17:38.617Z",
+ "updated": "2026-12-20T21:32:30.636Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,26 +9,26 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 61,
-   "kept": 10
+   "fetched": 59,
+   "kept": 6
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
    "fetched": 56,
-   "kept": 1
+   "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 64,
-   "kept": 53
+   "fetched": 65,
+   "kept": 54
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 24
+   "kept": 23
   },
   {
    "id": "ip-global-wipo",
@@ -39,17 +39,41 @@
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 62,
-   "kept": 17
+   "fetched": 63,
+   "kept": 18
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 65,
-   "kept": 20
+   "fetched": 64,
+   "kept": 18
   }
  ],
  "items": [
+  {
+   "id": "0ad9333ed50b",
+   "title": "How can AI detect counterfeit goods on e-commerce platforms?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlBsOWNDbnlSVDQzbk9UdGlkU3FUUUpHQ3hzOGJBOGp6ZmY1R2lsVVB2Z2ZrUzlFeTM1XzVPOHVPQ19JSFlwaTZpNnVIODBnS1ZVbXM4TGl4bGtWcmp2M3JRNmNCbjhQakZKUE9hQklYZHYzS1N1RUVySFZ2b2JXeEJOTklNdzY1U0tJck5Zd0JLcmVYdl9FcUZVVmo?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-20T18:44:40.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5f0f5721bc9b",
+   "title": "المرض النفسي يدخل لائحة العمالة المنزلية في مارس",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96S1lrT3hCc3I3TXBJRmRYaFhsdkhrVHVUNmhyeHRNWUVXMERLVmlVbHljS29Cb3lqREtid1EzYkFnUWRVQU1DYW1FeWpkNzVrUUHSAVRBVV95cUxPR2VYWVVwZW9feEY3b0JiVHhDWTUtWE9UX09zR0RUTEhKYmM3TXM3TlpWNzBueW1KWmtsaXQ1bm1TSE00RzNIeVRVQnlsdlpIbGJ5NDI?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-20T11:33:00.000Z",
+   "summary": ""
+  },
   {
    "id": "4301d6b0a996",
    "title": "Newcastle fake goods blitz: Police seize counterfeit goods and illicit cigarettes worth almost R2 million",
@@ -83,7 +107,7 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-20T00:15:00.000Z",
+   "date": "2026-12-19T21:15:00.000Z",
    "summary": ""
   },
   {
@@ -255,18 +279,6 @@
    "summary": ""
   },
   {
-   "id": "b28b8a930900",
-   "title": "«هيئة الإعلام» السعودية: إحالة مسيء لدولة شقيقة إلى النيابة العامة",
-   "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxQVkZwbmpaeG1nVkxYMWxjRWMzZjBQN2F1YlpDZWpVWkpfSkp2TDB6WGl0eDJsdXZUcm1MQy1UZUdLZkJWS29ocE5fSkI1QjFQQTJ4b1pGMEJyMGwzMFd6Tzl0NEpqSHNnTU5Lb0xtM19sc1RJS3RkeC1FZDNXd2ZvaHlKalU5YTA1bnplQ2tvNXloMktRUHY2aHRRX19xVkJqNElxQUthN1Y4Q2d2RUNTQzBxSGpjWDRaa25kTndWcnI4UHpEZWUzVF9QWnlYMktsbnNLeER6WW1iU1ZGTnQ1ZEs0SGNJTV9EYkRubVFUa1QzZ00zYlRmT0I3RFlST2hOUEJGaHhFZEJZelY2dG9LRVpsOUluV2NQaldfMVBNVGRPZFR6TnlsYjZCU3F3U0dPRUpZc2JldEE3Z0EzV0RyMmFnbHQteXNoeFRxekR5UTdubXBxNkx4ZlBuc0UwOTFPNzFfUDBTWEJ0VzF3S1BpaDNNMk5xX2hKZW9fRE9OXzVLakZ3bmczbkRENlI1WVdISGlaYmNlSFgzcGlTd1pUMktKM245MnRNalFydlpiWnJrcVpRRGtJS3FWcjBVM2VqR3pMTGpBVWthMmJRSlZjWE9wY3FzYWZGV195NXQ2VWU4UDFEZmFBekRfdjFBalZQMzJwbHFSUG41MFdsUXYycWE0YU5Hd2RTem9QY214M3lMNmJTeXBWeURSZkQxNHVacjZ4OXZTcjl2QzNxUW9CYmo5cWRKaXZSNjRDVWdtYlVmR3RCVFhuSkNYTWRyNGpOVnJXdVdrT01WS3ZDREdyUkIxcFNkNGZYTklJQjZCcHVnWExxRWRJWHg4ZVBYeGZNNTRCSG9QUWVpckVmRHVSQw?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-18T12:32:31.000Z",
-   "summary": ""
-  },
-  {
    "id": "326d763c9853",
    "title": "Trademark Enforcement, Trademark \"Bullies\" And Social Media",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnF3SmtadDVCX2pISXRPYzNIOTc1U1I4c21BTEJ2dVp4eGxVVFVmdkdWeE5SRFVObUl5cDRmX19MOVFfTXR3aFVBeExRMTJZbmVyOTdrRTRrT1lnUnYyaFM5Qm9fMWlDTS03enQ1X0FxREZFdTV2eDF4cVBFZXZ3R1BSSmg1MXVxNzJ2bVFaR2hSZjVJSU1wZTVyY2JJVGF1SlZQRTNjbmwzbHZleTBrbEtGekxOTVlEZmxmTVlzVjNObWFNeEJCQkdfQTRFNy1MeVE?oc=5",
@@ -351,18 +363,6 @@
    "summary": ""
   },
   {
-   "id": "81c80ec38164",
-   "title": "الطالبة لين اللقماني بتعليم مكة تحصل على براءة اختراع في الطب الدقيق من الهيئة السعودية للملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DNlUtaU02Y0VKQTNDcl84d2xHVzA2TG1mSUNkWEM1bEUyWEVXcl9HcHRnaFNCajR3QWZDU1VQSVAyMUIzaEdJaA?oc=5",
-   "source": "صحيفة الحدث",
-   "sourceUrl": "https://al-hadath.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T17:07:09.000Z",
-   "summary": ""
-  },
-  {
    "id": "be356765d0b2",
    "title": "Peer To Peer Network Advances Patent Enforcement Strategy Following Discussions With Intellectual Property Litigation Firm",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSXV2VXZlb0Zrbkk1MFRhQ2NQVnM1Q1ZKZWI5eDBKUlc4SEk3a3BwZWM1UjVSTk42d2ZfZzZJSzBTZkZydzFCOTR3M09OeUp4Mmplbnl6N3BIT0d2X0ZxQy05WGpLcEtzY3RhYzd1eFhYZ3FPdnBzcVVFOHdrMk5Xa3dBOGEzWC1vZHh1MFF0Q1JJOWVOQmRBaElESUxTZm5JLWphVFkzb24yT2tmQ2ZzY2FUNkhmMXF1S3JWejNfd3REMkwxRXBZdHhHLVRFZWMtY0dWcnNETlZVeVh1bEhOU3NXMlVUeUxWSkhPUFFmQmtoWlNrOWJHTHRwV1NLeHZoRXU0Y3hRVkRPd1lZ?oc=5",
@@ -384,18 +384,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T13:41:30.000Z",
-   "summary": ""
-  },
-  {
-   "id": "944667eff8ad",
-   "title": "الملكية الفكرية تتيح التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb3loR1drUUNQZFJhQV96SGpkbGhER1pDTVJiLUQ5dDNBaUk1MUpjLWZNX1NwUTRXQjI5NWhTTmVhRjBqTWcyTXBGZ0dlU1didVJoRXZ4eUVKWGJOdy0xWklqVjFlbjVaTWdXU0FSaC1CYmRQb2N6VmFGWGFBUXlXR2xzOXhRdXhCaktPRQ?oc=5",
-   "source": "أقرأ 24",
-   "sourceUrl": "https://iqraa24.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T13:17:11.000Z",
    "summary": ""
   },
   {
@@ -507,18 +495,6 @@
    "summary": ""
   },
   {
-   "id": "1e5a2bc0affe",
-   "title": "Importing Counterfeit Goods: Changes to Australia’s Border Enforcement Regime",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlYwY181ejlyajlqZUZ2UDh6em5hS2JtOGpmZkFYUGN1WHdlVVU2VjJJZTMwa1EzMFhDQXV6TE1GNWJQREdmb1VFSDdkckJ5YjU2b0JBZUh4R25PT1NvM0ladk1nUUZGQ0liUkM2QUlrQW5jclJ6dXVodk5YSTFqWXY4ZVNTZDYxOUtDRVRRMmlnempLTjBRanJpWDNMZEUtNEE0dE5vYzDSAa4BQVVfeXFMTW5ySWJOMDVHVVh2MVVjUXVNY0RFSkdTSWlsMXBvN0pVbDNRZENobk5QYjBfR1RTNFhWVC13YVRSN0xTaG9GQ2t6dTlWekNGMWtRakZ6SWludzVxMEdYb18tR2pwY0xlRC1hSWFROVNZREQ0NER4Z1M4R3M0TExaeHZYY25CNkFacGJ2eDFnblViUjJlT19nU0RlUE9Ya2dLbjl5cUE4QzNBR0hFdHZR?oc=5",
-   "source": "The National Law Review",
-   "sourceUrl": "https://natlawreview.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T00:00:16.000Z",
-   "summary": ""
-  },
-  {
    "id": "f96f48401b19",
    "title": "\"السعودية للكهرباء\" تسجل 8 طلبات براءات اختراع من خلال \"حاضنة طاقة الابتكار\"",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQa19CTnRaTzNMQWhCYnptWmMzTXVYRHRkeWJSR1NKSmtUYjMxVXMwb29UUkN4cHJGQ2JiU3dvRDJLTkE1MVlZcjBZYm9hRHlRQlMtd1ROU21hSXVmV3MtVjAxOGlyRnBueFIwb1JNbkRZa1NoMko2cXk5cFZZRm5IcmVsWlJVWjVwZVBYWF9GTlg5amNXWTNzb0M2RXFjRl9WVEpfUU9aeFFMTEI5VVFJZG9vZVdiYlBSYnljQ296ODI2cEpuYWJsUEFtLW1iMlF0RmJQOUNiemF2UG1nbExWSVN3cFdZc3BMQUhuci1taFdnaHZzVllzTmtrSThuODQ0d20tQXpR?oc=5",
@@ -567,18 +543,6 @@
    "summary": ""
   },
   {
-   "id": "168ba861c660",
-   "title": "النائب العام: إستراتيجية تطوير المرفق العدلي ترسّخ سيادة القانون",
-   "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQYzJuR3oyMzhBV1FobnBrMnJqVno1Qms3Vk1kbFZYeHBEMWVPR2FxeDFXQ2NscjVNVHRJQk1fckJ3a1o3aVNRU01iQ3p0V2hpdFM2cXltQ0Yxb0F6c1U5dEV1M25UNHZSLWNXTWwxYzVNbmhUQTZPSlNvOTcxcmlJVktfODloTzk2ZVBBX08tQXZJNmxaaWpPYUFUVS1oOUtuN0hZbjdzTEY2WWp5Wm9IbHg5R1UtaWRqaklTRDRhN3pocUc3aUVjMDRhRG8zSTVydjNhakxObm5Cc2xsdVdGcGdkQ3dkbmsxMVRHdGtIOTNnVTZlSGVjbnY3RHYtcWN5QjhHRUJpWUlYN3FzQ09MOTViWEhFdlV1SnRXamJHUlRNNGZUd3lQcC1GUlZpUnc2dFktYVEwS203SjZwbFdYU3RENmdSOHJTZzFrbzJfMkJxUjZ5WW9Vd2g3a1NvcXVvaEVkLXZhZk1hN0RmUGxxU3M3YnRlWXdVZV83ejdUYjVfaGxiQ1BHalVEbGFPelpvWGF1SUM2QW5hSGVBbGdLUk1OZE1YT3FKMXNPaEN6ZWNXcG9rVmRiLXJuelFfS1pyZGNpa1IyYUE2cmNI?oc=5",
-   "source": "صحيفة الوطن",
-   "sourceUrl": "https://www.alwatan.com.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-15T18:47:47.000Z",
-   "summary": ""
-  },
-  {
    "id": "75cc330dc2ec",
    "title": "النائب العام يؤكد دور قيادات النيابات في تنفيذ استراتيجية 2027-2030 ويشدد على صون الحقوق وتعزيز العدالة",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pa1pYTFZKYU5ESWpFeWRJOVNWcFdlMVdsVVJyR2dvbjFHbXl0UzQzTmJVcEV5R0p1QXVLMGZOMmxtNEk4X1h5U1k1cVV2SjIt?oc=5",
@@ -624,18 +588,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-14T01:18:06.000Z",
-   "summary": ""
-  },
-  {
-   "id": "c9bb6d7b2425",
-   "title": "مؤتمر الرياض للفلسفة يناقش تأثير الذكاء الاصطناعي على الملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQaXk1cllQS0lHVWI5MFhobFFxYXRVVllrcFlLSHU2ZThydjhWamhHQnZsdDAwMHg4T2o0WGRWVVZGaFNYSGFEWmZzMWhFYVE3UU1ieV9pZWlIYVlzal9JYnE0SXdpUEwxZlhZNDBGNHRRcnE3NHF4YWx4TWpuWlQwMUVIYUFZTGtndkZmRktacGdMNXA5SW1vYlZ6bnBKY0JsRkF2RG1QUTNWYVhkRTlyQlhQLUdOS0F3MEFwZmd6cXlheTg4TUdTQkFLcE9jckMzQ2ctbE5IOEw0VVZoaTkwLWd3a19HTWhtZVgzQnZtMDR4ck1Iei1SMU9KVk8zemVVRlY0Nnd3UnpzQmFMZ3lKOE1QT1hRX0s3dFBUdlZRN25xRkFIejFpY0EyaVBBc2JobzY1elhfZ3RYTnlGWVQ5NGdabWE4dDQxUHZTZXJabzRrSFFRVVBkV2VTUDVrWWRPSHZ5YkMtdHFwSnJNWWNvQVlsLV9McmwwV2JHUmRWQUVwLVUwdmJIRGpHSV85cXFpVzhhVUdzd1Q2cEFDbHZJY1VNc1pDeXE3YXRlX1ZyOXZTRUU0VG9vT3Z1Vm9jTG9vYjk3MW9EbEJiZnBHaUEyMHI4LUpLOVpvcThvSmJUTHZrU2tJbU9ld3dXMGVmSkR4UGx2cE93YVRiWnI4bWZJWU8tOFRYdDh4ci0ySHlIS3FUSkdBMzdWYllaTUYtV1VOWVVGOHgzclpNcllGZE1jd2gwWTJoa21Qakk5RVFDc0JVbnVvdnRhTm95SW55Vk1SNFRtTWQ4TWZoU3I4Rjk0QXJrcG5ITkwwVzRTbFZtUGdvWEh2aVBIcUNxVEM4b0JCQ3Fvc2E3NFBHVjRFbGdPVk9mMkNQTjZVNnJBN0xYS04xLUhUc3FUQVU5bUhDeWU0LU1nQW44cVpaMXltQ1Y4OWVMdnhURGR4NXfSAVNBVV95cUxPdDVxcFVTcW80LWhZcXMyWkNTdGFHMzItREh1TXBYeXpmbWM5SnotWHBqX1AyMFdyUnRsRHdjeXlrMEFQbllKOXBDNEhnRDRuaVhhOA?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-13T20:45:00.000Z",
    "summary": ""
   },
   {
