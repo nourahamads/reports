@@ -21,4 +21,7 @@ $("#saveurl").onclick=async()=>{
  try{const ok=await chrome.permissions.request({origins:[o+"/*"]});if(!ok){$("#err").textContent="لم تُمنح صلاحية الوصول لهذا العنوان";return}}catch(e){$("#err").textContent=e.message;return}
  await chrome.storage.local.set({toolUrl:u,err:""});$("#busy").textContent="تم حفظ عنوان الأداة ✓";
 };
-chrome.storage.onChanged.addListener(draw);draw();
+const PERM={origins:["https://*/*","http://*/*"]};
+async function drawPerm(){const ok=await chrome.permissions.contains(PERM);$("#permst").textContent=ok?"اللقطة التلقائية مفعّلة ✓":"غير مفعّلة: تُفعَّل مرة واحدة لتلتقط الإضافة صورة الموقع عند إصدار التقرير.";$("#perm").hidden=ok}
+$("#perm").onclick=async()=>{try{await chrome.permissions.request(PERM)}catch(e){$("#err").textContent=e.message}drawPerm()};
+chrome.storage.onChanged.addListener(draw);draw();drawPerm();

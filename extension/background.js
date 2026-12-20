@@ -36,7 +36,32 @@ async function send(){
  }
  await chrome.storage.local.set({err:"تعذر الوصول إلى صفحة الأداة. تأكد من العنوان أو استخدم «نسخ النتيجة»."});
 }
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function waitLoad(tabId,ms){
+ const t0=Date.now();
+ while(Date.now()-t0<ms){const t=await chrome.tabs.get(tabId).catch(()=>null);if(!t)return;if(t.status==="complete")return;await sleep(300)}
+}
+/* لقطة تلقائية للموقع: تفتح الرابط في تبويب، تلتقط الجزء الظاهر، تغلقه وتعيد التبويب إلى الأداة وترسل الصورة لنافذة التقرير */
+async function shot(toolTab,windowId,url){
+ const send=m=>chrome.tabs.sendMessage(toolTab,{type:"ipw-shot",...m}).catch(()=>{});
+ let tab=null;
+ try{
+  if(!/^https?:\/\//i.test(url))throw new Error("رابط غير صالح");
+  if(!(await chrome.permissions.contains({origins:["https://*/*","http://*/*"]})))throw new Error("فعّل «اللقطة التلقائية» من نافذة الإضافة أولاً");
+  tab=await chrome.tabs.create({url,active:true,windowId});
+  await waitLoad(tab.id,20000);await sleep(2500);
+  const data=await chrome.tabs.captureVisibleTab(windowId,{format:"jpeg",quality:80});
+  await chrome.tabs.remove(tab.id).catch(()=>{});tab=null;
+  await chrome.tabs.update(toolTab,{active:true}).catch(()=>{});
+  send({data});
+ }catch(e){
+  if(tab)await chrome.tabs.remove(tab.id).catch(()=>{});
+  await chrome.tabs.update(toolTab,{active:true}).catch(()=>{});
+  send({error:e.message||String(e)});
+ }
+}
 chrome.runtime.onMessage.addListener((m,_s,reply)=>{
+ if(m.cmd==="shot"&&_s.tab){shot(_s.tab.id,_s.tab.windowId,m.url);reply({});return true}
  if(m.cmd==="collect")collect(m.tabId).then(()=>reply({}));
  else if(m.cmd==="send")send().then(()=>reply({}));
  else if(m.cmd==="clear")chrome.storage.local.set({batch:{items:[],pages:[]},last:null,err:"",busy:""}).then(()=>setBadge(0)).then(()=>reply({}));

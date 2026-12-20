@@ -7,8 +7,8 @@ const TOKEN = "غيّر-هذا-الرمز-إلى-نص-سري-طويل";
 const TABLES = {
   sites:   { name: "المواقع",  cols: ["id", "name", "url", "cat", "file", "meta", "addedAt"],
              labels: ["المعرّف", "الاسم", "الرابط", "التصنيف", "الملف", "تفاصيل (JSON)", "تاريخ الإضافة"] },
-  reports: { name: "التقارير", cols: ["id", "date", "site", "url", "types", "result", "source", "inspector", "content", "subUrl", "evidence", "notes", "sectors", "siteId", "screenshot", "extra", "_types", "ipField"],
-             labels: ["المعرّف", "التاريخ والوقت", "الموقع", "الرابط", "نوع المحتوى", "النتيجة", "المصدر", "المفتش", "المحتوى", "الرابط الفرعي", "الدليل", "ملاحظات", "القطاع", "معرّف الموقع", "اللقطة", "تفاصيل (JSON)", "الأنواع (JSON)", "مجال الملكية الفكرية"] },
+  reports: { name: "التقارير", cols: ["id", "date", "site", "url", "types", "result", "source", "inspector", "content", "subUrl", "evidence", "notes", "sectors", "siteId", "screenshot", "extra", "_types", "ipField", "platformType", "brand", "products"],
+             labels: ["المعرّف", "التاريخ والوقت", "الموقع", "الرابط", "نوع المحتوى", "النتيجة", "المصدر", "المفتش", "المحتوى", "الرابط الفرعي", "الدليل", "ملاحظات", "القطاع", "معرّف الموقع", "اللقطة", "تفاصيل (JSON)", "الأنواع (JSON)", "مجال الملكية الفكرية", "نوع المنصة", "العلامة التجارية", "المنتجات"] },
 };
 
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

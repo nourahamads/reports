@@ -291,8 +291,16 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
   <form method="dialog" id="rep-form">
     <h3 style="margin-top:0">إصدار تقرير: <span id="d-site"></span></h3>
     <p class="dlg-meta" id="d-url"></p>
-    <fieldset><legend>نوع المواد والقطاع الاقتصادي</legend>
-      <div class="subh">نوع المواد المبثوثة</div>
+    <fieldset><legend>نوع المنصة</legend>
+      <label><input type="radio" name="pt" value="منصة" required> منصة (حراج، إنستقرام، تيليجرام…)</label>
+      <label><input type="radio" name="pt" value="موقع مستقل"> موقع مستقل</label>
+    </fieldset>
+    <fieldset id="d-ipf"><legend>مجال الملكية الفكرية</legend>
+      <label><input type="checkbox" name="ip" value="حق المؤلف"> حق المؤلف</label>
+      <label><input type="checkbox" name="ip" value="العلامات التجارية"> العلامات التجارية</label>
+      <div id="d-iperr" role="alert" style="color:var(--bad);font-size:.88rem" hidden>اختر مجال الملكية الفكرية.</div>
+    </fieldset>
+    <fieldset id="d-copy" hidden><legend>حق المؤلف: حقوق البث ونوع المواد</legend>
       <label><input type="checkbox" name="t" value="بث مشفّر (IPTV)"> بث مشفّر (IPTV)</label>
       <label><input type="checkbox" name="t" value="مسلسلات وأفلام"> مسلسلات وأفلام</label>
       <label><input type="checkbox" name="t" value="بث مباشر للمباريات"> بث مباشر للمباريات</label>
@@ -300,22 +308,22 @@ table.tl td.none{color:var(--muted);font-style:italic}.ph.data{background:#dbeaf
       <label><input type="checkbox" name="t" value="صوتيات"> صوتيات</label>
       <label><input type="checkbox" name="t" value="__other"> غير ذلك</label>
       <input type="text" id="d-other" placeholder="حدّد النوع" hidden>
+    </fieldset>
+    <fieldset id="d-tm" hidden><legend>العلامات التجارية: القطاع والعلامة والمنتجات</legend>
       <div class="subh">القطاع الاقتصادي</div>
       <div id="d-sectors"></div>
-    </fieldset>
-    <fieldset id="d-ipf"><legend>مجال الملكية الفكرية</legend>
-      <label><input type="checkbox" name="ip" value="حق المؤلف"> حق المؤلف</label>
-      <label><input type="checkbox" name="ip" value="العلامات التجارية"> العلامات التجارية</label>
-      <div id="d-iperr" role="alert" style="color:var(--bad);font-size:.88rem" hidden>اختر مجال الملكية الفكرية.</div>
+      <label for="d-brand" style="display:block;margin-top:10px">العلامة التجارية</label><input type="text" id="d-brand" placeholder="مثال: لويس فيتون">
+      <label for="d-products" style="display:block;margin-top:10px">المنتجات</label><input type="text" id="d-products" placeholder="مثال: شنط، محافظ">
     </fieldset>
     <fieldset><legend>النتيجة</legend>
       <label><input type="radio" name="r" value="مخالف" required> مخالف</label>
       <label><input type="radio" name="r" value="غير مخالف"> غير مخالف</label>
     </fieldset>
     <fieldset><legend>صورة الموقع المخالف</legend>
+      <div class="meta" id="d-shotmsg" role="status" style="min-height:1.2em"></div>
       <div id="d-shot-manual">
         <div class="paste" id="d-paste" tabindex="0"><span id="d-paste-hint">الصق الصورة هنا (Ctrl+V)</span><img id="d-paste-img" alt="الصورة الملصقة" hidden></div>
-        <div class="actions" style="margin-top:8px"><button class="btn sm" type="button" id="d-paste-btn">لصق من الحافظة</button><button class="btn sm danger" type="button" id="d-paste-clear" hidden>إزالة الصورة</button></div>
+        <div class="actions" style="margin-top:8px"><button class="btn sm" type="button" id="d-paste-btn">لصق من الحافظة</button><button class="btn sm" type="button" id="d-shot-btn" hidden>التقاط تلقائي للموقع</button><button class="btn sm danger" type="button" id="d-paste-clear" hidden>إزالة الصورة</button></div>
       </div>
     </fieldset>
     <fieldset><legend>الفاحص</legend>
@@ -430,7 +438,7 @@ const SHEET_ON=!CLOUD&&!!(CFG.sheetUrl&&CFG.sheetToken);
 const jstr=v=>{try{return JSON.stringify(v==null?{}:v)}catch{return "{}"}};
 const jparse=(v,d)=>{try{const x=JSON.parse(v);return x==null?d:x}catch{return d}};
 const siteRow=s=>({id:s.id,name:s.name,url:s.url,cat:s.cat||"",file:s.file||"",meta:jstr(s.meta),addedAt:s.addedAt||new Date().toISOString()});
-const repRow=r=>{const x=r.extra||{};return {id:r.id,date:r.date,site:r.site,url:r.url,types:(r.types||[]).join("، "),result:r.result,source:r.source||"",inspector:r.inspector||"",content:x.content||"",subUrl:x.subUrl||"",evidence:x.evidence||"",notes:x.notes||"",sectors:(x.sectors||[]).join("، "),siteId:r.siteId||"",screenshot:r.screenshot||"",extra:jstr(x),_types:jstr(r.types||[]),ipField:(x.ipFields||[]).join("، ")}};
+const repRow=r=>{const x=r.extra||{};return {id:r.id,date:r.date,site:r.site,url:r.url,types:(r.types||[]).join("، "),result:r.result,source:r.source||"",inspector:r.inspector||"",content:x.content||"",subUrl:x.subUrl||"",evidence:x.evidence||"",notes:x.notes||"",sectors:(x.sectors||[]).join("، "),siteId:r.siteId||"",screenshot:r.screenshot||"",extra:jstr(x),_types:jstr(r.types||[]),ipField:(x.ipFields||[]).join("، "),platformType:x.platformType||"",brand:x.brand||"",products:x.products||""}};
 function sheetToast(msg,bad){
  let t=document.getElementById("sheet-toast");if(!t){t=document.createElement("div");t.id="sheet-toast";t.setAttribute("role","status");t.style.cssText="position:fixed;bottom:16px;inset-inline-start:16px;z-index:99;padding:8px 14px;border-radius:10px;font-size:.88rem;font-weight:700;background:var(--card);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.2)";document.body.append(t)}
  t.textContent=msg;t.style.color=bad?"var(--bad)":"var(--ok)";t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>t.hidden=true,bad?8000:3500);
@@ -856,8 +864,24 @@ async function ingestProducts(data){
  try{await getTax();const n=mergeProducts(data);await prodOpen();$("#p-msg").textContent=n?`وصل من الإضافة: ${n} منتج جديد.`:"لا منتجات جديدة."}
  catch(e){await prodOpen();$("#p-msg").textContent="تعذر استلام النتيجة: "+(e.message||"غير صالحة")}
 }
+let EXT=false;
+function shotMsg(t,bad){const e=$("#d-shotmsg");e.textContent=t;e.style.color=bad?"var(--bad)":"var(--muted)"}
+function requestShot(){
+ if(!cur||!/^https?:/i.test(cur.url))return;const my=++shotSeq;window.__shotFor=my;
+ shotMsg("جارٍ التقاط لقطة للموقع تلقائياً… (ستنتقل الصفحة للموقع لثوانٍ ثم تعود)");
+ window.postMessage({type:"ipw-shot-request",url:cur.url},location.origin);
+}
+async function onShot(m){
+ if(!$("#dlg").open)return;
+ if(m.error){shotMsg("تعذّر الالتقاط التلقائي: "+m.error+" — يمكنك لصق الصورة يدوياً.",true);return}
+ try{const d=await shrink(await (await fetch(m.data)).blob());if(d){setPasted(d);shotMsg("تم التقاط لقطة الموقع تلقائياً ✓")}else shotMsg("تعذّر معالجة الصورة.",true)}
+ catch{shotMsg("تعذّر معالجة الصورة.",true)}
+}
 window.addEventListener("message",e=>{
- const m=e.data;if(e.source!==window||e.origin!==location.origin||!m||m.type!=="ipw-products")return;
+ const m=e.data;if(e.source!==window||e.origin!==location.origin||!m)return;
+ if(m.type==="ipw-ext-ready"){EXT=true;$("#d-shot-btn").hidden=false;return}
+ if(m.type==="ipw-shot"){onShot(m);return}
+ if(m.type!=="ipw-products")return;
  if(document.body.classList.contains("locked"))pendingProducts=m.data;else ingestProducts(m.data);
 });
 async function prodOpen(){
@@ -1262,6 +1286,7 @@ $("#dlg").addEventListener("paste",async e=>{
  if(!it)return;e.preventDefault();const d=await shrink(it.getAsFile());if(d)setPasted(d);
 });
 $("#d-paste").onclick=()=>$("#d-paste").focus();
+$("#d-shot-btn").onclick=requestShot;
 $("#d-paste-btn").onclick=async()=>{
  try{for(const it of await navigator.clipboard.read()){const t=it.types.find(t=>t.startsWith("image/"));if(t){const d=await shrink(await it.getType(t));if(d)setPasted(d);return}}alert("لا توجد صورة في الحافظة.")}
  catch{alert("تعذرت القراءة من الحافظة. انقر داخل المربع ثم اضغط Ctrl+V.")}
@@ -1274,16 +1299,41 @@ function fillSectors(sel){
  const first=["الجلديات والشنط","الأحذية","الملابس"],list=[...first.filter(n=>names.includes(n)),...names.filter(n=>!first.includes(n))];
  $("#d-sectors").replaceChildren(...list.map(n=>{const l=document.createElement("label"),c=document.createElement("input");c.type="checkbox";c.name="sec";c.value=n;c.checked=sel.includes(n);l.append(c,document.createTextNode(" "+n));return l}));
 }
+const SEC_MAP=[[/شنط|حقائب|جلد/,"الجلديات والشنط"],[/أحذية|احذية|حذاء/,"الأحذية"],[/ملابس|أزياء/,"الملابس"],[/ساعات|ساعة/,"الساعات"],[/نظارات/,"النظارات"],[/عطور|تجميل/,"العطور ومستحضرات التجميل"],[/مجوهرات|إكسسوارات/,"المجوهرات والإكسسوارات"],[/إلكترونيات|الكترونيات/,"الإلكترونيات"],[/ألعاب|العاب/,"الألعاب"],[/أجهزة منزلية/,"الأجهزة المنزلية"]];
+const COPY_RE=/iptv|بث|أفلام|افلام|مسلسلات|قنوات|مباريات|صوتيات/i;
+function syncIp(){
+ const ips=[...document.querySelectorAll("[name=ip]:checked")].map(c=>c.value),cp=ips.includes("حق المؤلف"),tm=ips.includes("العلامات التجارية");
+ $("#d-copy").hidden=!cp;$("#d-tm").hidden=!tm;
+ if(!cp){document.querySelectorAll("[name=t]").forEach(c=>c.checked=false);$("#d-other").value="";$("#d-other").hidden=true}
+ if(!tm){document.querySelectorAll("[name=sec]").forEach(c=>c.checked=false);$("#d-brand").value="";$("#d-products").value=""}
+ if(ips.length)$("#d-iperr").hidden=true;
+}
+document.querySelectorAll("[name=ip]").forEach(c=>c.onchange=syncIp);
+function prefillOf(c){
+ const types=[...(c.types||[])],sectors=[...((c.meta&&c.meta.sectors)||[])],sh=c.sector||"";
+ if(sh){if(/iptv/i.test(sh)&&!types.length)types.push("بث مشفّر (IPTV)");else if(/أفلام|مسلسلات/.test(sh)&&!types.length)types.push("مسلسلات وأفلام");
+  for(const [re,n] of SEC_MAP)if(re.test(sh)&&!sectors.includes(n))sectors.push(n)}
+ const ip=[];if(types.length||COPY_RE.test(sh))ip.push("حق المؤلف");if(sectors.length||(sh&&!COPY_RE.test(sh)))ip.push("العلامات التجارية");
+ const pf=c.platform||"",pt=pf?(/^موقع مستقل/.test(pf)?"موقع مستقل":"منصة"):"";
+ return {types,sectors,ip,pt};
+}
+let shotSeq=0;
 function openDlg(id){
- cur=allItems().find(s=>s.id===id);setPasted(null);
+ cur=allItems().find(s=>s.id===id);setPasted(null);$("#d-shotmsg").textContent="";
  $("#rep-form").reset();other.hidden=true;$("#d-iperr").hidden=true;
- fillSectors((cur.meta&&cur.meta.sectors)||[]);getTax().then(()=>{if($("#dlg").open)fillSectors([...document.querySelectorAll("[name=sec]:checked")].map(c=>c.value))}).catch(()=>{});
+ const pre=prefillOf(cur);
+ document.querySelectorAll("[name=ip]").forEach(c=>c.checked=pre.ip.includes(c.value));syncIp();
+ fillSectors(pre.sectors);getTax().then(()=>{if($("#dlg").open)fillSectors([...document.querySelectorAll("[name=sec]:checked")].map(c=>c.value))}).catch(()=>{});
  $("#d-site").textContent=cur.title||cur.host;$("#d-url").textContent=showUrl(cur.url);
- document.querySelectorAll("[name=t]").forEach(c=>c.checked=(cur.types||[]).includes(c.value));
+ document.querySelectorAll("[name=t]").forEach(c=>c.checked=pre.types.includes(c.value));
+ if(pre.pt){const r=document.querySelector(`[name=pt][value="${pre.pt}"]`);if(r)r.checked=true}
  if(cur.tier===1)document.querySelector('[name=r][value="مخالف"]').checked=true;
  try{$("#d-name").value=(AUTH.user&&AUTH.user.name)||localStorage.getItem("ipw_inspector")||""}catch{}
  $("#dlg").showModal();
+ window.postMessage({type:"ipw-ext-ping"},location.origin);
+ if(EXT)requestShot();
 }
+
 $("#rep-form").onsubmit=async e=>{
  if(e.submitter?.value!=="go")return;
  const types=[...document.querySelectorAll('[name=t]:checked')].map(c=>c.value==="__other"?("غير ذلك"+(other.value.trim()?": "+other.value.trim():"")):c.value);
@@ -1293,7 +1343,7 @@ $("#rep-form").onsubmit=async e=>{
  if(!ipFields.length){e.preventDefault();$("#d-iperr").hidden=false;$("#d-ipf").scrollIntoView({block:"center"});return}
  const inspector=$("#d-name").value.trim();
  try{localStorage.setItem("ipw_inspector",inspector)}catch{}
- const rep={siteId:cur.id,site:cur.title||cur.host,url:cur.url,types,result,date:new Date().toISOString(),screenshot:null,inspector,source:cur.kind==="proactive"?SRC_P:SRC_C,extra:{...reportExtra(cur.meta),ipFields,sectors:[...document.querySelectorAll("[name=sec]:checked")].map(c=>c.value)}};
+ const rep={siteId:cur.id,site:cur.title||cur.host,url:cur.url,types,result,date:new Date().toISOString(),screenshot:null,inspector,source:cur.kind==="proactive"?SRC_P:SRC_C,extra:{...reportExtra(cur.meta),ipFields,platformType:document.querySelector("[name=pt]:checked")?.value||"",platformName:cur.platform||"",brand:$("#d-brand").value.trim(),products:$("#d-products").value.trim(),sectors:[...document.querySelectorAll("[name=sec]:checked")].map(c=>c.value)}};
  const img=uploaded;
  let saved=rep;
  try{saved=await store.addReport(rep,img)}catch(err){alert("تعذر حفظ التقرير في القاعدة المشتركة: "+err.message+"\nسيُنزَّل ملف PDF فقط.")}
@@ -1318,9 +1368,11 @@ function reportHtml(r,img){
 <table><tr><th>اسم الموقع</th><td>${esc(r.site)}</td></tr>
 <tr><th>رابط الموقع المخالف</th><td dir="ltr" style="text-align:left">${esc(r.url)}</td></tr>
 ${extraRows(r.extra)}
-<tr><th>نوع المواد المبثوثة</th><td>${r.types.length?r.types.map(esc).join(" ، "):"—"}</td></tr>
+${r.types.length?`<tr><th>نوع المواد المبثوثة (حقوق البث)</th><td>${r.types.map(esc).join(" ، ")}</td></tr>`:""}
+${r.extra&&r.extra.platformType?`<tr><th>نوع المنصة</th><td>${esc(r.extra.platformType)}${r.extra.platformName?" — "+esc(r.extra.platformName):""}</td></tr>`:""}
 ${r.extra&&r.extra.ipFields&&r.extra.ipFields.length?`<tr><th>مجال الملكية الفكرية</th><td>${r.extra.ipFields.map(esc).join(" ، ")}</td></tr>`:""}
 ${r.extra&&r.extra.sectors&&r.extra.sectors.length?`<tr><th>القطاع الاقتصادي</th><td>${r.extra.sectors.map(esc).join(" ، ")}</td></tr>`:""}
+${r.extra&&r.extra.brand?`<tr><th>العلامة التجارية</th><td>${esc(r.extra.brand)}</td></tr>`:""}${r.extra&&r.extra.products?`<tr><th>المنتجات</th><td>${esc(r.extra.products)}</td></tr>`:""}
 <tr><th>النتيجة</th><td class="res">${esc(r.result)}</td></tr>
 <tr><th>الإجراء</th><td>${esc(r.source||"—")}</td></tr></table>
 ${src?`<img class="shot" src="${esc(src)}" alt=""><div class="cap">لقطة شاشة للموقع</div>`:""}
@@ -1449,9 +1501,9 @@ function exportReports(){
  const base=dashData(),data=dashSrc==="الكل"?base:base.filter(r=>srcOf(r)===dashSrc);
  if(!data.length){alert("لا توجد تقارير للتصدير في الفترة المحددة.");return}
  const rows=data.slice().sort((a,b)=>new Date(b.date)-new Date(a.date)).map(r=>{const x=r.extra||{},[d,t]=dayT(r.date);
-  return {"التاريخ":d,"الوقت":t,"الموقع":fixMojibake(r.site||""),"النطاق":hostOf(r.url),"الرابط":r.url,"نوع المواد":(r.types||[]).join("، "),"النتيجة":r.result,"الإجراء":srcOf(r),"المفتش":r.inspector||"","مجال الملكية الفكرية":(x.ipFields||[]).join("، "),"القطاع الاقتصادي":(x.sectors||[]).join("، "),"المحتوى":x.content||"","الرابط الفرعي":x.subUrl||"","الدليل":x.evidence||"","ملاحظات":x.notes||"","المعرّف":r.id||""}});
+  return {"التاريخ":d,"الوقت":t,"الموقع":fixMojibake(r.site||""),"النطاق":hostOf(r.url),"الرابط":r.url,"نوع المواد":(r.types||[]).join("، "),"النتيجة":r.result,"الإجراء":srcOf(r),"المفتش":r.inspector||"","نوع المنصة":x.platformType||"","مجال الملكية الفكرية":(x.ipFields||[]).join("، "),"العلامة التجارية":x.brand||"","المنتجات":x.products||"","القطاع الاقتصادي":(x.sectors||[]).join("، "),"المحتوى":x.content||"","الرابط الفرعي":x.subUrl||"","الدليل":x.evidence||"","ملاحظات":x.notes||"","المعرّف":r.id||""}});
  const ws=XLSX.utils.json_to_sheet(rows),wb=XLSX.utils.book_new();
- ws["!cols"]=[12,8,30,24,44,24,10,20,16,20,20,30,36,36,30,20].map(w=>({wch:w}));
+ ws["!cols"]=[12,8,30,24,44,24,10,20,16,20,14,20,20,20,30,36,36,30,20].map(w=>({wch:w}));
  wb.Workbook={Views:[{RTL:true}]};XLSX.utils.book_append_sheet(wb,ws,"التقارير");
  XLSX.writeFile(wb,"تقارير-الرصد-"+new Date().toISOString().slice(0,10)+".xlsx");
 }
