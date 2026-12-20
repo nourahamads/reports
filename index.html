@@ -969,7 +969,7 @@ const CATS=["بث مباشر للمباريات","أفلام ومسلسلات","
 const catType=c=>c==="أفلام ومسلسلات"?["مسلسلات وأفلام"]:(c&&c!=="أخرى")?[c]:[];
 const hostOf=u=>{try{return new URL(u).host}catch{return u}};
 const uniq=a=>[...new Set(a)];
-const allItems=()=>[...manual.map(m=>({id:m.id,host:hostOf(m.url),url:m.url,title:fixMojibake(m.name),tier:0,verdict:null,types:uniq([...((m.meta&&m.meta.types)||[]),...catType(m.cat)]),meta:m.meta||{},kind:"manual"})),...pro.map(m=>({id:m.id,host:hostOf(m.url),url:m.url,title:fixMojibake(m.name),tier:0,verdict:null,types:catType(m.cat),kind:"proactive",sheetDate:m.sheetDate}))];
+const allItems=()=>[...manual.map(m=>({id:m.id,host:hostOf(m.url),url:m.url,title:fixMojibake(m.name),tier:0,verdict:null,types:uniq([...((m.meta&&m.meta.types)||[]),...catType(m.cat)]),meta:m.meta||{},kind:"manual"})),...pro.map(m=>({id:m.id,host:hostOf(m.url),url:m.url,title:fixMojibake(m.name),tier:0,verdict:null,types:catType(m.cat),kind:"proactive",sheetDate:m.sheetDate,platform:m.platform||"",verdict:m.verdict||"",sector:m.sector||"",reason:m.reason||""}))];
 const tierLabel=i=>i.kind==="manual"?"بلاغ أصحاب الحقوق":"تفتيش استباقي";
 function metaHtml(m){
  if(!m)return "";
@@ -989,16 +989,22 @@ function cardHtml(s){
  return `<article class="card"><span class="tag"><span class="badge ${s.kind==="manual"?"none":"pro"}">${tierLabel(s)}</span></span>${(s.types||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
  <h3>${esc(s.title||s.host)}</h3><div class="site-url">${esc(showUrl(s.url))}</div>
  ${metaHtml(s.meta)}
+ ${s.platform?`<div class="meta">المنصة: ${esc(s.platform)}</div>`:""}${s.sector?`<div class="meta">القطاع: ${esc(s.sector)}</div>`:""}${s.verdict?`<div class="meta">النتيجة: ${verdictBadge(s.verdict)}</div>`:""}${s.reason?`<div class="meta">${esc(s.reason)}</div>`:""}
  ${s.sheetDate?`<div class="meta">تاريخ الجدول: ${esc(s.sheetDate)}</div>`:""}${rb}
  <div class="actions"><a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">فتح الموقع ↗</a><button class="btn primary" data-rep="${esc(s.id)}">إصدار تقرير</button>${s.kind==="manual"?`<button class="btn danger sm" data-del="${esc(s.id)}">حذف</button>`:""}</div></article>`;
 }
 /* عرض سطور + تصدير Excel للقوائم */
 let viewMode=load("ipw_view","rows");
+const verdictBadge=v=>{const c=/^منتهك$/.test(v)?"bad":/^غير منتهك$/.test(v)?"ok":"none";return v?`<span class="badge ${c}">${esc(v)}</span>`:"—"};
 function rowsHtml(list,start){
- const hd=["#","الموقع","النطاق","الرابط","نوع المواد","تاريخ الجدول","آخر تقرير",""].map(h=>`<th>${h}</th>`).join("");
+ const pro=list.length&&list[0].kind==="proactive";
+ const hd=(pro?["#","المنصة","النطاق","الرابط","القطاع","تاريخ الجدول","النتيجة",""]:["#","الموقع","النطاق","الرابط","نوع المواد","تاريخ الجدول","آخر تقرير",""]).map(h=>`<th>${h}</th>`).join("");
  const body=list.map((s,i)=>{const r=reports.find(r=>r.siteId===s.id);
   const rb=r?`<span class="badge ${r.result==="مخالف"?"bad":"ok"}">${esc(r.result)}</span> <span class="meta">${esc(fmtT(r.date))}</span>`:"—";
-  return `<tr><td>${start+i+1}</td><td>${esc(s.title||s.host)}</td><td dir="ltr" style="text-align:left">${esc(s.host)}</td><td dir="ltr" style="text-align:left;max-width:260px;overflow-wrap:anywhere"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(showUrl(s.url))}</a></td><td>${(s.types||[]).map(esc).join("، ")||"—"}</td><td>${esc(s.sheetDate||"—")}</td><td>${rb}</td><td style="white-space:nowrap"><button class="btn primary sm" data-rep="${esc(s.id)}">إصدار تقرير</button>${s.kind==="manual"?` <button class="btn danger sm" data-del="${esc(s.id)}">حذف</button>`:""}</td></tr>`}).join("");
+  const url=`<td dir="ltr" style="text-align:left;max-width:260px;overflow-wrap:anywhere"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(showUrl(s.url))}</a></td>`;
+  const act=`<td style="white-space:nowrap"><button class="btn primary sm" data-rep="${esc(s.id)}">إصدار تقرير</button>${s.kind==="manual"?` <button class="btn danger sm" data-del="${esc(s.id)}">حذف</button>`:""}</td>`;
+  if(pro)return `<tr><td>${start+i+1}</td><td>${esc(s.platform||s.title||s.host)}</td><td dir="ltr" style="text-align:left">${esc(s.host)}</td>${url}<td>${esc(s.sector||"—")}</td><td>${esc(s.sheetDate||"—")}</td><td>${verdictBadge(s.verdict)}${s.reason?`<div class="meta" style="max-width:240px">${esc(s.reason)}</div>`:""}${r?`<div class="meta">آخر تقرير: ${esc(r.result)}</div>`:""}</td>${act}</tr>`;
+  return `<tr><td>${start+i+1}</td><td>${esc(s.title||s.host)}</td><td dir="ltr" style="text-align:left">${esc(s.host)}</td>${url}<td>${(s.types||[]).map(esc).join("، ")||"—"}</td><td>${esc(s.sheetDate||"—")}</td><td>${rb}</td>${act}</tr>`}).join("");
  return `<div class="card" style="overflow-x:auto"><table><thead><tr>${hd}</tr></thead><tbody>${body}</tbody></table></div>`;
 }
 function listView(sel,list,limit){
@@ -1012,9 +1018,9 @@ function exportSites(kind){
  const list=allItems().filter(i=>i.kind===kind&&(!q||(i.host+" "+i.title).toLowerCase().includes(q)));
  if(!list.length){alert("لا توجد مواقع للتصدير.");return}
  const rows=list.map((s,i)=>{const x=reportExtra(s.meta),r=reports.find(r=>r.siteId===s.id);
-  return {"#":i+1,"الموقع":s.title||s.host,"النطاق":s.host,"الرابط":s.url,"نوع المواد":(s.types||[]).join("، "),"تاريخ الجدول":s.sheetDate||"","المحتوى":x.content||"","الرابط الفرعي":x.subUrl||"","الدليل":x.evidence||"","ملاحظات":x.notes||"","آخر تقرير":r?r.result:"","تاريخ آخر تقرير":r?r.date.slice(0,10):""}});
+  return {"#":i+1,"الموقع":s.title||s.host,"المنصة":s.platform||"","النطاق":s.host,"الرابط":s.url,"نوع المواد":(s.types||[]).join("، "),"القطاع":s.sector||"","النتيجة (آلي)":s.verdict||"","السبب":s.reason||"","تاريخ الجدول":s.sheetDate||"","المحتوى":x.content||"","الرابط الفرعي":x.subUrl||"","الدليل":x.evidence||"","ملاحظات":x.notes||"","آخر تقرير":r?r.result:"","تاريخ آخر تقرير":r?r.date.slice(0,10):""}});
  const ws=XLSX.utils.json_to_sheet(rows),wb=XLSX.utils.book_new();
- ws["!cols"]=[5,30,24,48,24,14,30,36,36,30,12,14].map(w=>({wch:w}));wb.Workbook={Views:[{RTL:true}]};
+ ws["!cols"]=[5,30,22,24,48,24,22,16,40,14,30,36,36,30,12,14].map(w=>({wch:w}));wb.Workbook={Views:[{RTL:true}]};
  XLSX.utils.book_append_sheet(wb,ws,kind==="manual"?"بلاغات":"استباقي");
  XLSX.writeFile(wb,(kind==="manual"?"بلاغات-أصحاب-الحقوق-":"تفتيش-استباقي-")+new Date().toISOString().slice(0,10)+".xlsx");
 }
@@ -1195,12 +1201,14 @@ function pullFromRows(rows,fromK,toK){
  if(col<0){let best=0;const n=Math.max(...rows.map(r=>r.length));
   for(let c=0;c<n;c++){const vals=rows.map(r=>String(r[c]??"").trim()).filter(Boolean);if(!vals.length)continue;const ok=vals.filter(v=>dayKey(v)!=null).length/vals.length;if(ok>best&&ok>=.5){best=ok;col=c}}}
  if(col<0)throw new Error("لم يُعثر على عمود تاريخ في الجدول");
+ const hi=re=>head.findIndex(h=>re.test(h)),cP=hi(/^المنصة$|platform/i),cV=hi(/^التصنيف$|^النتيجة$|classification/i),cS=hi(/^القطاع$|sector/i),cR=hi(/^السبب$|reason/i),cQ=hi(/كلمة البحث|query/i),special=new Set([cP,cV,cS,cR,cQ].filter(x=>x>=0));
+ const cell=(r,i)=>i>=0?String(r[i]??"").trim().replace(/^'/,""):"";
  const out=[],seen=new Set();let matched=0;
  for(const r of rows){
   const k=dayKey(r[col]??"");if(k==null||k<fromK||k>toK)continue;matched++;
   const urls=[],texts=[];
-  r.forEach((c,i)=>{if(i===col)return;const v=String(c??"").trim();if(!v)return;const m=v.match(URLRE);if(m)urls.push(...m);else texts.push(v)});
-  rowSites(urls,texts,out,seen,{sheetDate:isoDay(k)});
+  r.forEach((c,i)=>{if(i===col||special.has(i))return;const v=String(c??"").trim();if(!v)return;const m=v.match(URLRE);if(m)urls.push(...m);else texts.push(v)});
+  rowSites(urls,texts,out,seen,{sheetDate:isoDay(k),platform:cell(r,cP),verdict:cell(r,cV),sector:cell(r,cS),reason:cell(r,cR)});
  }
  return {sites:out,matched};
 }
