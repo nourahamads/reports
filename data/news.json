@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:32:30.636Z",
+ "updated": "2026-12-21T05:31:20.342Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,38 +9,37 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 59,
+   "fetched": 61,
    "kept": 6
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 56,
+   "fetched": 59,
    "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 65,
-   "kept": 54
+   "fetched": 67,
+   "kept": 55
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 23
+   "kept": 21
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 56,
-   "kept": 35
+   "fetched": 55,
+   "kept": 34
   },
   {
    "id": "labor-local",
-   "ok": true,
-   "fetched": 63,
-   "kept": 18
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "prosecution-local",
@@ -51,6 +50,30 @@
  ],
  "items": [
   {
+   "id": "e0a2893b2c38",
+   "title": "LAPD Commercial Crimes Division Reminds Holiday Shoppers to Beware of Counterfeit Goods",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2VxLU55VXpuWERIQmpaNGxLd2F6RzU0NXFpc3lMbVFtOTdZaW1XSU9WN3J3dEVQUDZOck9Ed0lUeUp1Y2k0bEdfeWZ2cXNTaXdId0dZaEx3ZTdaNnI0cnBERGJxRV8xQWk0WmdROVRMVHdHc1lpelNRdm03WkxrdHpHTXl5Q2RnMUJUMkw5TVpBa0RZSmlud2E4Y1h3VjUyQWZKSVp4Smw5bzU3Z2ZIUkg4bG45TGNDWHZIcHRB?oc=5",
+   "source": "Van Nuys News Press",
+   "sourceUrl": "https://www.vannuysnewspress.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-21T03:12:17.000Z",
+   "summary": ""
+  },
+  {
+   "id": "311747e55e2b",
+   "title": "Authorities to step up efforts to combat counterfeit goods and protect consumers on digital platforms",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYlY0QnBaaklZQzU4RGxLb0VFRXdPNnVib05HSkYwZTk0M19GS2V0OENTR0VOUFpzc0htOHFhQ1pyYnBuMW5tNG0wc2kxcUdsbmJ5Y2pYaDhENmE0bVlTZURXUXFxdmFReVNXUWNyLVdERGx1Z2pCeUlKRHFGY0ZfOUExVzNIQmxuUWdYa2oyNzZ4dHF4X3FybXVmVGxsdXE4RU5LeXRxcjgyZlduOXVyekhoUk9MbEViQ2p1SGhwLV9PTUNCaUd2aHdqdjZuck5MQjBIYV80S2k1M3VORWtnSEpEV08wdDdQSDFEbzBKTnFjbXUxei04X1pVbFA5Vjg?oc=5",
+   "source": "LuatVietnam",
+   "sourceUrl": "https://english.luatvietnam.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-21T03:09:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "0ad9333ed50b",
    "title": "How can AI detect counterfeit goods on e-commerce platforms?",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlBsOWNDbnlSVDQzbk9UdGlkU3FUUUpHQ3hzOGJBOGp6ZmY1R2lsVVB2Z2ZrUzlFeTM1XzVPOHVPQ19JSFlwaTZpNnVIODBnS1ZVbXM4TGl4bGtWcmp2M3JRNmNCbjhQakZKUE9hQklYZHYzS1N1RUVySFZ2b2JXeEJOTklNdzY1U0tJck5Zd0JLcmVYdl9FcUZVVmo?oc=5",
@@ -60,30 +83,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-20T18:44:40.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5f0f5721bc9b",
-   "title": "المرض النفسي يدخل لائحة العمالة المنزلية في مارس",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96S1lrT3hCc3I3TXBJRmRYaFhsdkhrVHVUNmhyeHRNWUVXMERLVmlVbHljS29Cb3lqREtid1EzYkFnUWRVQU1DYW1FeWpkNzVrUUHSAVRBVV95cUxPR2VYWVVwZW9feEY3b0JiVHhDWTUtWE9UX09zR0RUTEhKYmM3TXM3TlpWNzBueW1KWmtsaXQ1bm1TSE00RzNIeVRVQnlsdlpIbGJ5NDI?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-20T11:33:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4301d6b0a996",
-   "title": "Newcastle fake goods blitz: Police seize counterfeit goods and illicit cigarettes worth almost R2 million",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLVVsVmxXMVF6cGE4UU5PUmgxSkFPLVdHLTdvellJSmwxdFNfRFhMSlVpOExZSTZYOHQtdTQwdzdZZTR3QTJnWUNKbTJ2bWp3WjJvbFhpWlh2SzAxM05DUzJlSnMtcVUtNFl0S1hEZktEX2JodnVHaFo5Tk5fZV9WRkhDNFBjaFZaTkJqNzNWaWdZTlJSMUpnOGdCeVdoZE4ySFRhQ1dZR1daOXRkejVmRDRhWUZ0cjQxbDV5b0stUy1fVUNvOElvVTh2M3RNSWltRFZQMGphYmRSWTVNUVhYWGtQR3NPRTdWMDhucw?oc=5",
-   "source": "IOL",
-   "sourceUrl": "https://iol.co.za",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-20T09:53:10.000Z",
    "summary": ""
   },
   {
@@ -108,18 +107,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-19T21:15:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ff6b737883d6",
-   "title": "السعودية.. الموارد البشرية توضح شروط العمل المؤقت عبر أجير وإعارة العمالة بين المنشآت",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLThMQUx5bm9Qc3ZjdXZwMjV4a0FuR0RZcWtIb2FyX3N3WGlkeFBLMjFCLTBIX2d4RzlNa0FJN01qUkFLdEpnTGlGbV9EbXExYkotWTJ2Zk0tUGV4QVo2VnZQSVBuZ05aZW5xbHl6X1lxSDRRUm1pbnk0cw?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-19T14:35:56.000Z",
    "summary": ""
   },
   {
@@ -183,18 +170,6 @@
    "summary": ""
   },
   {
-   "id": "f11970b7f5f7",
-   "title": "Police seize over R120 million in counterfeit goods, cigarettes",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWhZQTAyRXJ4Qmhjb2FBTDluanRnZmp0TzRVTGdTZjFqMGZicUtRcGlDcF9hTDhoNzZCamxBeVFONTlMeE9pdTZ1ZUJIbjNSTC1VeE8tNHlWOGpsQ05nTzdYVmlSR2xwMDRXWkgtT3NHVU9uWWpsNHBBbVN2WXhUa2QydFJzWlhNZEUydTIyZ1hkRnliSndpYnYwQjBXZw?oc=5",
-   "source": "SABC News",
-   "sourceUrl": "https://www.sabcnews.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-19T08:20:29.000Z",
-   "summary": ""
-  },
-  {
    "id": "1a1c6a23b92b",
    "title": "Two Arrested in Kavre for Selling Counterfeit Goods",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGwwYzBlcTFYaFk2aHBzeVJreXBIaHZCTVlGUGgtOFpKQ1FrMlBVRE83YmRybHFHajNVdllsaXZXbjJfTEtzMEpkaFcwVG44cWYzVzVxTHFaTlVnSDBCaGhIU3FVajVsbkVwSzZYbVZUN29pNGl2M1EyZ21pRXlHQ3JFbWpXNmNET3Q5LVU1VWNtWWtETGc?oc=5",
@@ -204,18 +179,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-19T06:17:49.000Z",
-   "summary": ""
-  },
-  {
-   "id": "48800e094061",
-   "title": "السعودية تنشر لائحة العمالة المنزلية الجديدة.. 10 ساعات عمل يوميًا وأجر إضافي وإجازات مدفوعة",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50MkFLN21YUWVGZkR1eXBrOUVveHJmbnREbjlJN0RQcnpYVHo2Q0pOZ01XUHl2dy1wTFQ4VkFkVEVWMHdWSlhCQjgtcWZDRml6c05MeHhBcGpNQ2ZVeERqcTVyNHI1ZzRkaE54TmVaR3BMTEFocFktaWdR?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-19T06:14:17.000Z",
    "summary": ""
   },
   {
@@ -288,18 +251,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-18T06:45:30.000Z",
-   "summary": ""
-  },
-  {
-   "id": "75781e52f156",
-   "title": "«الموارد البشرية»: توطين مهن التسويق والمهن الإدارية المساندة.. وتوفير 12 ألف وظيفة",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTGNnUmVWNW5MZDRzZG96TnJDS2lIZExFb2Q5dGZsY0NWVUlZN1lFZnFsb0VwZlRiSnpibm9heVhhdTViRGVuSTJvSGJtZDV1NktZNNIBVEFVX3lxTE8zUHZjNFJfSFZhaDE0WHNQQ09GdzJ0Z2x6aXUtT245aWZ0T0RhVE0zS0xzTzYxQzdvdnJhQTl2LUxmTWFJWDhmSU1ScHItck5oZ3ZIMg?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-17T23:42:36.000Z",
    "summary": ""
   },
   {
@@ -395,7 +346,7 @@
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T12:29:56.000Z",
+   "date": "2026-12-17T12:31:03.000Z",
    "summary": ""
   },
   {
@@ -408,18 +359,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T12:20:42.000Z",
-   "summary": ""
-  },
-  {
-   "id": "7333c9215a2b",
-   "title": "Delhi HC blocks illegal streaming of Avengers: Doomsday, Dune: Part Three and Harry Potter and the...",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbnBnS1pvM2pPR1F4Mm9oZDJnTmxfV29xX3RBcldaOTRFYXNFd2FRdDlVdE1ld2dYNnBrMy1YZWVDZ2diTWQwUGZtaDd4dDNfbWltSzV0NU5ObDJ4dEpueWREeTktRXo2dGU2TTlwelE5XzNxekNSVjJwRE91VTNEc2NBWjVLaVlNNmJnbHVod3VhR3RaZV9EWWJ2WTBwTVh2RjRYMENIXzVlVUsyU2JOQWFvNFpGdjlRZmpYUGg4aFlSdXVYTFpiR3phd3VaMHg4clRBNlZRMWpVYkNQa09QTWxxTE91MXoycHNDV3YwTk1zNU8zSU1pbi0wRDJ4cUxBLWhXSlpzY3RpS0NpdjZJMWwwcE9xWVNQ0gGeAkFVX3lxTFBuSmxmZ0U2ZjRmWXlveWRsY0hqck82Z1VObGQ1VG1mZDdXNHJGRG9ERl82dUpZUmNmRkVCT3lCQzItQ0EyYmxTV3NfNTFDUGVVRXpCWmE3dTJtUWREeGJZMUdZZmpKUFBZQkc0Qzl2QWxGUGxGa0ZOd1BTckhiN2dsaGU3VEVjcmp2WGhXLXFyYkxQUUR1UjBYaHdKOG1hVkZfYi1HLXNsRGstdURJUF8wN1ZacENHdUJNZzNBY2JrWUlwRVUxNi1BQlZRTUZBak1yYUVrTm1uLTZnVWNqaWJsYXluT1JxYjFjZzlEMW5aMnhKVXdmbVh5bnNXRzIxRXRrYkhLRXo0MVdqcE9MU1d2aVRVdlkxODJlTGdmdUE?oc=5",
-   "source": "Moneycontrol.com",
-   "sourceUrl": "https://www.moneycontrol.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T10:40:41.000Z",
    "summary": ""
   },
   {
@@ -492,6 +431,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T02:19:11.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1e5a2bc0affe",
+   "title": "Importing Counterfeit Goods: Changes to Australia’s Border Enforcement Regime",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlYwY181ejlyajlqZUZ2UDh6em5hS2JtOGpmZkFYUGN1WHdlVVU2VjJJZTMwa1EzMFhDQXV6TE1GNWJQREdmb1VFSDdkckJ5YjU2b0JBZUh4R25PT1NvM0ladk1nUUZGQ0liUkM2QUlrQW5jclJ6dXVodk5YSTFqWXY4ZVNTZDYxOUtDRVRRMmlnempLTjBRanJpWDNMZEUtNEE0dE5vYzDSAa4BQVVfeXFMTW5ySWJOMDVHVVh2MVVjUXVNY0RFSkdTSWlsMXBvN0pVbDNRZENobk5QYjBfR1RTNFhWVC13YVRSN0xTaG9GQ2t6dTlWekNGMWtRakZ6SWludzVxMEdYb18tR2pwY0xlRC1hSWFROVNZREQ0NER4Z1M4R3M0TExaeHZYY25CNkFacGJ2eDFnblViUjJlT19nU0RlUE9Ya2dLbjl5cUE4QzNBR0hFdHZR?oc=5",
+   "source": "The National Law Review",
+   "sourceUrl": "https://natlawreview.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-17T00:00:16.000Z",
    "summary": ""
   },
   {
@@ -615,126 +566,6 @@
    "summary": ""
   },
   {
-   "id": "cd148a0c73c7",
-   "title": "الموارد البشرية السعودية توضح شروط انتقال الوافدين إلى صاحب عمل جديد دون موافقة صاحب العمل الحالي",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85cTZ6UnR4N3RLa1U0NXdFbFZ2ZE5PYkZqeGxhY0RHQ0loaG80N1lxY3luYXpzeFB1RHZnSW8yZDRrVTkxRjVmV3FYZmlqRWFvcEEycGI4Tk45N3dMb0JTeWV3UThRTWl6LTQ4VmdwVndhUEx4YmQwaWxuNA?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-13T04:48:13.000Z",
-   "summary": ""
-  },
-  {
-   "id": "0292ed4d84b2",
-   "title": "السعودية.. الموارد البشرية توضح شروط إصدار تأشيرة بديلة للعمالة المنزلية والإعفاء من رسوم التأشيرة البالغة 2000 ريال",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PMWVCdl9QblZJNTRSQ2tQb2dQNXFHQTluT00xYmxvbmVZakN4ZEs2OHktVm4tdmFqZURiX2ZYc1owRm5YNmhod1NfVTVqOFozdk5hZk9jazA2a0dQT1ZkdlRVdlhaSy0tZy1DZ1RheFpaNmdZeFdpdktDVQ?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-11T06:09:06.000Z",
-   "summary": ""
-  },
-  {
-   "id": "e85daf81dee8",
-   "title": "وزارة العمل الأميركية تحقق في اختراقات سيبرانية لأنظمة الولايات",
-   "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNRXZJSUlPU1VTRG9kQ1pRTGlkY3FnZHh6NnAtVS1RVjhkWnpYSTQxNnBPSFV2MUdKaGcteTFVWUd4YkJFSktTb2NVZUtCQ3dScDQwRWZKbGhULTUwWUxaM0lBT3JyeS0wT3NlSEt1c2JoSmVzclZWUkxudGtvdEJnWFBkcWpfWnhvYmhGY3U3dlNlNU1zNUdLV0Z5cGlhamxHUmRYOVVwRXFrRDdvY00yTTEzcmhtWjJjMnA3RFJWRFQ3Z0tLMXpxbTJpV2owVFh4UjlEZTVCaTBPVEw4U29ETXJnamJld0M0V1I2SVJfTzlXNk5xUWVyb2p6ZFEzOVNqckIwclBUVnktQU5yNjdtNE1WNER4d3FwbGVfenB1ZkJSZGZ1TEhZTU1aQ01IYmpsN1pGVGlVZ05XYzQ0Wm5uUkdfS1dKNUdVTG1nWUJWOUZkRzhlWklmOXNwTFd2cEdoaGpzMHNIUFluSll5SUx5NnJIaTI3cndjNlFtVVNVbGU4NHFEQzR5b0FDZzd2Sng5Q1Brb1N3bWxEWHBkaHFzdlhtaWd1dnhrTC1yWk96c1pPdnJSYU5wQnA5cmE4TWZYTl9oMnplNmFXUEFNT2IxX3dmUzJKQllMd1BIVnlWZVBMckRJTEUzZ2RkcWNaVy1wdmlpQWJJOFBuNmRDMDRvb2RQNjB0b0U2Y28zc2RGT09WNGg2czFIYVVSYjNzVkFJbEFjMGtaOVBISEV3Y19rSmJESXNfQkVBVnFlVXcwVGFkd00yOFExRUJiaVFxWk5BekFWOURFWTYycmFRM1dGcWpJcV9pX1hRSUNaSVprZEI2dDc1bW9weS1OTFFuci03NThncmZJaVhyUkZmOFVWODJUTjQ4Ukt1Y0Nsa05wazRYd0xwRDJucHVHYy1sR1pjR0c4WE1TVUswYjQ?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-10T16:54:27.000Z",
-   "summary": ""
-  },
-  {
-   "id": "da1ac74c57c5",
-   "title": "السعودية تعدّل لائحة العمالة المنزلية",
-   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOQjVGcGhSektTRV9KQ1JOQTFuNlpac0lKdG9zbGcwZVFHNkhCOFp6WnhDZmx2YUE3WExROTJSc1pqaFBJWW1GUnVYMThkX1NqMHVxUk9XXzZReGFyVWhJQnN4WWM1N0ZvUUxhbGNtZHhHdndYakx2dUw4QnQ3Sm1abHNsek9qSFl0R3NqV0Y4LVc4S3NTTW5Gb1VmdHRRaV9PYVJYX3JTRmdqLVlUVm1vejFoMnMwSl9kNnJ0el83aXI1TUJSTWxNY2QzN29HWlBCMmYyMXJ6RHIzVndoOVFldXN0cWptaU9ibHh3UUxXZHhiS2dfcGtYTFZKLWNzbkZXUF9lMXR4d2RvZTVqYjcxMzh0R1V4WmpuQkQtbm9rYkdFWTVaQVdQTnNBUEJjMVlhenJoMGNwT1NRNWZHMDBnMjJpV1dYMEFicDEzZTRhel9SVFZnUldGMk04dw?oc=5",
-   "source": "أريبيان بزنس",
-   "sourceUrl": "https://arabic.arabianbusiness.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-10T09:19:06.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ba844797e5bd",
-   "title": "تعديلات جديدة تنظم سوق العمالة المنزلية في السعودية.. تعرّف على أبرز حقوق والتزامات الأطراف",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZN0JlWTJpTXdmSk9vcFFwUF9SbHhXZU44ZC13WEJ1dlU3eXYxUlhLdEs3aENqR2dxNWMzdnJLX2VmTDVSYVhVcHNuVnVZWE0?oc=5",
-   "source": "المشهد اليمني",
-   "sourceUrl": "https://www.almashhad.news",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-10T04:51:38.000Z",
-   "summary": ""
-  },
-  {
-   "id": "e4b8cb44e03a",
-   "title": "وزارة الموارد البشرية والتنمية الاجتماعية تُتيح تقسيط الغرامات المالية لمنشآت القطاعين الخاص وغير الربحي",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tTnoyelF0VWo5cy1Kb2VTOHFha1poR2pzSno1VFJ6blBldmVZWl84ME5XaUprUTdEbWQw?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T11:54:10.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b226876b773d",
-   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تجري تعديلات على \"لائحة العمالة المنزلية ومن في حكمهم\"",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XYmxmejN0OUF2eThNa3dIcDBhclZiTEtxNXN4WU9ZMFR0NldPRWM2NFdvWHppWHRuXzZsMW84YUhrdG1KeUE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "403aa287424f",
-   "title": "10 مواد في نظام العمل تكفل حقوق المرأة العاملة وتدعم استقرارها المهني والأسري",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwaGR4LXZwZTVEdFNFWEhNRElpWGtkX1JSQnpsN18yWjE3T1NWV01IdTBaWXlDdEV5WFJxTlo2MWVKUFVIVS1iM1hhemJuejdEVnfSAVRBVV95cUxOdktPOElOTUVwbnJHQ1k4MGllZDJIdnFPVmxjUkVPOE9IcTRCR09XSEhyaEN6THdiUUVVNHRMYnZoZ1ZDOFpSMFgxM25HVGhsdzVobHU?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "832c466bc82e",
-   "title": "تنفذ بعد 90 يوماً.. 8 تعديلات على لائحة العمالة المنزلية",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04bWRCbUFrbjIzdTl5RDJzejZENmk4ZmJPTXBzZERxNXdRWUtIb2RhSXpRMExaNVBXQjhuT3NFQXBYZkZTQV94elc3LWdtZWdwdldvZk1KWGRRNFYzMmRV0gFUQVVfeXFMTlpHTF9BenF2bkZwdVhScmpQQ0p2dzFWNFdoYWk2TWtSZnlNN19uaFdyOTJLZHRsRU9NTEJ6bFVqWHpFLWlnNTNvWW91X1JRaHNrWThB?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "9caaa9bd32c3",
-   "title": "نائب الوزير للعمل يمثّل المملكة في جمعية مركز العمل بمنظمة التعاون الإسلامي | HRSD",
-   "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPUFVXWlNaTDNBYk9vZUtSVTJxSm43WDdOMmZ0b1gxdmg2Tk5xVk9OTEhPN0FLMjVjYUlSWHBRZW5Ib25QVGoxUHgxaU5rSy1KMGZrZXA4X2V4SzhadzYtSDlGRF9zTzlPZENWelhXb2Q0eTRrYjdCVUtVNUlJWWFET2dKUUFsYk1haUd1TGN5TjlLbnhtckZzcEV3MVBvVFdKLXNCaVdLNFhtV3ctcE51WUFNbkkyTUtKRlZQbjlwVENkTzFQa1VPdzI1U3o2X1l1eWY5RmU1MzBLWVZFOG85eG5QVHExOUpRLW1CS3I0Z2hOVDZjeUFvOGR4ZDJYVHNteWZxVUNwRTltRy1teG05WGVUeS1GaFdoSC11VW5oOGtIVkhobXhSRmV1aS1mSXpleVFFNkgxUy1BbWpUaHpPc2N2cWp0cmRWZWN6aFFNdHI2MGp4MlN1NjdydkdTcHh2X0V2NTNpbnpXVDBCQmlSX0tSMjVvQlNCY2cwYUpZYmU4XzliYUhFc3htdWZOZ01yU3YxZnN5T3Q4S3lxdFlzQndLTGVMalRxNnV4QzhxU3lseTNMaEhkVUNCUDN0Z0oxT1N1dTFIa3BZbVdIMTJoYXhxaTVRMEk5ejNWZzA0a0RwbDl1NjhuRHBKMHpvX0ZicVJHVy1VVUJDYlNiMkh0OFU0eXN4UnA0SjVqMTJjMmhUNFZQUFk1Zg?oc=5",
-   "source": "وزارة الموارد البشرية والتنمية الاجتماعية",
-   "sourceUrl": "https://www.hrsd.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T02:05:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "6e445681c33a",
    "title": "“موهبة” والهيئة السعودية للملكية الفكرية توسعان آفاق تمكين الموهوبين في مجال الابتكار.",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtVkxLUTg4RDg2SGE3c0xYem5Samttd2VwcGZodV9qcDFVbFJyVGpqMHVhejE5akhHanAyQVlnZDhsZzlZMU9ORFpMa3NPMFE?oc=5",
@@ -744,30 +575,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-08T15:24:59.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5995b11ccc2f",
-   "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-08T12:10:32.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5cadcfabb4af",
-   "title": "عام / وكيل إمارة الرياض يستقبل مدير عام فرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPblRsTkF3cEpxbjlfMENtLTR2UUJyTVlwdWFyQ1FDY2FaUVdNOGlicFFGbEpIRW9WX0NfeEdIbFJmQ1g5NllSMlRB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-08T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -816,30 +623,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-07T19:03:23.000Z",
-   "summary": ""
-  },
-  {
-   "id": "73720f5fe34b",
-   "title": "السعودية.. الموارد البشرية تتيح إصدار تأشيرات العمالة المهنية فوريًا عبر منصة قوى",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43eGhRUldoTWo2UkpuUXRKdkpORzFzNkNWSFBPbUhfaUhTZlVtQ0pHU2NNanUwdUZiNTBGSktDbkVJOGtiTW9rc1c5clhMeVgwTTMxNkpaY3lPUG1jNjh6NEZoYU9CRV9LSXJIX1VrNjR1Zmd1bm40Vg?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-07T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f83a2ef52cb5",
-   "title": "الاعتراض على مخالفة نظام العمل 2026: المهلة 60 يومًا والخطوات مجانًا",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRlZudmpPeUhicFJzQnVtbXFBYmpyVDc4MDh0cndnZjN6cmNndDhGZW1jTXl3Q21jUlBYbU9Rb1FlMW45WGJTUmFLWDg4VDNhTEdoNGJ1TE5hOGlOV1BicE5HdHpDX0E1MWpRNV9WRTBjUW10RzN2cGc5R0xrbE1DSGNBYlNsN1R5aWtLajJBa1NQVk1ZRVdKTmloaUluanpjOS0waXNEN0IwYUpUdzhpYndSQ0N2QXZJTm85MUltNkZ0emNqR3R0Um8wOTdzcmhmUFV5SVZidnpMdzQ4RnV1TTVQR2VrTGRlZzdjREY1bFVNWm5XMVk3d2dndkktaXVyb2lUWm1odVozTWRBSHNBeDlmYlZ5TlZfdmtmVUNxSGtKOFhkTTFRSWlMTmQ1ZmpzTTdnWEVQcGxINGtoRlQ0d2UtSkhoR2c?oc=5",
-   "source": "أقرأ 24",
-   "sourceUrl": "https://iqraa24.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-07T08:00:00.000Z",
    "summary": ""
   },
   {
