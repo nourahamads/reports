@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:00:27.443Z",
+ "updated": "2026-12-23T05:55:46.146Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,26 +9,26 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 60,
-   "kept": 11
+   "fetched": 57,
+   "kept": 9
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
    "fetched": 64,
-   "kept": 3
+   "kept": 4
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 69,
-   "kept": 57
+   "fetched": 67,
+   "kept": 55
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 13
+   "kept": 14
   },
   {
    "id": "ip-global-wipo",
@@ -39,20 +39,32 @@
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 60,
-   "kept": 12
+   "fetched": 58,
+   "kept": 11
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 65,
-   "kept": 14
+   "fetched": 63,
+   "kept": 15
   }
  ],
  "items": [
   {
+   "id": "cc721235e4d9",
+   "title": "Cocaine to counterfeit goods: Inside peak season for package inspections at a NKY shipping facility",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZlMEU1WERZbUdIVjF5ZDBDbHJVeUgtV1h6VkM2dExaV01rRWtUWkVTM25uVlFROE1vcjBlaFF5WjVzMWoxQ0NRYTB0cXF1aTE4ODdfREVyWEE3QUZHTUh3RXQ5VnZDX3hHSG9MYzZ0WTNMT2h6dU0wUnl2TlY0ZHpFUnFPWVFYLXg4cHh4MFVXaXd2TXdTUF96RjZDMnhrNjBPei1HT250b2dLZWFST05FNXluM0J3VUVPMTVzQmdQbmFTaUVrbHlWMUdVZk1CcWFmRHhGQ3pMeW8?oc=5",
+   "source": "LEX 18 News",
+   "sourceUrl": "https://www.lex18.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-22T23:05:37.000Z",
+   "summary": ""
+  },
+  {
    "id": "2f219759cf6e",
-   "title": "A former Philly Police officer was charged with running an illegal streaming service, feds say",
+   "title": "A former Philly police officer was charged with running an illegal streaming service, feds say",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnJPYWlrR0RYWmNUUjhMZHc4aERfTnZNTkhidGhndTZWTEw5d3NiTGtmOXBVZHNobFkyby1XMnRnLUs1aklSMlRySGhFVkFiVHhMbk90VmZkaWpGRVVNRDJnTFRkWmxUWUota214b1NFQ3FjOHpxMDBkY295T0h4OXZPNVN3Zy1VVFk2UnNGMDRXeDNQZjBManpBZnZ5QQ?oc=5",
    "source": "Inquirer.com",
    "sourceUrl": "https://www.inquirer.com",
@@ -72,6 +84,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-22T20:04:03.000Z",
+   "summary": ""
+  },
+  {
+   "id": "2d3e66da96ac",
+   "title": "النائب العام يشهد مناقشة رسالة الدكتوراه المقدمة من نظيره بسلطنة عُمان بجامعة عين شمس",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPUnJvNjVnT0daYURoREFYc1hoRENSeGNlclVTRkdqb1JZTnVzLVprOXE2elV5dmRENjVyZjkyTVEwYnQydzAxcVBJY1JLVHJhRnlDWWx0MUp5dnJ4cW1qaE13S0xXSkdkcVBnaVdXdU8zR2p1Uncya0w0MnFtWFVSb01rTUlXTDBFelRUemFKRDBwdU9rTDlEcDgzeEVRVzVlc2xXeEp4S2xJeENoOFVkV0I2eDdjRjZnVVF1azN3b0I0dzk4OVRxNnNsYnBDQTR5MzRWYmE1c0kwWU40Q3QxZmZiUGlWdVplcm1IV0hSSGEwb3dqcWcxdGdENVFPTDBfVXYweHB0S0QzVkYwYjRKeG9GMVJVNFoySjhCYkM5MXNwWjFaeUxIYnE5dU1Kak1mNkR4RnJpa1BEU0xmNXJRU2l0NmpJNDhkWWlTYzJ4OFMwbWwydllPa2ctVjY3dVRzUTNjanl2TVZNa05nWFBqZFJjaEQ1ZzZXem5hcGdB?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "sourceUrl": "https://akhbarelyom.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-22T18:29:05.000Z",
    "summary": ""
   },
   {
@@ -96,18 +120,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-22T08:58:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b911133dc637",
-   "title": "عقد الاجتماع الأول لفريق العمل القانوني الفني لبراءات الاختراع بدول مجلس التعاون",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcUdHQjZiYnlETUlZenVYSWRkc213bnNselhWcDlHZzZvNVFKOEN0TEpMZV9zcllFc0RCWXdCTFpZaWNRVFFpYWdTcUpTaVA4NXB0SERmVG0tMjk0T2VoaGhqeURucUc3MkhNMWZ4bjEwTjVwOXRicjRlT0g?oc=5",
-   "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
-   "sourceUrl": "https://www.gcc-sg.org",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T08:00:43.000Z",
    "summary": ""
   },
   {
@@ -143,7 +155,7 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-21T18:16:54.000Z",
+   "date": "2026-12-21T19:58:12.000Z",
    "summary": ""
   },
   {
@@ -471,51 +483,39 @@
    "summary": ""
   },
   {
-   "id": "20f0cfb0b44e",
-   "title": "Copyright Commission to Close Down Copyright-Infringing Websites- DG",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV01VeDdfc2lOUDlheGltTTRnWUVRU0d1d1ZtQTk5VFl2WmVIbVNaWXJRdTdLeWJXZnFMZDFmMmNaM3dRS1N4YXo2bThRQmt5bXYxYTllbVZXd2E3ZG9acnZSdFhuS2Zza1UtMmgySi1NaG15dXFPdUN1V09hOTRxNEUtbmViME5CTGw0T2N6U0stbTVWeTNMZ19Pc0VnTzRIWFJ6ZUhLZnhpX2o1Zm5hTUVOZVkwU0JtRnRZ?oc=5",
-   "source": "Nigeria Communications Week",
-   "sourceUrl": "https://nigeriacommunicationsweek.com.ng",
+   "id": "326d763c9853",
+   "title": "Trademark Enforcement, Trademark \"Bullies\" And Social Media",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnF3SmtadDVCX2pISXRPYzNIOTc1U1I4c21BTEJ2dVp4eGxVVFVmdkdWeE5SRFVObUl5cDRmX19MOVFfTXR3aFVBeExRMTJZbmVyOTdrRTRrT1lnUnYyaFM5Qm9fMWlDTS03enQ1X0FxREZFdTV2eDF4cVBFZXZ3R1BSSmg1MXVxNzJ2bVFaR2hSZjVJSU1wZTVyY2JJVGF1SlZQRTNjbmwzbHZleTBrbEtGekxOTVlEZmxmTVlzVjNObWFNeEJCQkdfQTRFNy1MeVE?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T23:01:52.000Z",
+   "date": "2026-12-18T06:45:30.000Z",
    "summary": ""
   },
   {
-   "id": "90c967582111",
-   "title": "3 Count: Guitar Copyright",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WM0oxTlpaVzJzNmgwUk1QYW4zOWRJQVVyYmN3M1JablczU3o5dDZLQzRBT3RVbkZyYzlpNGJld181d3g4YWFDMURFYkVISWNUY2g3YVROVUNJUThQZE5nQXB0ZlctWFNjc29nNU02QmVxRUFVdWFR0gF8QVVfeXFMUENlRTlLTFhOSmJPdTFkZGpWMmpIU0JiLV9zb1NfdDlfaXg4RFdLMmNXZlA5emhwUHdCWm1uY1poQm1HaXZpUlRqNFRQQ1RLNVpfVUlHOWRodTVyOTI5a0czNVlzbFVNeWlNVi1zY3FIRnc4UHdGazQ5NGJtYg?oc=5",
-   "source": "Plagiarism Today",
-   "sourceUrl": "https://www.plagiarismtoday.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T22:43:24.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b04f9f21ab49",
-   "title": "علوم وتقنيات / جامعة القصيم تسجل براءات اختراع لمنسوبيها في المجالات العلمية والتقنية المتعددة",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PdzhWb0ctcnNURjdtdjhUbVlJb0Vqc1g3Y0g1RzVzS29rRm5rZXlmU3M5NlI0bmtzdmlqdTdpWE5meEg5Qmc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
+   "id": "e89419fcb33e",
+   "title": "\"الملكية الفكرية\" تتيح تسجيل العلامات التجارية دوليًا – واتس المملكة",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82UWZTUVpiSFJUZ0NCc2FOeVlpcmVLb1ktWUVYLWh0bG90a1h3YTNWbTlFT0stYi02X1hZ?oc=5",
+   "source": "Howl.Link",
+   "sourceUrl": "https://t.co",
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T12:31:03.000Z",
+   "date": "2026-12-17T13:41:30.000Z",
    "summary": ""
   },
   {
-   "id": "093121a4d292",
-   "title": "عام / \"الملكية الفكرية\" تمكّن أصحاب العلامات التجارية من تسجيل علاماتهم دوليًا عبر بروتوكول مدريد",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fRlZQR2FPaVBhYlRMcXVVS2tCZTVCa1NIYjhaNHJRUUZvdlJnS2FrR3dUdnBPZlJXcmg5Wk5WcUlmVUNrMWc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
+   "id": "0bec661e805c",
+   "title": "الملكية الفكرية تستقبل طلبات التسجيل الدولي للعلامات التجارية عبر بروتوكول مدريد",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoblVVU0djV19EVldlUzhjM1BDdFhHNzZDdkxZR0tpY2wtLWxHM1lQbXlwLVBvNkx4STA0Xy1FSTNybnVxRnBV?oc=5",
+   "source": "صحيفة سبق الإلكترونية",
+   "sourceUrl": "https://sabq.org",
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-17T12:20:42.000Z",
+   "date": "2026-12-17T13:22:35.000Z",
    "summary": ""
   },
   {
@@ -555,15 +555,15 @@
    "summary": ""
   },
   {
-   "id": "26e8910870de",
-   "title": "النيابة العامة.. عدالة تتطور وحقوق تُصان",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NUWhiYmpRNF9rMWtTWGtnVUJVRlQ5WlVTRmYzbXdBRjJBcUNMU2FwYUhuYVRSUkZocy0xNHJHSUVvcjd5WFpv?oc=5",
-   "source": "صحيفة سبق الإلكترونية",
-   "sourceUrl": "https://sabq.org",
+   "id": "883e89eb824b",
+   "title": "عام / رئيس هيئة الرقابة ومكافحة الفساد يلتقي النائب العام لجمهورية كوريا",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ma25KQW1uQjJqMEFadExNSlhqOGJLc3NlNUR6S1ZNbXZBekhwN21XTFVlRzE5NFlKTFhVN2FVa0dXdkRYbmc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-16T04:00:00.000Z",
+   "date": "2026-12-16T11:04:53.000Z",
    "summary": ""
   },
   {
@@ -804,18 +804,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-09T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "9caaa9bd32c3",
-   "title": "نائب الوزير للعمل يمثّل المملكة في جمعية مركز العمل بمنظمة التعاون الإسلامي | HRSD",
-   "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPUFVXWlNaTDNBYk9vZUtSVTJxSm43WDdOMmZ0b1gxdmg2Tk5xVk9OTEhPN0FLMjVjYUlSWHBRZW5Ib25QVGoxUHgxaU5rSy1KMGZrZXA4X2V4SzhadzYtSDlGRF9zTzlPZENWelhXb2Q0eTRrYjdCVUtVNUlJWWFET2dKUUFsYk1haUd1TGN5TjlLbnhtckZzcEV3MVBvVFdKLXNCaVdLNFhtV3ctcE51WUFNbkkyTUtKRlZQbjlwVENkTzFQa1VPdzI1U3o2X1l1eWY5RmU1MzBLWVZFOG85eG5QVHExOUpRLW1CS3I0Z2hOVDZjeUFvOGR4ZDJYVHNteWZxVUNwRTltRy1teG05WGVUeS1GaFdoSC11VW5oOGtIVkhobXhSRmV1aS1mSXpleVFFNkgxUy1BbWpUaHpPc2N2cWp0cmRWZWN6aFFNdHI2MGp4MlN1NjdydkdTcHh2X0V2NTNpbnpXVDBCQmlSX0tSMjVvQlNCY2cwYUpZYmU4XzliYUhFc3htdWZOZ01yU3YxZnN5T3Q4S3lxdFlzQndLTGVMalRxNnV4QzhxU3lseTNMaEhkVUNCUDN0Z0oxT1N1dTFIa3BZbVdIMTJoYXhxaTVRMEk5ejNWZzA0a0RwbDl1NjhuRHBKMHpvX0ZicVJHVy1VVUJDYlNiMkh0OFU0eXN4UnA0SjVqMTJjMmhUNFZQUFk1Zg?oc=5",
-   "source": "وزارة الموارد البشرية والتنمية الاجتماعية",
-   "sourceUrl": "https://www.hrsd.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-09T02:05:00.000Z",
    "summary": ""
   },
   {
