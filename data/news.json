@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:46:32.719Z",
+ "updated": "2026-12-24T22:49:41.554Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,47 +9,95 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 63,
+   "fetched": 62,
    "kept": 11
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 63,
+   "fetched": 62,
    "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 63,
-   "kept": 54
+   "fetched": 67,
+   "kept": 57
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 16
+   "kept": 9
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 64,
-   "kept": 45
+   "fetched": 66,
+   "kept": 47
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 64,
+   "fetched": 63,
    "kept": 6
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 67,
-   "kept": 17
+   "fetched": 65,
+   "kept": 16
   }
  ],
  "items": [
+  {
+   "id": "f633fa48f9da",
+   "title": "2 women accused of selling counterfeit goods at Gwinnett County discount store",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmliWjI0dkRzWTZfcF9ZT1ZVNmFuVU5IclBWc1R0QmN1RWlrVXU3cjNxU0xFeHd1dHliLXB4M1NsYnZvTFJOb1VsMFVWTTNoakV3eDZUSk54R2NCTWNVYzltS3Z6WkE4OFpPQnJlTFpaOF9RckZ5ZFVQLXB0Ulk0ZUxySG43Z1c0VnNpQXFVaEF3Mm1Xb0FOeWo3OFhqYklvSm91N2ZOb0xNV3hPSFRWR19QYkVZeEZV?oc=5",
+   "source": "Atlanta News First",
+   "sourceUrl": "https://www.atlantanewsfirst.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T15:35:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "07ab4d012ef1",
+   "title": "Why Your MLS Could Soon Own Half the Copyright on Your Listing Photos",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlRpV05kTTA0SVNoQkx4N1NESlFSXzJ6eGd0ZW9EQnFXUExQNEZjdW1VbVpnRFdPQXdEcHhSTG8xcDJ1dUFMcWpyZnBqcGllaWJHQ01VTEIwa1FfYVQtOTktR0dxcVFiY00zcFJuUXlweVdyc3NEMm56c3hHOHFSaWZrTW1mb2FFYUVMQS1iSEdJZWVMQzU0bXQzNnZvQ0pFdHR2WGtTWQ?oc=5",
+   "source": "Fstoppers",
+   "sourceUrl": "https://fstoppers.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T14:22:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "cec7f5ce1785",
+   "title": "CMND Subsidiary Wins WIPO Design Registration for EV Charger",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXE1ZklXSURhbHBuczhYRENFNTczdml4cU9nM0RzSEpoOFVnbUJZYmZSX0dYZ1FWTHhGM2RHaHRnTVBIc01IbmdsMjVYN3VTWVB2S3o1RkYteUNLeWRzM1c1R1oxMXcxeHlTbC1fN3ZxOE45dHJrZTVmQUppYmxwQnBQck43N05uOFlEalM5LWc4OURsSGR3LV90dkhlNEhV?oc=5",
+   "source": "GuruFocus",
+   "sourceUrl": "https://www.gurufocus.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T13:52:49.000Z",
+   "summary": ""
+  },
+  {
+   "id": "71b63d84ff23",
+   "title": "2 women face charges for allegedly selling counterfeit goods",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHY1RWw0WEV3ZzBkSkVZazItZDdLX1ZHSFBhMmxLeEpIVFluRzRvRHZDbFU2ZHNTa2Q5MGNZVVRrSU12RktneEJveElUTU5wcFNiU3IzOHVKbjhBaHBTcGoyZGxRc09TRHdYVXJ1aXZwUWUtZ1plOC1MRk0wdmR4SHVRa3Y2bFJVTHlnY1N5SjJIWXI0azlnWk1oZE10cV95YUNhd19pUUFkM1k?oc=5",
+   "source": "Atlanta News First",
+   "sourceUrl": "https://www.atlantanewsfirst.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T13:05:30.000Z",
+   "summary": ""
+  },
   {
    "id": "c2b0382c3fb3",
    "title": "Charging Robotics secures WIPO design registrat...",
@@ -71,14 +119,14 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T12:47:51.000Z",
+   "date": "2026-12-24T12:47:24.000Z",
    "summary": ""
   },
   {
    "id": "766b5f54df3f",
    "title": "تسجيل أربع براءات اختراع أمريكية لجامعة الأمير سطام بن عبدالعزيز",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrclNrVmFsWTZKR0hxUkp0RlAzbENhaS1qTUQ3SThYb0FnNUZ1bnRaTjdSd3ZLMVZtbExfRVNmRkFxVXNEd2VpeW1PYlFMQlF6?oc=5",
-   "source": "alsaudi.news",
+   "source": "https://alsaudi.news/",
    "sourceUrl": "https://alsaudi.news",
    "scope": "محلي",
    "topic": "ip",
@@ -123,6 +171,18 @@
    "summary": ""
   },
   {
+   "id": "402bd3f33422",
+   "title": "IP Lawyers’ Association and WIPO Partner to Promote Alternative Dispute Resolution",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wWXFoUDc0OWtuanNEU1NZNTRpQy1PSXpUcTFUejlTUVZSTC1RV1NuQ29rV2c0ZTVDQzEwQ19CY3gtX3ktb2R6WGRKNVU3S21UUlZOWTJ0XzM?oc=5",
+   "source": "파이낸셜뉴스",
+   "sourceUrl": "https://en.fnnews.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T09:37:44.000Z",
+   "summary": ""
+  },
+  {
    "id": "885e8d9c0f63",
    "title": "45 Ghanaian women agripreneurs file 35 trademarks under WIPO scheme",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBaGthZ1RyOU5fclFzXzFkclJlVEZYb2ZWbG5UcW1JT0lBSWlZbFVCM3BCdmJVaV9HaEFDX0hzSmZ3NzdYelp6U3QzbkptUTlZNHIwVERfaVRGTFlYTlhVUlBQSktIMF9Ed2xKVHdwRjdCeHdtYkE?oc=5",
@@ -135,6 +195,18 @@
    "summary": ""
   },
   {
+   "id": "87209c3024c7",
+   "title": "Kazakhstan introduces digital copyright protection",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3Y1Y2NyaXlTbHFnQXVjSVlhbldlaGxqVk5IWUhTdExsZEtLMGlJdHNjdUQyeGxkTVVEZjdpbGYwSk1USEFMQW9uYWNyaUctWE83RVJxa3U3bnQzTWJWanoxdGpsMXBkdENjeUxsQkUyWWpMMFQwRmxzb3hjalZKT3luRGU?oc=5",
+   "source": "El.kz",
+   "sourceUrl": "https://el.kz",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T08:32:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "c8b85e5969a0",
    "title": "Intellectual Property Dispute Demand Surges as South Korean Lawyers Partner With WIPO",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNRFBiR01zbFJURjNmQ0dvX19aaGdEX1NJNHpOclh6NllfV21vdi05SnZpMEFIaWl5b1Fia0NmV3pReVh2SkNmazNhbEoyeWdJZ1FfZFFMYjg?oc=5",
@@ -144,6 +216,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-24T06:13:06.000Z",
+   "summary": ""
+  },
+  {
+   "id": "965e9ea97dca",
+   "title": "PNC accuses Canadian company of trademark infringement over its ‘Brilliantly Boring’ campaign",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3VTS3Btd2ZVaWtfZDBkSy1MYXJKaXhJU1FhMnl4el93T1VoRmc3TE9WQ0VpZUgyS3I3aGg2NFRpU2ZnOXkxVXE1MUZOVHNKUTVTNWdpYzE0SEZBUENNOEUyVjFWNlFXeUxCOXZTWVRNQk45eTg2MDJQc24wUTY5WFhuNHRQZnFBb1NZT1dLOUgtdXFsbXVkQndSQl9Mdy1kS2xKUVg0cVh0Ym51dUdJRWNBbHF2Njl4cFVIM0Rlb2pCWFRtUnFOckFvQQ?oc=5",
+   "source": "TribLIVE.com",
+   "sourceUrl": "https://triblive.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T00:25:52.000Z",
    "summary": ""
   },
   {
@@ -219,18 +303,6 @@
    "summary": ""
   },
   {
-   "id": "077bfabf1619",
-   "title": "Former Philadelphia Cop Charged in Streaming Piracy Case",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjNscTNSZ1dndUdRM2stM0pKZ0UxaGttWmlSbG1kS0hRSHhEcTJMRHdpQS1OSVprcmtFTGRQS0RMcm0xNVhhaEhUMS04TUJJYllQLV9mMWhfSmR2al9OS19JX0hIcmFpTS1TUXhqanlvYm1BaWV5TnJQYUloMDJDVURURWRrcW1hbGR6LUZZdkwtdFlNNFAta0E0Tnc3a2lMTGFzZEV1SjRlWWc?oc=5",
-   "source": "Hoodline",
-   "sourceUrl": "https://hoodline.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T14:23:35.000Z",
-   "summary": ""
-  },
-  {
    "id": "71b607d167b6",
    "title": "Moldova is bringing its intellectual property protection into line with EU rules",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0xOLVZXVS1uSGhlSkQ1MTJwSGlIdGRlMHp6cEYycHV1VHRVOW5EM0ZicDJ3a2dFUHpyY3A3cTlrcHkxakI2bThYbVAwbjlFSTR5VGducDhva1EzZTM1RExveGxWTHhEYXJwNklndkp0UUYyTVdaUV9nekxodVYxcG5XamFMaXpNeUxDcUJIbVd0X3B3MUhzYXJ2czRrRFZCeDlmYnpBd3FmYTlmaGhjRw?oc=5",
@@ -300,18 +372,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-23T06:54:40.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b5dcce2b5195",
-   "title": "Hong Kong Customs seizes suspected counterfeit goods worth about $7.2 million in \"Aegis\" operation (with photo)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OdlZiTmhyTE80bElQdUlSUnp0NHVERlpXcmR4Sk9nUUN4cFVDYkVuS243eEszcF9iTi1BdjZUdzhPSGdsMDN3ZVVvSUVjX3R1eE9JWXg5UGRYWlFBMHVEc1NhOXVTXzU3RmdBckxmZFUyUQ?oc=5",
-   "source": "www.info.gov.hk",
-   "sourceUrl": "https://www.info.gov.hk",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T05:00:56.000Z",
    "summary": ""
   },
   {
@@ -387,18 +447,6 @@
    "summary": ""
   },
   {
-   "id": "e66ecada6c18",
-   "title": "Protecting Intellectual Property Rights And Copyright Protection Of Digital Content Creators In Nigeria: Examining Ownership, Exploitation And Enforcement Of IP Rights",
-   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPdmpRUGZkVEZYTnBJOU4xMktLWkhwR0lWOFZsU0ZCTmJnTWh6OVVrNXVPWEpWdGFXckVtRWQ1em56aDNXN1JzVXRfdS01TWVsMm1MVHBtUnAyaE9xM25sbmw4dXFWRlJQczZ3ajFWZG0tbEN3MG9Ic3MycFhNbXc3bHc2OC1CVE5BcVZhd2VMMDhTdHdPOE41eFJYWHBTNXFEaXRkbmU3MHlOb0FhcUppUVJJbmZmNXF5RHlSYml4WGtaOExDMFR5Qk9IeENWMXpLdHhfYy1lb1lDcmVZamJpWF80UWZfeDBVSGpZazJWV3hVczI3X1R2VHFxakJ2TGpCYmxPU0xVdk1FZ3VGNGp2enJJYzF6bnZXdVFnUTJqd1VacndPalBNUHZxVncwcEFpX2dJODBXT2lHSnJMNlNPUzJadVBXY1YwQ1hnYnpUZzhFX0E?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T15:24:02.000Z",
-   "summary": ""
-  },
-  {
    "id": "dd68483d3365",
    "title": "النيابة العامة: 60 يوماً مهلة للتظلم من قرارات الغرامة أو إغلاق المنشأة",
    "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxPNHk3NVFzS0lybEVJQktXZE9SUTF5LXp6SS1uSnJKdVFEMy03ZEhyc1dkVUFPYTE0YWhzRmZtM0YxMHdYdW9TZEsxNEY5R0UzTWJDZ1dIbUdRMUd4dTBiT3BfcFFUeENLWUVMSDhnd015Y1hGdTJhbmZibnp0NjFQTFBlWHExdV9xNTFuQkYyMzFSMUZQRVVsdVZ6di1iRTJiR1NkVFNobnl6OU9FVExlVGhoYlJ2UTg2aE5kZ09aUE40WllCVDA5MWRETnpFS1RSaTJ6cXFxWi01TnJ6cUtNQTloWlVKUzRzV3RVSDU2eXVZRERkb1VNb0xpcUtFZ09VS29zSm4tamxkdVp0d1psQm5kc1d2YXRLTTVlbnJjWXI4a2pQTXBLODJCS3NZWXJnYXEydEhyWGhON1ZlLXJEZnppX2Zrb1FtVDVVXy1ISmI1SVlJYlh3YXRyeVVLNmt4NFJEOUlGOEFSc2ZLTVoxR2d6eV8wVVlzeldSVktfZUhhWUQ4Sktoa0tHVkxsNXkxODJSQ0JVOWxWRUY4eUdXNzB5V3lmVHJma2pmQ0JhenpmSnloQWZJcVRmMXJheXpoaEpKY1BFcnYweUZ4ZnJJUHliQ243OGVTREVLM2dRZExQc0QzNkNPb2tSVjlNT3RxRHhRbTBEbFFKdDhlQzBqRGZiY21ZWTVXQ1JEU0dOM0pEbzN6TnlmVm5yMHB2WWtacFRzUHBsaTc5RmhRSHQ5MXhLTkpvZ28xejFTU0lFeTZPRXZKRXRMTlNna2V3QTF0Y3V6T05Cd29JczdiVTVoUHFWWWpWcGl0RE9mdHJOd1N3WDFNWFNkSkV6d0NyZ1ItTUVGdFhqWUtBV0xKRUFNZldobmthWi1HUUR0NXZtU1k5WFhoZE5HLXNNc2dWZTBCdnJ6THlfdmJNa3dQOGdJ0gFTQVVfeXFMT1NqWmREU1oxSWlYamNxb1Z6ZWkxaGpRSXpiRjRsd01PanlYR1ZZRWNlYlhNT3FhajRDTEdleUdhcjFlV0N6dWs0cFdtcmstLXdidUE?oc=5",
@@ -408,54 +456,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-22T08:58:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "d68914010510",
-   "title": "Madras HC: Loan Agreement Cannot Transfer Copyright Ownership Without Valid Assignment",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXBsTUxYT0tzaHpwY2REdEtWT2FPRm5EVExPM2U3STBCa0ZzVTB0Y1BubmtPRG55MzJHZWxrNVpKaTRPUVlVLUpZckFvdU5fTUpGU2lPMlVQbVJJUXB2WXEycF8wVUFxcUd1Y1B0eHBlclZxYmdoeWRDOFVSaGJWNldkOVg4cHFoNnZsaHRYcWlUQQ?oc=5",
-   "source": "The Bar Bulletin",
-   "sourceUrl": "https://thebarbulletin.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5a1891b9e1ad",
-   "title": "Senate Bill Seeks to Reform Copyright Claims Board",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2JfdDloeTBMdF9teTZCT0w2UVV0OUNUV0trSExMTkYtbjZkeWhxbnA0amFsbFk1VjlOQnVtWjlCSjBlNGVUT1hUMkw4UXN6ekxZNUx3VnkxRzlaTDNuN3RLSUI2ZndBZjFTV3RhN1UzSk56RzlKVDJTT2NMQm1Lazlicm1nakRDYVUtbnlvazZIMXJYdmliNEtR0gGfAUFVX3lxTFBIVmpEQUZSdV9ON0pLcGJGVGVYRGtqbkZCT2lTV25qdkxDR1Z1Vi13QWE4bzZQRHI5eUFpbTlCZWZpYjJya0ZnZXJFM0E3cjJuV1AtS2Qyc0VIMllsS1NpWGNPV2tsbDFDaC10RWZvalpwNkFXYjQ5RjU1TXpBQWwxQmI0UHo2ZmV3dElsSmFoTGZhYnVZeGpVdDlTdWRxRQ?oc=5",
-   "source": "Plagiarism Today",
-   "sourceUrl": "https://www.plagiarismtoday.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T04:22:50.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ae52c09ff18d",
-   "title": "Delhi HC ruling puts focus on territorial evidence in online trademark disputes: Experts",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYV9VQnk1OVJzU0RWZXRTT3dPVDRGQjA1MHM4VmJNNGxWVmQxYlpla1JkZE94WERfT0JpZkJqQkxNM2gtSDRFQkUwWkJ0V3dibV9hZWU4M3d2VDI0djVQak5xZF9fQjFoQS1aQk1GS212ZS1HenlmemxvSnI0RFdIVHVWU0pMNjRESGZaV3RMaHZUYl9YRllZb0xXWDdsdC1ZS0lCYjhtbm0xTFpFQnZ1MmtkSG9aeXQ1c0N4NDVUZFNQT2VEaXQ2dExQd0xsMzAwbnotbnJTTThjVVpUeFpjLUFRQTJlYVpvZWVhU9IB8gFBVV95cUxOODJfMXFYWm1fVTI5Z0VDWUMtWVQzOGJOaGlDaFVkalFxX0xfYkNBM3A0ckJzOUIxUkZPQm1uNjJOMFM5Z1dTN1o5OEctdzRsV1RwNjBKV0ZqWHZaRi1aeVhxTWVwVEcwNEs1aDJVTjZaMnhGYW9ULUhYMWozaTAtSVpwdThQUEUtXzdIMGxKRVVvS29sNUdWeTlfQVhDaXd0YVVaYlJfcVdaczQwYlZkUlI3UVFycDRMU2dVVmY1WG9PWWZaX3RkbzhkTUhLVXRkSUlXdEs5LTJwYkxrRmdkVlBTYWs2Ui14aW42QmxHRW9FUQ?oc=5",
-   "source": "ETLegalWorld",
-   "sourceUrl": "https://legal.economictimes.indiatimes.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-21T19:58:12.000Z",
-   "summary": ""
-  },
-  {
-   "id": "1590ddbc5857",
-   "title": "Martensen IP Explores a Variety of IP Enforcement Methods Including Cease and Desist Letters, Mediation and Arbitration, Brand Protection Services, eCommerce Solutions, and Industry Networks",
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNemdkQjhIN1M0WEt0aVg1RlpYTVRmbkg3ZmZ1aF93ZVNkVGk2RDdfbUxva0hSM2tSQXJVZzZyRXFQbkRTM3daWGxtZVJERXRJNnhwczZLYndSMjRxbGNhWnZXRXlMSUFSOG13VTZfaVdLdlZTRy04QW1NUy15ZWN5VzJiU0piM0F6VklfNTRUcl96QjF5Vnp6MEkwdUhDQXlRTUdzNG1WdXY4SmlKZjA3cU9ISnJtcnIxQmJEcUFLQWNHTmg0Q2pYV3NvNTdabExNNU51ajhRbC1POGh2VkdQM1ZieHRfMkppd1dyYjU3ZlpFM3VfVjlsbjhBZkhVaFdFd0R5ZTZVYW9kTFAyQjViNjBhdy03bFJHNV90M1VoZ0x3M0dheXhISzBhczFONnMzVFE4cTNLdGx6Yl9zdEgtNmVuZUQySUZLYXo1M0ZEcG9DTW1HWWxDVWxrS05XZm8zczRMeXJCdnYtcTVLNlF5UTFNV0VhWVE?oc=5",
-   "source": "Business Insider",
-   "sourceUrl": "https://markets.businessinsider.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-21T17:15:00.000Z",
    "summary": ""
   },
   {
@@ -603,9 +603,9 @@
    "summary": ""
   },
   {
-   "id": "8951023e5c8c",
+   "id": "d7ee234ef67c",
    "title": "«نزاهة» تبحث مكافحة جرائم الفساد العابرة للحدود مع النيابة الكورية",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hVk1ISVlaSEIxU2pVZWhVcGNvX1FGOVoyWmdUSmRGR3JUQ0tnYzBPblQ1REhZOWZhcGhKN1RmWTFvc3lVY0NDSm92S0lEU1VwckHSAVRBVV95cUxNamtDZ2l3M2NDWUZtb0hHdjdjQ3RPaTFwcjZ4akdrVUFEempza3hKeG40M3dxZ2NGMEt1dGRGR1o2Y3l4TUs2WmJaNEx2MzdGdzFpTzc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hVk1ISVlaSEIxU2pVZWhVcGNvX1FGOVoyWmdUSmRGR3JUQ0tnYzBPblQ1REhZOWZhcGhKN1RmWTFvc3lVY0NDSm92S0lEU1VwckE?oc=5",
    "source": "عكاظ",
    "sourceUrl": "https://www.okaz.com.sa",
    "scope": "محلي",
@@ -627,15 +627,15 @@
    "summary": ""
   },
   {
-   "id": "98c6fbe0a524",
-   "title": "النائب العام: إستراتيجية تطوير المرفق العدلي تمثل إطاراً شاملاً للمكتسبات التشريعية والقضائية",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tTUNHbDY1UGxHV0UxZnBXeXB6ZlZrbXMxeUZDNlhCZTl4WnZPZjFmbGxfUFlVRzJzeUgtUXYycWpuRXVaRnJDdHB6ZHlFakZIcVHSAVRBVV95cUxQbG02YXp1T1hySkdVZWRkN1F6NkdsclA1dGxYakxGeTZ6M3hBc3BwWWhkZDJLWnBFdVVzT1IyY2RDaUZJRXBKNnpRaGV3WXhZMERsSjc?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
+   "id": "df7333801591",
+   "title": "عام / النائب العام يرفع الشكر للقيادة بمناسبة موافقة مجلس الوزراء على إستراتيجية تطوير المرفق العدلي",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTNUROdjZacnViWm9YUlluMHE1U080UWVpVDhXMU5qTHNrd05QazdpWkg4LTVUcnhicDRqUmdGcDUwTTVHbUE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-15T08:00:00.000Z",
+   "date": "2026-12-16T02:19:12.000Z",
    "summary": ""
   },
   {
@@ -675,30 +675,6 @@
    "summary": ""
   },
   {
-   "id": "e36ebfc39cdc",
-   "title": "النائب العام يلتقي رؤساء النيابات العامة ويؤكد: استشعار أمانة المسؤولية القضائية أساسٌ لحماية المجتمع وصون حقوق أفراده",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DMnJDcEdaaTFBVkl3U21sek4zZ3pWdGEzUXVxQUFZc05LanI4dmx1dmpxRTRMSFFhNnlvQW9fbm9udGZpNjF1WVJuUk1pVnQ4Slh3StIBVEFVX3lxTFBGU3paZWlVMkRyVG9YRmpjVEJDS2xJakpxTV9tTk9LRGpKODBDdkdVNkttSzQ3T201VUJRT21abHhIclNnVVpaUDVGc1A2NmE0UGJOUw?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T09:28:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "1e7c8701505d",
-   "title": "النائب العام يلتقي رؤساء النيابات بالمناطق ويؤكد ترسيخ قيم العدالة",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GVnZmRkkwS1RHWjlnR0F3V1Q3aVhsOG1Wd1o0Sm1TVmp6MHVudFFTOGd3aFZjOU1SSkxkMmFKOXpDVDRTSWQ0?oc=5",
-   "source": "سبق",
-   "sourceUrl": "https://sabq.org",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T08:43:45.000Z",
-   "summary": ""
-  },
-  {
    "id": "399cfc0f1e98",
    "title": "عام / النائب العام يلتقي رؤساء النيابات العامة بمناطق المملكة ومساعديهم",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Oa0xtT1VWRFJKZ1p0Z2tKNjdiTnZyTi1Gdko0RGU4bF8wRGJMd2JnOWJVM1FSLWFOS2ZYanNIb1JDOXpBelE?oc=5",
@@ -708,6 +684,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-14T08:27:09.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1e7c8701505d",
+   "title": "النائب العام يلتقي رؤساء النيابات بالمناطق ويؤكد ترسيخ قيم العدالة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GVnZmRkkwS1RHWjlnR0F3V1Q3aVhsOG1Wd1o0Sm1TVmp6MHVudFFTOGd3aFZjOU1SSkxkMmFKOXpDVDRTSWQ0?oc=5",
+   "source": "صحيفة سبق الإلكترونية",
+   "sourceUrl": "https://sabq.org",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-14T08:00:00.000Z",
    "summary": ""
   },
   {
