@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:40:09.154Z",
+ "updated": "2026-12-25T22:49:31.259Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,8 +9,8 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 61,
-   "kept": 9
+   "fetched": 60,
+   "kept": 8
   },
   {
    "id": "ip-local-piracy",
@@ -21,45 +21,69 @@
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 62,
-   "kept": 53
+   "fetched": 60,
+   "kept": 51
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 7
+   "kept": 6
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 67,
-   "kept": 48
+   "fetched": 63,
+   "kept": 42
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 63,
-   "kept": 5
+   "fetched": 64,
+   "kept": 8
   },
   {
    "id": "prosecution-local",
    "ok": true,
    "fetched": 68,
-   "kept": 18
+   "kept": 17
   }
  ],
  "items": [
   {
-   "id": "83dffdafb0e9",
-   "title": "النيابة تواجه 3 سيدات بتهمة سرقة الفتيات بالمواصلات في حلوان",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BN2xLVFh4em1Nd2FVRmNFRU5uNEJXOUotZm91cklMVms4cHRkcUw2THdhU0pSWG5YNVBPa0xfazU5Q0dMUklaMXY2bVdDNTg?oc=5",
-   "source": "إقرأ نيوز",
-   "sourceUrl": "https://www.iqraa.news",
+   "id": "e9a1a1550fdd",
+   "title": "Opinion: Wedding faces copyright music—an exception for celebrations or a licence for confusion?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXVYOFF6NUFmUG9TcU9hOVRjTkJEZndRMXhoVFRVMG1wVmJhb0NJeVNhWnBNYnNwdVZueThmOEtmNGthWjFXVDdEaDBna2RydS0tZ3ZIV21jbm5CX085ckRmNmJZXzNPQjZFUE9oZjc2bnRoR0pqNTB0a3NfV3R1UjluS0U2ci1yd2VoWWVrcENLbk4tMHFZU0pzZjV0TFlZZDRZNGdQNHRRcHFyaGoycGFWZTJTdURuZWVPTUtn?oc=5",
+   "source": "Telangana Today",
+   "sourceUrl": "https://telanganatoday.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-25T18:00:17.000Z",
+   "summary": ""
+  },
+  {
+   "id": "6e7049605ba5",
+   "title": "وزارة العمل تعلن عن 5784 وظيفة جديدة في 10 محافظات بالقطاع الخاص",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPOVBkc1l3akVZMGJfcTNITWtqWGhwZ01ha2I1Q3hkR0FVaXBhMTg1YWdBNGFkY0ZUM052d1NxUXZtRjFRdXd4V3BPcnFmeHdNVDh0a3FRTFJMdnBzNUpqdllCaWhnM3Y4TUlFWW53VXlQcDZmVlNqQU10ek9jNWdzV3ZxSEZOZFV3c25TblF4YVlyZnNCZTZaUzdhT2lEMkNkRWw1Z2R1Z1NPcTR1NEY3eW1hOEVwSlppZ1BwZ3pHdHd2MkZCQmVZVnlHS1VtbVdsUFBKdjV3VEdhYmluR3BJTzhWVjBKSzN5dUlxRHRZUm8zb2hBem8tcHIxN1pOUE1pTDBIV3pfeXczdWxiNmNhd3M1aEllb3BTMUoyZ1ZLVlVZd1REOXhnbENsRHc3UEM2cHp3UHR5eExhaURUX3QtbVFXdC1YQ0pYSEs0?oc=5",
+   "source": "الاستاد الرياضي",
+   "sourceUrl": "https://www.alestad.com",
    "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-25T13:09:10.000Z",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-25T17:15:19.000Z",
+   "summary": ""
+  },
+  {
+   "id": "8c46eda4bb0c",
+   "title": "وظائف وزارة العمل توفر 350 فرصة في 6 مناطق برواتب 10500 جنيه ومزايا سكن ومواصلات",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWVVQTk0yamlaT0NCelBNWWJGMVBzcDYtM1BadVJSV0hCVUo4X1VGT1J4T1R5T0hrbTV1eXVVajdlRkpEcEVvMDJhNk9VelYxdVI3bkkyc1F2MEswc21QMC1Zb1lZZDdzT2ZITDhSbTdTZTBZRlV5Y1BVYzBwLUJJMmVKYlh6Tl9wY3R5ckdKX3hNNmtWMG1jNWNlRFdtZ3lrVEJyaWNhZFhUc25sa2JHZTZhTU9BWjBEOF80VEVMWkxnakJySFZTWEQycVhXUzZ5d1habjdpTVNCMHZpV1VzWkd2MTI0YTY3Y3lfVThHVG9WeGtwaTVNX2hjNHA0NDdiejZQNjU4TG5JdkpmNWx0WTVua2ZwTk5XMTY4VEU5RC1fNnphUUNXQ1RuTmZZbmtMLU5LZTEyZlFGVU9CRjJnczdCVDFhMWdjLW83ajB5QTM?oc=5",
+   "source": "الاستاد الرياضي",
+   "sourceUrl": "https://www.alestad.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-25T15:59:13.000Z",
    "summary": ""
   },
   {
@@ -159,18 +183,6 @@
    "summary": ""
   },
   {
-   "id": "766b5f54df3f",
-   "title": "تسجيل أربع براءات اختراع أمريكية لجامعة الأمير سطام بن عبدالعزيز",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrclNrVmFsWTZKR0hxUkp0RlAzbENhaS1qTUQ3SThYb0FnNUZ1bnRaTjdSd3ZLMVZtbExfRVNmRkFxVXNEd2VpeW1PYlFMQlF6?oc=5",
-   "source": "https://alsaudi.news/",
-   "sourceUrl": "https://alsaudi.news",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T12:38:28.000Z",
-   "summary": ""
-  },
-  {
    "id": "504ddbdaa348",
    "title": "الموارد البشرية السعودية توضح كيفية المطالبة بالرواتب المتأخرة مباشرة عبر محاكم التنفيذ",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kY1JCaUdiM2R1VEZjSHMxVXBtdy1oMHpOZkJTTXhzclVaMWZUaHVQNnVhclJCRFhBT2h4TkhHblJ4SV9VeWNocnF3SGxYVlMzV2YxOGE0MGxrTjJnenBIUjJmX1ZTYUZRMXAzclJTQ2lZemVUQkhXVg?oc=5",
@@ -219,27 +231,15 @@
    "summary": ""
   },
   {
-   "id": "885e8d9c0f63",
-   "title": "45 Ghanaian women agripreneurs file 35 trademarks under WIPO scheme",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBaGthZ1RyOU5fclFzXzFkclJlVEZYb2ZWbG5UcW1JT0lBSWlZbFVCM3BCdmJVaV9HaEFDX0hzSmZ3NzdYelp6U3QzbkptUTlZNHIwVERfaVRGTFlYTlhVUlBQSktIMF9Ed2xKVHdwRjdCeHdtYkE?oc=5",
-   "source": "NewsGhana",
-   "sourceUrl": "https://newsghana.com.gh",
-   "scope": "عالمي",
+   "id": "2a09eddcc8ab",
+   "title": "علوم وتقنيات / جامعة الأمير سطام تسجّل 4 براءات اختراع في أمريكا",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjcXFmazNldGl5OWRGNXZtWnNjX2NQUVF3MUNVTmVLRVB2Qkw0TERITS1XSFNRMnJNa0I1Y0V1YkM4Rjdjenc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T09:14:43.000Z",
-   "summary": ""
-  },
-  {
-   "id": "87209c3024c7",
-   "title": "Kazakhstan introduces digital copyright protection",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3Y1Y2NyaXlTbHFnQXVjSVlhbldlaGxqVk5IWUhTdExsZEtLMGlJdHNjdUQyeGxkTVVEZjdpbGYwSk1USEFMQW9uYWNyaUctWE83RVJxa3U3bnQzTWJWanoxdGpsMXBkdENjeUxsQkUyWWpMMFQwRmxzb3hjalZKT3luRGU?oc=5",
-   "source": "El.kz",
-   "sourceUrl": "https://el.kz",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T08:32:00.000Z",
+   "date": "2026-12-24T08:18:36.000Z",
    "summary": ""
   },
   {
@@ -279,15 +279,15 @@
    "summary": ""
   },
   {
-   "id": "0fc784e2100d",
+   "id": "ea145ded2eda",
    "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWpUbVVURXhmQzk5WWFUdHFJTlRTY21fSmhWcDlQd2lveExtelo1VkoxZFFVSngydTFBRTBtSmpGc3ZKTEczb1o5amdVQzR3TndQMDk5Qm9QZF9BTFB6a0Q1Y01xLURQRFNKeUFFZXl1aXN3YXYyNktDa2xmM04wTTZieV9tX3pQZmt5OWZlU0dOQmVpZFNOaU90ZjNLY01XdmZwbl9JOWEwRmNoU1p5OEZkaG45YVFvREtnMUladw?oc=5",
-   "source": "MyJoyOnline",
-   "sourceUrl": "https://www.myjoyonline.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZlQtU1B1bVZTWFV1djFnZDM1M0RkbnNGTDRuRjRNdVUteTJtM3l1R2tVVU9oUzBrMjczX1NnZVBJRDJkTzRvWlZhbms3NjBGN3dBajNWT3RUYTREclQ2SGowZktQX3RzNHhZeXRESGlXd0V1Z1Y5S0VibnJzWHgyX2hZU01pVlQwaXo2ejlLQ2JpVEpQZXhaOdIBlwFBVV95cUxPd0E1TTlSWVAteU1naWstT18yVGhaSEhYdEIyQmw3SzlvNDNXRVJjTlNtWlNQLUt1c2lGWk54dVpDZjVmbExGdXNSQUNtX2Y3OW9LQlNTSDdSM0ZaOGdvZ05KOVRreUx4OE5JRmRrZHVDNXVwLUpKek5TMlBSQk0wQk41RVl4YVVUNmdmRjZaZ0tzRlJKdUgw?oc=5",
+   "source": "Modern Ghana",
+   "sourceUrl": "https://www.modernghana.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T19:54:30.000Z",
+   "date": "2026-12-23T20:08:00.000Z",
    "summary": ""
   },
   {
@@ -471,6 +471,18 @@
    "summary": ""
   },
   {
+   "id": "d68914010510",
+   "title": "Madras HC: Loan Agreement Cannot Transfer Copyright Ownership Without Valid Assignment",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXBsTUxYT0tzaHpwY2REdEtWT2FPRm5EVExPM2U3STBCa0ZzVTB0Y1BubmtPRG55MzJHZWxrNVpKaTRPUVlVLUpZckFvdU5fTUpGU2lPMlVQbVJJUXB2WXEycF8wVUFxcUd1Y1B0eHBlclZxYmdoeWRDOFVSaGJWNldkOVg4cHFoNnZsaHRYcWlUQQ?oc=5",
+   "source": "The Bar Bulletin",
+   "sourceUrl": "https://thebarbulletin.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-22T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "83061f0a05e6",
    "title": "مجلس إدارة الهيئة السعودية للملكية الفكرية يعقد اجتماعه الثالث والأربعين",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VE5FZkRhY09nNHVDenU1RThOblJDMW96QzlvOGZEelpLTTUzR0pRYWxQWWRMaEt2aWJWVUZOX0dXZVlYTkI1dHN4eW1UWkZJbEhMd0owSTFoQUl1V3U2WA?oc=5",
@@ -528,18 +540,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-20T02:22:07.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ac162430e0d8",
-   "title": "الهيئة السعودية للملكية الفكرية تشارك في معرض الرياض الدولي للكتاب لأول مرة",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ob21QRDRPQlpnUkpCcHRIRzJxVmtQZXZ3MmxjYkFWNk9jSU5NR283OEgxRHRQelFRa0RVVGZfd2FpOFkxc0k0?oc=5",
-   "source": "صحيفة الشمال الإلكترونية",
-   "sourceUrl": "https://www.alshaamal.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-19T16:25:56.000Z",
    "summary": ""
   },
   {
@@ -744,6 +744,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-13T08:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "e85daf81dee8",
+   "title": "وزارة العمل الأميركية تحقق في اختراقات سيبرانية لأنظمة الولايات",
+   "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNRXZJSUlPU1VTRG9kQ1pRTGlkY3FnZHh6NnAtVS1RVjhkWnpYSTQxNnBPSFV2MUdKaGcteTFVWUd4YkJFSktTb2NVZUtCQ3dScDQwRWZKbGhULTUwWUxaM0lBT3JyeS0wT3NlSEt1c2JoSmVzclZWUkxudGtvdEJnWFBkcWpfWnhvYmhGY3U3dlNlNU1zNUdLV0Z5cGlhamxHUmRYOVVwRXFrRDdvY00yTTEzcmhtWjJjMnA3RFJWRFQ3Z0tLMXpxbTJpV2owVFh4UjlEZTVCaTBPVEw4U29ETXJnamJld0M0V1I2SVJfTzlXNk5xUWVyb2p6ZFEzOVNqckIwclBUVnktQU5yNjdtNE1WNER4d3FwbGVfenB1ZkJSZGZ1TEhZTU1aQ01IYmpsN1pGVGlVZ05XYzQ0Wm5uUkdfS1dKNUdVTG1nWUJWOUZkRzhlWklmOXNwTFd2cEdoaGpzMHNIUFluSll5SUx5NnJIaTI3cndjNlFtVVNVbGU4NHFEQzR5b0FDZzd2Sng5Q1Brb1N3bWxEWHBkaHFzdlhtaWd1dnhrTC1yWk96c1pPdnJSYU5wQnA5cmE4TWZYTl9oMnplNmFXUEFNT2IxX3dmUzJKQllMd1BIVnlWZVBMckRJTEUzZ2RkcWNaVy1wdmlpQWJJOFBuNmRDMDRvb2RQNjB0b0U2Y28zc2RGT09WNGg2czFIYVVSYjNzVkFJbEFjMGtaOVBISEV3Y19rSmJESXNfQkVBVnFlVXcwVGFkd00yOFExRUJiaVFxWk5BekFWOURFWTYycmFRM1dGcWpJcV9pX1hRSUNaSVprZEI2dDc1bW9weS1OTFFuci03NThncmZJaVhyUkZmOFVWODJUTjQ4Ukt1Y0Nsa05wazRYd0xwRDJucHVHYy1sR1pjR0c4WE1TVUswYjQ?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-12T08:00:00.000Z",
    "summary": ""
   },
   {
