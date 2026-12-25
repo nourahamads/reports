@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:49:41.554Z",
+ "updated": "2026-12-25T05:55:04.613Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -21,20 +21,20 @@
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 67,
-   "kept": 57
+   "fetched": 66,
+   "kept": 56
   },
   {
    "id": "ip-global-piracy",
    "ok": true,
    "fetched": 100,
-   "kept": 9
+   "kept": 7
   },
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 66,
-   "kept": 47
+   "fetched": 69,
+   "kept": 49
   },
   {
    "id": "labor-local",
@@ -45,15 +45,27 @@
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "kept": 16
   }
  ],
  "items": [
   {
-   "id": "f633fa48f9da",
-   "title": "2 women accused of selling counterfeit goods at Gwinnett County discount store",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmliWjI0dkRzWTZfcF9ZT1ZVNmFuVU5IclBWc1R0QmN1RWlrVXU3cjNxU0xFeHd1dHliLXB4M1NsYnZvTFJOb1VsMFVWTTNoakV3eDZUSk54R2NCTWNVYzltS3Z6WkE4OFpPQnJlTFpaOF9RckZ5ZFVQLXB0Ulk0ZUxySG43Z1c0VnNpQXFVaEF3Mm1Xb0FOeWo3OFhqYklvSm91N2ZOb0xNV3hPSFRWR19QYkVZeEZV?oc=5",
+   "id": "476e02153396",
+   "title": "Clearmind Medicine Inc. (CMND) Stock: Gains 1.38% Following WIPO Wireless EV Charging Registration",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmF5Ni0xUF80SldiZ0hKNEJaTmVURDJXeTctSy1YdEpNZmJDN1hsRVpaQVJ6UXB1OTNsV0Z2WnZyWlUtV0MxVmhrZV9lZThKcWZLdmpxaVEzOWt6UmI0OHFLcnczSkg2QklNN3E0S28xLTdENXpOWS1OdFo3UHI1QVBObFdmUXd5dVN2YzNMaG9qSlRGMWNSX0xmY1FnbXhaUW1NeXdZV3FubXNScWpocHZYUUdmNGVP?oc=5",
+   "source": "Blockonomi",
+   "sourceUrl": "https://blockonomi.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T19:57:43.000Z",
+   "summary": ""
+  },
+  {
+   "id": "169edfec8397",
+   "title": "7,000 suspected counterfeit goods seized from Gwinnett County discount store",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmliWjI0dkRzWTZfcF9ZT1ZVNmFuVU5IclBWc1R0QmN1RWlrVXU3cjNxU0xFeHd1dHliLXB4M1NsYnZvTFJOb1VsMFVWTTNoakV3eDZUSk54R2NCTWNVYzltS3Z6WkE4OFpPQnJlTFpaOF9RckZ5ZFVQLXB0Ulk0ZUxySG43Z1c0VnNpQXFVaEF3Mm1Xb0FOeWo3OFhqYklvSm91N2ZOb0xNV3hPSFRWR19QYkVZeEZV0gHMAUFVX3lxTE5mWDB0RE0teE5sbFF5OC1xN3JwaVV1TDZqTWJBcnBfSmRScjhlcnQ5a2FwNHVkWGgyLU5uQWRZeGlQWkpxNUIwa093V1VTZGplQnVJbWdGUHBsMHNHRnVtQTd4bXJSeEljbS1wMURSUlVNWDZlV1g1NHRDMmZSTkptSmw0a1lNcFByd000NGlQRnlZamxfek5mQ1BXM1ZtSzYtenU3TzdtdlRuMnlWVkhYUjJNeF93VDFhb1dBQ3RLT1FzY0RwM0NlQTZoUA?oc=5",
    "source": "Atlanta News First",
    "sourceUrl": "https://www.atlantanewsfirst.com",
    "scope": "عالمي",
@@ -71,7 +83,7 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T14:22:00.000Z",
+   "date": "2026-12-24T14:03:02.000Z",
    "summary": ""
   },
   {
@@ -255,6 +267,18 @@
    "summary": ""
   },
   {
+   "id": "ced4e8733657",
+   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
+   "source": "THISDAYLIVE",
+   "sourceUrl": "https://www.thisdaylive.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-23T19:47:29.000Z",
+   "summary": ""
+  },
+  {
    "id": "55efce43f83b",
    "title": "إحالة 237 ملفاً إلى النيابة العامة بشأن انتهاكات النظام السعودي المدعو… · أخبار الشرق الأدنى",
    "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNQ29VSUlUYTZRb3IyYTVpV1lsSUFSOWIzcVFoNnhQeHUwSUg3dDdDYkd3SDNXU205RlpFRDRqS2puMEZ5bGJWTllYc2NWLTI3ZmhSNFRnOVNLNk45R1RRMFYtVlBUWERQMTFIU2JJcUdBdmFON1Q0enFRWWFuRW8wNGFwY0xRX2t6SjJXczJSWXFGdUV5RWQyZmp0NzNKM1FodHlOWmtTTXdXaEw0bkllakxwYk8tVlhzTGVrNTUtVkhTTXI1NjJiVm1fMXpTclRPNHp0S3IzRG11Yl9jTGdFRU5lUXhYTnBBV0lBdmJiWlI2THduRklONW9Qdk9iQndwOWpUVGhzbGh3TW1IeURTc2V5UjdLMlRCLUl4WkxFMFRtdi1jSmU3OHlKZXM2ZWZiX1FtZDd6UnA5YjRFYTVHS1pCSVMyVHItNXVYYVVzY2xpUmhXWXRnc0dWRUZYZFdjcGZCaWQxdFNuSTg2eUprQXdWQ0xxb1Q5c2NKbXQ2bC1iVTAyWnFaVlhsWUdUeW9ZSjg4bHJ6VWVqcng1QzZPLXR3SzBBRjkyb2NXMk9waW1xc3AxYkh4OWlfWGxLU3ZsWGtsYm9ELTMxWGhVRGJ5OVIzbVc?oc=5",
@@ -288,30 +312,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-23T17:49:39.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ced4e8733657",
-   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
-   "source": "THISDAYLIVE",
-   "sourceUrl": "https://www.thisdaylive.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T16:14:06.000Z",
-   "summary": ""
-  },
-  {
-   "id": "71b607d167b6",
-   "title": "Moldova is bringing its intellectual property protection into line with EU rules",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0xOLVZXVS1uSGhlSkQ1MTJwSGlIdGRlMHp6cEYycHV1VHRVOW5EM0ZicDJ3a2dFUHpyY3A3cTlrcHkxakI2bThYbVAwbjlFSTR5VGducDhva1EzZTM1RExveGxWTHhEYXJwNklndkp0UUYyTVdaUV9nekxodVYxcG5XamFMaXpNeUxDcUJIbVd0X3B3MUhzYXJ2czRrRFZCeDlmYnpBd3FmYTlmaGhjRw?oc=5",
-   "source": "logos-pres",
-   "sourceUrl": "https://logos-pres.md",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T13:10:52.000Z",
    "summary": ""
   },
   {
@@ -363,18 +363,6 @@
    "summary": ""
   },
   {
-   "id": "dc4b91f6ea44",
-   "title": "Netflix's 'Tantara' Leaked on Illegal Streaming Site",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjdqdXlMbUVxSTlZQXRiblRMbU1sRklFN05TdjJ0WFlha2piX0FhcE1aN0pCaXlEZVRkejlJcGg5eG5TdDNUWjRteEdGMHRXc242SGZlWFVMdVNLdU1BbHVycW1NTk55MnNFOEhqLWUtbVlGM2E0YV9CMXRGV1RsQ2htazR2RjhZdktCcm5n?oc=5",
-   "source": "조선일보",
-   "sourceUrl": "https://www.chosun.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T06:54:40.000Z",
-   "summary": ""
-  },
-  {
    "id": "7680fdc44378",
    "title": "Cocaine to counterfeit goods: Inside peak season for package inspections at a NKY shipping facility",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVzBlNzg4TEZUNU5PQ1JDY3BoTE92QlNDci1NcG5ybTY2Sl91aU9FOHJSajRNdWJkVHpYa0ZtMkdHNEFZcHZoOThXLTlUYVJMOURfNmZlaDNLLVI0SFJqUXVJVEItNGNubnRuUTBjcnFOTVBFaTJZaVBLNi1Qb1NfMjZ1R0NuVkJXdWpoZmg4TlpkWFZDQlBnZjRheTJHMjcwS0hlaUtCLUEzVXlNa2VHOFVzeE8yREtSU0pBdk00LTNUdUpyRUh0UXhvMEdmU1FQNk5jX1RQZ2t0Z0tqZGhMeDBCZmk?oc=5",
@@ -423,15 +411,15 @@
    "summary": ""
   },
   {
-   "id": "a6fe6319ab48",
-   "title": "Lowe's accuses Home Depot of trademark infringement in battle of home improvement giants",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVJDZVM3TmVOWlA1dS1WRWpjX3JMUDN0WlBtOFJ6cm5pNWhJbXF2b1NhekxCZGswNHZES3J4WWR4Z2FyUHJqMEN3YUZfM0xKRzYxZG4xdFJRaG5yejZ2MUlBZlRIMHNNYWJjdC04WThudjc1Y0EtZjVfX0NyZUI2RXJyWnlVWGlicnVN?oc=5",
-   "source": "Queen City News",
-   "sourceUrl": "https://www.qcnews.com",
+   "id": "d941b2f91391",
+   "title": "Lowe’s accuses Home Depot of trademark infringement in battle of home improvement giants",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2RpSHlYZ056VV9fNy1EZ18zNXRUdUJIcG54SE1Ub18wUlpjRlRXVHZTWHM4MGJEQjhqTEw4eERQZWZrWnBpMk9rU21scUVVMDY0eEk1eFozeVhCYThIcXRhdjgxXzdWdXJFSmhMaWhCbUQwZndYTlNLaGpLMGR5UTNxcGNuMEM1b2pXOFBFRmZaYnlHTnhsNWxkd3NFQnh0YWsyN3ZVUVozaWFySWhnTmpaVW5QSk55QUMzaWtHX1pDbF9PbzdLetIBzgFBVV95cUxOOWRfc2g1VnJnZjc4Si00MlU0ejg3c1h2ZlFBWnpIMXVCS0NGUFpCSDN6Nm9fazFMcGdaeVNocTJoWndQM3gtSW94MUpRekJNenpPTW1Qd0k3ckYzVy1PNXJtVHR0RDZsdlBlemQ0aGJna1hGNVdERTNOU0ZCdlNGdGZqdXRsWmt4bHBFbXZWVkxYWTFVRjJLekhjRkd5LVJBSEVzX2ZvTTZ4dW5LRUdnRUo3cXJ3VmktWnJQT1RrYllwNDdoS0pfWTZ1TWN2UQ?oc=5",
+   "source": "WKBN.com",
+   "sourceUrl": "https://www.wkbn.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T20:04:03.000Z",
+   "date": "2026-12-22T20:36:25.000Z",
    "summary": ""
   },
   {
@@ -447,6 +435,18 @@
    "summary": ""
   },
   {
+   "id": "e66ecada6c18",
+   "title": "Protecting Intellectual Property Rights And Copyright Protection Of Digital Content Creators In Nigeria: Examining Ownership, Exploitation And Enforcement Of IP Rights",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPdmpRUGZkVEZYTnBJOU4xMktLWkhwR0lWOFZsU0ZCTmJnTWh6OVVrNXVPWEpWdGFXckVtRWQ1em56aDNXN1JzVXRfdS01TWVsMm1MVHBtUnAyaE9xM25sbmw4dXFWRlJQczZ3ajFWZG0tbEN3MG9Ic3MycFhNbXc3bHc2OC1CVE5BcVZhd2VMMDhTdHdPOE41eFJYWHBTNXFEaXRkbmU3MHlOb0FhcUppUVJJbmZmNXF5RHlSYml4WGtaOExDMFR5Qk9IeENWMXpLdHhfYy1lb1lDcmVZamJpWF80UWZfeDBVSGpZazJWV3hVczI3X1R2VHFxakJ2TGpCYmxPU0xVdk1FZ3VGNGp2enJJYzF6bnZXdVFnUTJqd1VacndPalBNUHZxVncwcEFpX2dJODBXT2lHSnJMNlNPUzJadVBXY1YwQ1hnYnpUZzhFX0E?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-22T15:24:02.000Z",
+   "summary": ""
+  },
+  {
    "id": "dd68483d3365",
    "title": "النيابة العامة: 60 يوماً مهلة للتظلم من قرارات الغرامة أو إغلاق المنشأة",
    "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxPNHk3NVFzS0lybEVJQktXZE9SUTF5LXp6SS1uSnJKdVFEMy03ZEhyc1dkVUFPYTE0YWhzRmZtM0YxMHdYdW9TZEsxNEY5R0UzTWJDZ1dIbUdRMUd4dTBiT3BfcFFUeENLWUVMSDhnd015Y1hGdTJhbmZibnp0NjFQTFBlWHExdV9xNTFuQkYyMzFSMUZQRVVsdVZ6di1iRTJiR1NkVFNobnl6OU9FVExlVGhoYlJ2UTg2aE5kZ09aUE40WllCVDA5MWRETnpFS1RSaTJ6cXFxWi01TnJ6cUtNQTloWlVKUzRzV3RVSDU2eXVZRERkb1VNb0xpcUtFZ09VS29zSm4tamxkdVp0d1psQm5kc1d2YXRLTTVlbnJjWXI4a2pQTXBLODJCS3NZWXJnYXEydEhyWGhON1ZlLXJEZnppX2Zrb1FtVDVVXy1ISmI1SVlJYlh3YXRyeVVLNmt4NFJEOUlGOEFSc2ZLTVoxR2d6eV8wVVlzeldSVktfZUhhWUQ4Sktoa0tHVkxsNXkxODJSQ0JVOWxWRUY4eUdXNzB5V3lmVHJma2pmQ0JhenpmSnloQWZJcVRmMXJheXpoaEpKY1BFcnYweUZ4ZnJJUHliQ243OGVTREVLM2dRZExQc0QzNkNPb2tSVjlNT3RxRHhRbTBEbFFKdDhlQzBqRGZiY21ZWTVXQ1JEU0dOM0pEbzN6TnlmVm5yMHB2WWtacFRzUHBsaTc5RmhRSHQ5MXhLTkpvZ28xejFTU0lFeTZPRXZKRXRMTlNna2V3QTF0Y3V6T05Cd29JczdiVTVoUHFWWWpWcGl0RE9mdHJOd1N3WDFNWFNkSkV6d0NyZ1ItTUVGdFhqWUtBV0xKRUFNZldobmthWi1HUUR0NXZtU1k5WFhoZE5HLXNNc2dWZTBCdnJ6THlfdmJNa3dQOGdJ0gFTQVVfeXFMT1NqWmREU1oxSWlYamNxb1Z6ZWkxaGpRSXpiRjRsd01PanlYR1ZZRWNlYlhNT3FhajRDTEdleUdhcjFlV0N6dWs0cFdtcmstLXdidUE?oc=5",
@@ -456,6 +456,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-22T08:58:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4385c3138fcd",
+   "title": "عقد الاجتماع الأول لفريق العمل القانوني الفني لبراءات الاختراع بدول مجلس التعاون",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qWHBjZGdxeXpGcjU4UXVzYURXZkoxQWY4allfUFhVWjVTZ3d2cks0NGdtX0oyY0o0M1FLRmRpcEVGOEU4MWJPS2FmRkFQYXRiMEExdjZJQlBCNzlsUnZDcV8xbVR1ZGVNZzBBTkJRcWVLUzJUeTVObVRiYw?oc=5",
+   "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
+   "sourceUrl": "https://www.gcc-sg.org",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-22T08:00:31.000Z",
    "summary": ""
   },
   {
@@ -588,18 +600,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-17T09:41:54.000Z",
-   "summary": ""
-  },
-  {
-   "id": "f96f48401b19",
-   "title": "\"السعودية للكهرباء\" تسجل 8 طلبات براءات اختراع من خلال \"حاضنة طاقة الابتكار\"",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQa19CTnRaTzNMQWhCYnptWmMzTXVYRHRkeWJSR1NKSmtUYjMxVXMwb29UUkN4cHJGQ2JiU3dvRDJLTkE1MVlZcjBZYm9hRHlRQlMtd1ROU21hSXVmV3MtVjAxOGlyRnBueFIwb1JNbkRZa1NoMko2cXk5cFZZRm5IcmVsWlJVWjVwZVBYWF9GTlg5amNXWTNzb0M2RXFjRl9WVEpfUU9aeFFMTEI5VVFJZG9vZVdiYlBSYnljQ296ODI2cEpuYWJsUEFtLW1iMlF0RmJQOUNiemF2UG1nbExWSVN3cFdZc3BMQUhuci1taFdnaHZzVllzTmtrSThuODQ0d20tQXpR?oc=5",
-   "source": "صحيفة مال",
-   "sourceUrl": "https://maaal.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-16T19:44:59.000Z",
    "summary": ""
   },
   {
