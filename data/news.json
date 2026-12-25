@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:55:04.613Z",
+ "updated": "2026-12-25T13:40:09.154Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,20 +9,20 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 62,
-   "kept": 11
+   "fetched": 61,
+   "kept": 9
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 62,
+   "fetched": 65,
    "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 66,
-   "kept": 56
+   "fetched": 62,
+   "kept": 53
   },
   {
    "id": "ip-global-piracy",
@@ -33,23 +33,35 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 69,
-   "kept": 49
+   "fetched": 67,
+   "kept": 48
   },
   {
    "id": "labor-local",
    "ok": true,
    "fetched": 63,
-   "kept": 6
+   "kept": 5
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 66,
-   "kept": 16
+   "fetched": 68,
+   "kept": 18
   }
  ],
  "items": [
+  {
+   "id": "83dffdafb0e9",
+   "title": "النيابة تواجه 3 سيدات بتهمة سرقة الفتيات بالمواصلات في حلوان",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BN2xLVFh4em1Nd2FVRmNFRU5uNEJXOUotZm91cklMVms4cHRkcUw2THdhU0pSWG5YNVBPa0xfazU5Q0dMUklaMXY2bVdDNTg?oc=5",
+   "source": "إقرأ نيوز",
+   "sourceUrl": "https://www.iqraa.news",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-25T13:09:10.000Z",
+   "summary": ""
+  },
   {
    "id": "476e02153396",
    "title": "Clearmind Medicine Inc. (CMND) Stock: Gains 1.38% Following WIPO Wireless EV Charging Registration",
@@ -60,6 +72,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-24T19:57:43.000Z",
+   "summary": ""
+  },
+  {
+   "id": "41e90772010a",
+   "title": "السعودية تعزز العدالة الجنائية بأول استراتيجية للنيابة العامة",
+   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOYzZHNkdqcnRlaGlocEtSbG9ZUXIwT2lXZlJ1NmpGR0dPaFpnZkhJbUlOT2xodWZsZDhnYWVOMWxTMVZPbDk5WlllZVRFdUQxYmZISXFKTURaalRTZ1I4d2IzYWhvbTMyQl9aVjRGWnV1ZlRKa0xzelZ6MDFnblFLVmNfeHhXUnBPUXNCY20xRnA5QjNqWU02TkVFajZtLUt6eUhEdFlIV3pSVFZKelBVdVRLSWxWTmRzVm5oNTFkeXdPa1NKbHhOanhvN0VTay1FbmgtQ3k1bVRSODlJUVFSRjBXNk5QZEdBT1NpclVWVkhONERjN3VPOTBkeEQwblVqZDdzS2U2bHZoU2NBV2c4c2RHamhVdHlUV1dPaGVmWGpuRzQwa3IyQ3lVSDVRbjdKdTJCMDJubTJsLU9Jb0YtU1FLZUViMVFDTk1XSEdmZi1lQXBEN0R4OXoxRnJVOUtxclRoVi1fR3FkbmpFRmFWRlN2SXdER1RjSTVBaUVtZzFPcW5PcThYQ3pteGdWS0dhbk1IODd3NjBacUZsZDBtd0szWnZ5TTFJRWZCRmp0Z3NlbEhybVI4TVdPcmU3S0hrdDZOZXZyZ29iaVFDWE93YnM5eHQyMXRSY25UZ3NVR09zQi1hWU5MY1huQ3hnQmVNLS1ZLXVjWUNJTVZsVkNwM092RjQ5Mlprejh3eXZleHQ5U2dyN0pjaC1EZ2dPTXEwWFBwaVJkalptbWdnMW5wZ1JBaHdMN18yTThrZ1hWNnBmWkVMSXJGZ0xKaFZndi10Q1I1UDVwMlVMNjhkMFl0X0NnejcxSG9HVkVSbkxpRG9XSGhXVzdUN3pkdFBqRUhkdmY1dExZamllY1EwcVE?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-24T17:41:20.000Z",
    "summary": ""
   },
   {
@@ -327,18 +351,6 @@
    "summary": ""
   },
   {
-   "id": "41e90772010a",
-   "title": "السعودية تعزز العدالة الجنائية بأول استراتيجية للنيابة العامة",
-   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOYzZHNkdqcnRlaGlocEtSbG9ZUXIwT2lXZlJ1NmpGR0dPaFpnZkhJbUlOT2xodWZsZDhnYWVOMWxTMVZPbDk5WlllZVRFdUQxYmZISXFKTURaalRTZ1I4d2IzYWhvbTMyQl9aVjRGWnV1ZlRKa0xzelZ6MDFnblFLVmNfeHhXUnBPUXNCY20xRnA5QjNqWU02TkVFajZtLUt6eUhEdFlIV3pSVFZKelBVdVRLSWxWTmRzVm5oNTFkeXdPa1NKbHhOanhvN0VTay1FbmgtQ3k1bVRSODlJUVFSRjBXNk5QZEdBT1NpclVWVkhONERjN3VPOTBkeEQwblVqZDdzS2U2bHZoU2NBV2c4c2RHamhVdHlUV1dPaGVmWGpuRzQwa3IyQ3lVSDVRbjdKdTJCMDJubTJsLU9Jb0YtU1FLZUViMVFDTk1XSEdmZi1lQXBEN0R4OXoxRnJVOUtxclRoVi1fR3FkbmpFRmFWRlN2SXdER1RjSTVBaUVtZzFPcW5PcThYQ3pteGdWS0dhbk1IODd3NjBacUZsZDBtd0szWnZ5TTFJRWZCRmp0Z3NlbEhybVI4TVdPcmU3S0hrdDZOZXZyZ29iaVFDWE93YnM5eHQyMXRSY25UZ3NVR09zQi1hWU5MY1huQ3hnQmVNLS1ZLXVjWUNJTVZsVkNwM092RjQ5Mlprejh3eXZleHQ5U2dyN0pjaC1EZ2dPTXEwWFBwaVJkalptbWdnMW5wZ1JBaHdMN18yTThrZ1hWNnBmWkVMSXJGZ0xKaFZndi10Q1I1UDVwMlVMNjhkMFl0X0NnejcxSG9HVkVSbkxpRG9XSGhXVzdUN3pkdFBqRUhkdmY1dExZamllY1EwcVE?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-23T10:21:05.000Z",
-   "summary": ""
-  },
-  {
    "id": "338b0ba5bcd8",
    "title": "Scott Itepu targets intellectual property protection, research commercialisation in Africa",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkVYZUdxRzBYVElUczdSV3FqZHFtblRZN0o0S0pxZVVHX3B4SGlHcDJvUXlMU1J5NTNpbktyWjcwWkpTQ3BGc2pacTE2NEQzVGlkMVNMRTVfU1RvQTctdTZpZ3lSRDJWVk4ydWlDVHFXaWd0YnVmdjNmNG4tbVNFV3M4YnZzRVBuWGlWZy11YXNuQkJpUDNVR1AwSV94SV9pVXRKOFBHa2xFenlJcC1RX2REeVl3cmFlNEF6ZWVLa05Md1Z30gHKAUFVX3lxTE5IYzFVeXo4RTl3ZDNFZWpGck1yREFHRVpTSDNZVjlINGZjNXR1d0xTdGRmbUo3V0pKa1pyVlkycXVpa1NvUURqc2JJUk9JY1FTQmdvTXl5WFJwYlJycjljR3ZTMEV3NlhNaGxubGZocWhHb0E3RDJ0bFl1Qm4yeGpGaWQ0MkdpMFVIbFFGTWc1ZWh5cEhZeFNPUktaUFIxeGI1UFJLZVVFZGttR2dXbV84ckhmRlZ4MDEtNC1sTWt5NVQ3TnBrcmoyb0E?oc=5",
@@ -411,15 +423,15 @@
    "summary": ""
   },
   {
-   "id": "d941b2f91391",
-   "title": "Lowe’s accuses Home Depot of trademark infringement in battle of home improvement giants",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2RpSHlYZ056VV9fNy1EZ18zNXRUdUJIcG54SE1Ub18wUlpjRlRXVHZTWHM4MGJEQjhqTEw4eERQZWZrWnBpMk9rU21scUVVMDY0eEk1eFozeVhCYThIcXRhdjgxXzdWdXJFSmhMaWhCbUQwZndYTlNLaGpLMGR5UTNxcGNuMEM1b2pXOFBFRmZaYnlHTnhsNWxkd3NFQnh0YWsyN3ZVUVozaWFySWhnTmpaVW5QSk55QUMzaWtHX1pDbF9PbzdLetIBzgFBVV95cUxOOWRfc2g1VnJnZjc4Si00MlU0ejg3c1h2ZlFBWnpIMXVCS0NGUFpCSDN6Nm9fazFMcGdaeVNocTJoWndQM3gtSW94MUpRekJNenpPTW1Qd0k3ckYzVy1PNXJtVHR0RDZsdlBlemQ0aGJna1hGNVdERTNOU0ZCdlNGdGZqdXRsWmt4bHBFbXZWVkxYWTFVRjJLekhjRkd5LVJBSEVzX2ZvTTZ4dW5LRUdnRUo3cXJ3VmktWnJQT1RrYllwNDdoS0pfWTZ1TWN2UQ?oc=5",
-   "source": "WKBN.com",
-   "sourceUrl": "https://www.wkbn.com",
+   "id": "a6fe6319ab48",
+   "title": "Lowe's accuses Home Depot of trademark infringement in battle of home improvement giants",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVJDZVM3TmVOWlA1dS1WRWpjX3JMUDN0WlBtOFJ6cm5pNWhJbXF2b1NhekxCZGswNHZES3J4WWR4Z2FyUHJqMEN3YUZfM0xKRzYxZG4xdFJRaG5yejZ2MUlBZlRIMHNNYWJjdC04WThudjc1Y0EtZjVfX0NyZUI2RXJyWnlVWGlicnVN?oc=5",
+   "source": "Queen City News",
+   "sourceUrl": "https://www.qcnews.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T20:36:25.000Z",
+   "date": "2026-12-22T20:04:03.000Z",
    "summary": ""
   },
   {
@@ -456,18 +468,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-22T08:58:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4385c3138fcd",
-   "title": "عقد الاجتماع الأول لفريق العمل القانوني الفني لبراءات الاختراع بدول مجلس التعاون",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qWHBjZGdxeXpGcjU4UXVzYURXZkoxQWY4allfUFhVWjVTZ3d2cks0NGdtX0oyY0o0M1FLRmRpcEVGOEU4MWJPS2FmRkFQYXRiMEExdjZJQlBCNzlsUnZDcV8xbVR1ZGVNZzBBTkJRcWVLUzJUeTVObVRiYw?oc=5",
-   "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
-   "sourceUrl": "https://www.gcc-sg.org",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T08:00:31.000Z",
    "summary": ""
   },
   {
@@ -519,18 +519,6 @@
    "summary": ""
   },
   {
-   "id": "4cc63f44645d",
-   "title": "تنفيذي سعودي ضمن أبرز 100 شخصية مؤثرة في مستقبل اقتصادات الملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOYUhRbGFBcVllM01Ka29kUlVlNEp1UkJaTElKT1hKSU93c2ZHZUZJelRPekx4Ym52dG9SQ3VfWEpPeUZDZW1vVUE4NkZscWtZcnF2M3ZKRWhRMkFIVUptWjZZX2ZVUWo5NmZ5SW41czFfTldHR0hSLVh3YUFkaUxiV3paRmQ0Rm82WHU1UmJLZWdvVFJHMjItS0Itckl5U0VtdE5VMWMzaXk1aVpWME1HMlNVTWNISUpxYjJIWnZoU281WlZyTW9xTXduYWJIdWswOEJMcFVhLTA0LTM5c0VmQWdBYzNWMHB4Q0M5WWpZZnRpVVNyUnpadGdxMGFEekNEMENjbTBlTzF2SDZhUDkwNXBMT25CR0RhWUxDUXpwQklXcWRvbm5OOEdxOS1tR1NuWlhSbDllRXVneXdsTmx0VEs2RTlTVnVDN2FaSEhNWjYycDJmQTFDRU8wTDRTNXpBMTYwNDJaVmlsT1h5Y2RJczJuR1lyR3VyY1pRbHVTNEN4TmdFaGx0MUhzR1NTeXJwc215dE5GVzlsaGdKelZzdExiaGU3bE5PM2Zuc0ZfYVFJZlppZlhmMmlGVl9fOHZSMXFKTmU1TkFkTVNIZ2M3ZE1YLVdwNlMwTktwQ05kRXUzRG5FVm1pOC1OQTBGeDBmM2twTUNiSVg2c3A1MXVJZmZMVmdjLXgyRmttWm5uQjFrLUZyS2d0ZWJoU2NzcktXRFJCd3lic3FoNFJXZ3ZXdHFkQXJpLVpZeEVFYkdxblVqMW1uUnhqSnAwVmZsQml4c1RzdXBMNFRIckt5VHpPMg?oc=5",
-   "source": "الاقتصادية",
-   "sourceUrl": "https://www.aleqt.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-21T06:15:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "b09695276d19",
    "title": "إحالة مواطن إلى النيابة العامة لنقله مخالفين لنظام أمن الحدود في جازان",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01NGZqWjNaa05GREVMd1Y1S1ZYTHQzcmwtMlhLU0VmOWRyWVU1Q0VyRzBCNlZFVms5NlZicXc1TWFjSUVVSkJCVTFsMXRUSmRG?oc=5",
@@ -540,6 +528,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-20T02:22:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ac162430e0d8",
+   "title": "الهيئة السعودية للملكية الفكرية تشارك في معرض الرياض الدولي للكتاب لأول مرة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ob21QRDRPQlpnUkpCcHRIRzJxVmtQZXZ3MmxjYkFWNk9jSU5NR283OEgxRHRQelFRa0RVVGZfd2FpOFkxc0k0?oc=5",
+   "source": "صحيفة الشمال الإلكترونية",
+   "sourceUrl": "https://www.alshaamal.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-19T16:25:56.000Z",
    "summary": ""
   },
   {
@@ -639,6 +639,18 @@
    "summary": ""
   },
   {
+   "id": "98c6fbe0a524",
+   "title": "النائب العام: إستراتيجية تطوير المرفق العدلي تمثل إطاراً شاملاً للمكتسبات التشريعية والقضائية",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tTUNHbDY1UGxHV0UxZnBXeXB6ZlZrbXMxeUZDNlhCZTl4WnZPZjFmbGxfUFlVRzJzeUgtUXYycWpuRXVaRnJDdHB6ZHlFakZIcVHSAVRBVV95cUxQbG02YXp1T1hySkdVZWRkN1F6NkdsclA1dGxYakxGeTZ6M3hBc3BwWWhkZDJLWnBFdVVzT1IyY2RDaUZJRXBKNnpRaGV3WXhZMERsSjc?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-15T08:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "75cc330dc2ec",
    "title": "النائب العام يؤكد دور قيادات النيابات في تنفيذ استراتيجية 2027-2030 ويشدد على صون الحقوق وتعزيز العدالة",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pa1pYTFZKYU5ESWpFeWRJOVNWcFdlMVdsVVJyR2dvbjFHbXl0UzQzTmJVcEV5R0p1QXVLMGZOMmxtNEk4X1h5U1k1cVV2SjIt?oc=5",
@@ -699,30 +711,6 @@
    "summary": ""
   },
   {
-   "id": "c9bb6d7b2425",
-   "title": "مؤتمر الرياض للفلسفة يناقش تأثير الذكاء الاصطناعي على الملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQaXk1cllQS0lHVWI5MFhobFFxYXRVVllrcFlLSHU2ZThydjhWamhHQnZsdDAwMHg4T2o0WGRWVVZGaFNYSGFEWmZzMWhFYVE3UU1ieV9pZWlIYVlzal9JYnE0SXdpUEwxZlhZNDBGNHRRcnE3NHF4YWx4TWpuWlQwMUVIYUFZTGtndkZmRktacGdMNXA5SW1vYlZ6bnBKY0JsRkF2RG1QUTNWYVhkRTlyQlhQLUdOS0F3MEFwZmd6cXlheTg4TUdTQkFLcE9jckMzQ2ctbE5IOEw0VVZoaTkwLWd3a19HTWhtZVgzQnZtMDR4ck1Iei1SMU9KVk8zemVVRlY0Nnd3UnpzQmFMZ3lKOE1QT1hRX0s3dFBUdlZRN25xRkFIejFpY0EyaVBBc2JobzY1elhfZ3RYTnlGWVQ5NGdabWE4dDQxUHZTZXJabzRrSFFRVVBkV2VTUDVrWWRPSHZ5YkMtdHFwSnJNWWNvQVlsLV9McmwwV2JHUmRWQUVwLVUwdmJIRGpHSV85cXFpVzhhVUdzd1Q2cEFDbHZJY1VNc1pDeXE3YXRlX1ZyOXZTRUU0VG9vT3Z1Vm9jTG9vYjk3MW9EbEJiZnBHaUEyMHI4LUpLOVpvcThvSmJUTHZrU2tJbU9ld3dXMGVmSkR4UGx2cE93YVRiWnI4bWZJWU8tOFRYdDh4ci0ySHlIS3FUSkdBMzdWYllaTUYtV1VOWVVGOHgzclpNcllGZE1jd2gwWTJoa21Qakk5RVFDc0JVbnVvdnRhTm95SW55Vk1SNFRtTWQ4TWZoU3I4Rjk0QXJrcG5ITkwwVzRTbFZtUGdvWEh2aVBIcUNxVEM4b0JCQ3Fvc2E3NFBHVjRFbGdPVk9mMkNQTjZVNnJBN0xYS04xLUhUc3FUQVU5bUhDeWU0LU1nQW44cVpaMXltQ1Y4OWVMdnhURGR4NXfSAVNBVV95cUxPdDVxcFVTcW80LWhZcXMyWkNTdGFHMzItREh1TXBYeXpmbWM5SnotWHBqX1AyMFdyUnRsRHdjeXlrMEFQbllKOXBDNEhnRDRuaVhhOA?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-13T20:45:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "13524694ce46",
-   "title": "النيابة العامة السعودية تطلق \"رصين\" لدعم الأعمال القانونية بالذكاء الاصطناعي",
-   "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNbmJhODE5WnlsWGJmRVBFVWw1RDhFYVpLdTZKWERMRnZmaExEU2ttc29UdnU0cHppb2UyUW93SkRfZ1dWOWQ2SXBUV0NadWVrajRPbVlMOExSaUNDQ3QzenFieWRvNnV3X3BMQ09PRTRWZEpodkVKLWZLYTQzRjZvSlNOZ1FXOEpzV1NRTTYxR3QtSnBUZ29OWnZ2MXJLTkN6NTU0cjRiYklCTHZBdkFGOGxpNjhpbG1lbC1qX1NXOVJldW1MMWRnYXBXY05MYk5PWFhHQWtNelJMR0JnV0k0M0lUXzJYZXpoVkNLRkhTVndhby1SRklaUFpLQTJVMGJDMTItMWowOG10MGdMVzBJS3JLRUdIaE5WRmZEUTlSTHk2bjB3c195YjVPVFJ2b2Y3R2drN2tSUjJ1aUVUNkRLSC1VYUdEVGJyR3FQbmVFNU5iMFpROEdfMHFBZmZKMzJLZ3VEbHVXbUVpZWxjbTN3dmVkMEpUaVlQcDFkaW9pVGt5enh6Vm1MelFMNWJmamozTm9XTFhMVXNqRHRvY0FTZjJpZC1GUFVQSWRvZnEtMlRxQWdBbjVDZTlzaGRCMFc5aWwwUE9SOE9oYUZyMTNGeXVLdDB3YlZYSzZwZGRpOHdqdG1GQVRydk1BTG5yYUQ3TjFHLUF4dnhLOUNhQzdkT3gwSHpXYnVBWEwxR3d0SVNnQnNTUXZjSllyaHc3VE5sb18tODViMG1ySjNHNmRLWmRRY0p5c0d5RHBWWC1VYlplU040dnlESFNKVGpVT3V5dDRjcnZpZzVmVDJBNmd2WdIB9wRBVV95cUxNOFU2dkJJNEE4c3NRQVgtRVpMbXl4dXdlTnJ3c3Fyc1hvdHFkRTRRVUg2dzIwOVJNSV9JekN6RUpGUFFLRkk3cEEzdE5EVGJBZzZtc05vN0FIUUtFd2NaaGlGUGgzMTZCMUVGcG1Pb0xjOTNPWmluOEZva2JXdFNaRFJMamxJaEhTVVpBTi1uTUFWNTZTRVJmN1BtbDNyUmVBWWlVSDN6TjU3aGIyTnhXR19FQ0xOSHRlTDcxa19wWGZTZHNKYXBsNEpDeU41R1FYX0NBMG1oRHRyMUFFM2NqWVBpVXNiaE1uWWZyakhFSFlUUm9QTElKLVo1NUl0UGVQTUZaNkdZVWNZemw3MEVDMG1OcExydFFnVWpaWll5ZU9YQ3ltLUl2NjJMMTg5djI2LVJ0TndWcTBITTFtWHJmT2k0TUVqTWV3ZFNXbDQ4Tl9UMDR3aVBVSDA3QkZzY3BKa0o4dnJNQTNBQTFVQTV6Y21KbUp0UDVpeG9sTHJ2R0RNMXRyRFZYT3VscEowcjlvblBUdVUxb1A3WDFDUlM2Ym5mU1JuR2ZRRm9jbi11cnN3QWhsZ24wS2t0MU1XLUNqT09wcTNSbWZMdHlQUkhZRVkwcDZxd0xwVjlYN3Y1dGl3X2tycGRSd3pJRjZud3hOTzZaNWNMN2I3RzhfNEpSYVM1anBYMnFmcHFDZFluUGdvLV9VUGJ0NW9CVWxZRkR2ck9kd2VHWndvTkxXa2NoajU4aEFiRVpDVlY3T2R4TFByY0MzQTk3T283YVFJN1FRTGhGdzJoNkNGZ2RDYXJ5aDhJM052QkFON2lRdEZYcmVoQmc1eXNN?oc=5",
-   "source": "الحدث",
-   "sourceUrl": "https://www.alhadath.net",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-13T14:43:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "cd148a0c73c7",
    "title": "الموارد البشرية السعودية توضح شروط انتقال الوافدين إلى صاحب عمل جديد دون موافقة صاحب العمل الحالي",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85cTZ6UnR4N3RLa1U0NXdFbFZ2ZE5PYkZqeGxhY0RHQ0loaG80N1lxY3luYXpzeFB1RHZnSW8yZDRrVTkxRjVmV3FYZmlqRWFvcEEycGI4Tk45N3dMb0JTeWV3UThRTWl6LTQ4VmdwVndhUEx4YmQwaWxuNA?oc=5",
@@ -747,15 +735,15 @@
    "summary": ""
   },
   {
-   "id": "0292ed4d84b2",
-   "title": "السعودية.. الموارد البشرية توضح شروط إصدار تأشيرة بديلة للعمالة المنزلية والإعفاء من رسوم التأشيرة البالغة 2000 ريال",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PMWVCdl9QblZJNTRSQ2tQb2dQNXFHQTluT00xYmxvbmVZakN4ZEs2OHktVm4tdmFqZURiX2ZYc1owRm5YNmhod1NfVTVqOFozdk5hZk9jazA2a0dQT1ZkdlRVdlhaSy0tZy1DZ1RheFpaNmdZeFdpdktDVQ?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
+   "id": "5a1c7ef55984",
+   "title": "النيابة العامة السعودية تطلق \"رصين\" لدعم الأعمال القانونية بالذكاء الاصطناعي",
+   "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQQjRiRVBBeGgwWnpqRjJYYkFYWFNpY200TjFHS0FYTkhBbDhEZEFnOUZXa1VXYk8zcm8xckNoQzBWM3VnZTlZQU5QTkg5MVBwc3VoXzNqVGFFX1VBaUNHNFVMR1phcnpLU21fdGhfSDFfQkZPaUNWQjY5bkJiOUI5dzhYSmxnc0RRYzNoaXZDSTdGU0ZXa0hmaU1OV1pLcm51SHFYczVmcXlGM3JIZ3l2RlJPdWgtZjQyTnoyY2JsTjc4aUljQ0YxZ3Nucms4RzFmUUxZWjM5TzNrQjMxWWpqX0RpTGw4UTNvdkJXcnRoVXZKdF9qTmdHSnA2cHpMeFlTeHppeDVWWXFQTHZVRlVlRjduQnBGWXo5TTZsblpvV1pPOVZ2T0tSQ2UzMnU5d3dKTEZqQ2VMSHJONVRnMXNiNVo3YVZqVXJPZnItOVhGUm0zcXFuS2hRTWZQa2JwWTA4Y0p0dTB4R0lyV3czbUNuMzNYWUM0a2VMWWdCdjVJeF9PMVBxQzc4MzhTLUNWUDV6YnRJSmJ4bUlWOEI4LUV6WUNBdXNGMW1UeEFiVGROcTBKSVRSTFVVT3NCa0VyU1M0YlZseGxGZ3VxS285YllzVEFYQ050QVo0WlZ0RldUbjBmd084OEFtUkFTUFo4UTk5MXl1ZE05ajVqRXl3bnBraDEtQUZnNGY4eThIOC16UWFNUkpfSWFoTWxjWE9fcFBRWm1DbHliUjlqU3Q5bG5RbEpIT2xodE9ZOEZlREdUenNqZ2UwYW5MNWdteENFOG9FdE1kam92YVllZHNpc3FuWE9wOW9LT2VPc2FhV2Y4QTBKd9IB9wRBVV95cUxNOFU2dkJJNEE4c3NRQVgtRVpMbXl4dXdlTnJ3c3Fyc1hvdHFkRTRRVUg2dzIwOVJNSV9JekN6RUpGUFFLRkk3cEEzdE5EVGJBZzZtc05vN0FIUUtFd2NaaGlGUGgzMTZCMUVGcG1Pb0xjOTNPWmluOEZva2JXdFNaRFJMamxJaEhTVVpBTi1uTUFWNTZTRVJmN1BtbDNyUmVBWWlVSDN6TjU3aGIyTnhXR19FQ0xOSHRlTDcxa19wWGZTZHNKYXBsNEpDeU41R1FYX0NBMG1oRHRyMUFFM2NqWVBpVXNiaE1uWWZyakhFSFlUUm9QTElKLVo1NUl0UGVQTUZaNkdZVWNZemw3MEVDMG1OcExydFFnVWpaWll5ZU9YQ3ltLUl2NjJMMTg5djI2LVJ0TndWcTBITTFtWHJmT2k0TUVqTWV3ZFNXbDQ4Tl9UMDR3aVBVSDA3QkZzY3BKa0o4dnJNQTNBQTFVQTV6Y21KbUp0UDVpeG9sTHJ2R0RNMXRyRFZYT3VscEowcjlvblBUdVUxb1A3WDFDUlM2Ym5mU1JuR2ZRRm9jbi11cnN3QWhsZ24wS2t0MU1XLUNqT09wcTNSbWZMdHlQUkhZRVkwcDZxd0xwVjlYN3Y1dGl3X2tycGRSd3pJRjZud3hOTzZaNWNMN2I3RzhfNEpSYVM1anBYMnFmcHFDZFluUGdvLV9VUGJ0NW9CVWxZRkR2ck9kd2VHWndvTkxXa2NoajU4aEFiRVpDVlY3T2R4TFByY0MzQTk3T283YVFJN1FRTGhGdzJoNkNGZ2RDYXJ5aDhJM052QkFON2lRdEZYcmVoQmc1eXNN?oc=5",
+   "source": "العربية",
+   "sourceUrl": "https://www.alarabiya.net",
    "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-11T06:09:06.000Z",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-13T08:00:00.000Z",
    "summary": ""
   },
   {
