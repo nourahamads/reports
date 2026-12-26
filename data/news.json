@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:56:31.581Z",
+ "updated": "2026-12-26T21:45:31.419Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,20 +9,20 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 64,
-   "kept": 11
+   "fetched": 68,
+   "kept": 12
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 61,
-   "kept": 1
+   "fetched": 63,
+   "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 59,
-   "kept": 50
+   "fetched": 61,
+   "kept": 53
   },
   {
    "id": "ip-global-piracy",
@@ -33,23 +33,59 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 62,
-   "kept": 42
+   "fetched": 60,
+   "kept": 40
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 65,
-   "kept": 5
+   "fetched": 64,
+   "kept": 7
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 67,
+   "fetched": 65,
    "kept": 16
   }
  ],
  "items": [
+  {
+   "id": "f31d4451cdec",
+   "title": "Nigerian Publishers Association Calls for Stronger Copyright Protection, Action Against Book Piracy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUk5Ub3lKNXo5eXNUalU0eWFlRWRzaDZJNnZSeXFlaWdUQ2JHLUpzYnRJN19KazJGMUFWWnYzbng5SzMyOGljc0FRaDJ2ZFhNM3pFejNnYlZpaV9nb3BKMkNnUUZmU3hQSWRzSjBQemxNdlJmR3R6OS02VE1YRnFlTWM1NXlPcXNlR0g0ODFRazlIRnd2QmJUM21qSFdDS0oyWDZ3MmxtUGJtR0J6a3V6RlhwTV9fQXc5SG4tbjU2MEhoREt1TjdJ?oc=5",
+   "source": "Freedom Online",
+   "sourceUrl": "https://freedomonline.com.ng",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-26T18:22:30.000Z",
+   "summary": ""
+  },
+  {
+   "id": "00d248b374cb",
+   "title": "Keringkam artisans seek intellectual property protection to preserve heritage",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnJ6c3dNbEFxR0FETFV6WG5xYUpZWnNHUnFZSHdncWVpeVF3cWdHZ3VQMlhMOTZlRHQxR2hpaUFKX3VqMk1lNXJPbmc3cUMxeGpsd2xhd2FmRFE4OGhCMHhwUXIyWW1qbkFjSW9IYmZIVmQzcHc1SHhGUXZtb0ZvM05xcmFUSmVnaW80NG9ORUtBWUxrWHFrZWVNbXltX2lmcTdHTTVUZWhNaWRVb2Vqb3BSQml4djlhcFhUNlJIc1hyOXFWTFhmaHAxTDVuR09MRTZFWW9R?oc=5",
+   "source": "Sinar Daily",
+   "sourceUrl": "https://www.sinardaily.my",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-26T17:04:47.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5995b11ccc2f",
+   "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
+   "source": "صحيفة درة الالكترونية",
+   "sourceUrl": "https://dora.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-26T14:45:44.000Z",
+   "summary": ""
+  },
   {
    "id": "7fa98b8f4864",
    "title": "وزير السياحة والآثار يقرر إنشاء وحدة لحماية حقوق الملكية الفكرية للمتاحف والمواقع الأثرية",
@@ -59,7 +95,7 @@
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T11:36:08.000Z",
+   "date": "2026-12-26T11:50:25.000Z",
    "summary": ""
   },
   {
@@ -75,15 +111,15 @@
    "summary": ""
   },
   {
-   "id": "00d248b374cb",
-   "title": "Keringkam artisans seek intellectual property protection to preserve heritage",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnJ6c3dNbEFxR0FETFV6WG5xYUpZWnNHUnFZSHdncWVpeVF3cWdHZ3VQMlhMOTZlRHQxR2hpaUFKX3VqMk1lNXJPbmc3cUMxeGpsd2xhd2FmRFE4OGhCMHhwUXIyWW1qbkFjSW9IYmZIVmQzcHc1SHhGUXZtb0ZvM05xcmFUSmVnaW80NG9ORUtBWUxrWHFrZWVNbXltX2lmcTdHTTVUZWhNaWRVb2Vqb3BSQml4djlhcFhUNlJIc1hyOXFWTFhmaHAxTDVuR09MRTZFWW9R?oc=5",
-   "source": "Sinar Daily",
-   "sourceUrl": "https://www.sinardaily.my",
-   "scope": "عالمي",
+   "id": "36996613da7f",
+   "title": "«هيئة الكتاب» تسجل علاماتها رسميًا لدى جهاز الملكية الفكرية.. وتحذر من استخدام اسمها",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxONExHTnM4eXpTOHJ5dlFzNVFYeDhONTV3dFFhcVAzRl8wV2tCLVcwMkJyUHdvUjNodjV4ZUhzM0tXUXB4LS1HS3Rsem15NFNSNzJldUdTc2VmOEcxSkF2WXdvLWY4R3lDVHpOS0IxbllzN1E3VE1kal91LTBjRHRuSEpOVktua2ZCQ2tJUkZ0THprNmVra2E0d1N1SVhCUlNWVlJwTWJVUEVOWkJMNnlIdlRGTTlaNjdvbnRNV0l1anR1SkRMU3Vma2VGc1pIMVRsWkMtaTh1LWVDN1pkWWROcVhQQThQdE5VbE10M3Yta1BlbE16R0VHakVfbndQSloycnJLRkdpTjVIcHk4cy1hYk1GNTIteDZsWlc4YlBPcHNQOFJHMGI2ZnlTTHBWazlxV05oUXgxNEtaTFNGMUJkeF9BSDlPMFNUWURjVTdybmpFU1huN3pRZEpXamRicmJ1QXRIakhGWG5KZ1k1Z193YQ?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "sourceUrl": "https://akhbarelyom.com",
+   "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T03:09:55.000Z",
+   "date": "2026-12-25T18:13:29.000Z",
    "summary": ""
   },
   {
@@ -159,18 +195,6 @@
    "summary": ""
   },
   {
-   "id": "cec7f5ce1785",
-   "title": "CMND Subsidiary Wins WIPO Design Registration for EV Charger",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXE1ZklXSURhbHBuczhYRENFNTczdml4cU9nM0RzSEpoOFVnbUJZYmZSX0dYZ1FWTHhGM2RHaHRnTVBIc01IbmdsMjVYN3VTWVB2S3o1RkYteUNLeWRzM1c1R1oxMXcxeHlTbC1fN3ZxOE45dHJrZTVmQUppYmxwQnBQck43N05uOFlEalM5LWc4OURsSGR3LV90dkhlNEhV?oc=5",
-   "source": "GuruFocus",
-   "sourceUrl": "https://www.gurufocus.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T13:52:49.000Z",
-   "summary": ""
-  },
-  {
    "id": "c2b0382c3fb3",
    "title": "Charging Robotics secures WIPO design registrat...",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWtxVzhJcnVnNEdORHVZQjdKakdXRGNQVW9KdGRGMktyT2JwREQzRUo0cXZDQ0hyWDd2dlNFazlkOHpfQ1B3el9xbjBWdmVubUplRzNDci1USzdhOVBoTENhWWdCbGZNM09YczRNZEdJTzVzM3lSN3NpSWxyMC14alFpelU1QkNaRzNyTTY4N1lwWVhpekEwZjRCWi1sUGlpOXFJeXFTNVpvczVsclE?oc=5",
@@ -180,18 +204,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-24T12:55:46.000Z",
-   "summary": ""
-  },
-  {
-   "id": "97c8535aed1b",
-   "title": "Charging Robotics wins WIPO design registration for EV charging handle",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFNOREI4SHRWdjVVRHFtdzNqcGRvZmRNeWM4REM4dy1iNEZKSldtMklnSjhOWVEyc1hVdFMtTVZQUU1lVWVXeFJxZ0I1WW11RXBNR0JURjRvMWh3ekExUnRkLThNbW1wRG0tMWxvTVIyMDlsQWp1YTVHOG1kc1BSTzQ3ZVhnRU9NbDc1V2xFWFJkSUN6cVNoLVhKNzVTN0ZqRTJqMUI0R3NMeVhReTE3VGgybFNhVXRMcVo0Q0F4T3BHeFdKQnRsSQ?oc=5",
-   "source": "StreetInsider",
-   "sourceUrl": "https://www.streetinsider.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T12:47:24.000Z",
    "summary": ""
   },
   {
@@ -240,6 +252,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-24T09:37:44.000Z",
+   "summary": ""
+  },
+  {
+   "id": "2a09eddcc8ab",
+   "title": "علوم وتقنيات / جامعة الأمير سطام تسجّل 4 براءات اختراع في أمريكا",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjcXFmazNldGl5OWRGNXZtWnNjX2NQUVF3MUNVTmVLRVB2Qkw0TERITS1XSFNRMnJNa0I1Y0V1YkM4Rjdjenc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T08:18:36.000Z",
    "summary": ""
   },
   {
@@ -339,6 +363,18 @@
    "summary": ""
   },
   {
+   "id": "71b607d167b6",
+   "title": "Moldova is bringing its intellectual property protection into line with EU rules",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0xOLVZXVS1uSGhlSkQ1MTJwSGlIdGRlMHp6cEYycHV1VHRVOW5EM0ZicDJ3a2dFUHpyY3A3cTlrcHkxakI2bThYbVAwbjlFSTR5VGducDhva1EzZTM1RExveGxWTHhEYXJwNklndkp0UUYyTVdaUV9nekxodVYxcG5XamFMaXpNeUxDcUJIbVd0X3B3MUhzYXJ2czRrRFZCeDlmYnpBd3FmYTlmaGhjRw?oc=5",
+   "source": "logos-pres",
+   "sourceUrl": "https://logos-pres.md",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-23T13:10:52.000Z",
+   "summary": ""
+  },
+  {
    "id": "d12cfbfc1c79",
    "title": "WIPO IP Management Clinic in Portugal Helps 21 Startups Strengthen Their IP Strategies",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjNxcjlSelUxRVdCRnVsT1Vka25KRFVuR1gyNngzV2haWjVXS3BBUUZUNjh2YVhSb29oODhmaVg3c3NDV1ZPRl9GVTVweU5ZQ21jZ0x0cnotaDJRQkVwbWxSRDg4RGJvX2RCQ19RVkpQZEFUSEx1dEFoQVlDV1pTLVBnRjh1R2tMYXRxMnlkY0llcnNTWVFsRVZVZ2xUcVBCZjZDMXhuVW1vUmtUZk82LTJLT0dMSkg2Z2FsNlF1Rk5YejhWZTVPRlE1Rzg?oc=5",
@@ -384,18 +420,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-22T22:59:38.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5995b11ccc2f",
-   "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-22T22:01:36.000Z",
    "summary": ""
   },
   {
@@ -495,6 +519,18 @@
    "summary": ""
   },
   {
+   "id": "a4eccb742411",
+   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تحصد الجائزة البلاتينية في \"التميز في تطوير قيادات المستقبل\" ضمن جوائز SHRM MENA 2026",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KZVh5eGRGNjRpajZqRjNRZmVZNXpMcU1DVHhmLS0xcmdSWlpqNjBwa21TQU1HQzh0dDQ0ZldTMHl6bTl0ZkE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-20T14:25:24.000Z",
+   "summary": ""
+  },
+  {
    "id": "b09695276d19",
    "title": "إحالة مواطن إلى النيابة العامة لنقله مخالفين لنظام أمن الحدود في جازان",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01NGZqWjNaa05GREVMd1Y1S1ZYTHQzcmwtMlhLU0VmOWRyWVU1Q0VyRzBCNlZFVms5NlZicXc1TWFjSUVVSkJCVTFsMXRUSmRG?oc=5",
@@ -504,6 +540,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-20T02:22:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "dbe544013864",
+   "title": "لائحة العمالة المنزلية الجديدة: تقييم أصحاب العمل بالسعودية",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVW9kMG16ejlhWlZmM1B3UVI5OWF6UEd4U2RTd2gySnkzLUtCZktnbTE3RXFVYTh6RHBVd2lFYkZGNmM5R1Uxa3RWRVVfYzFVOUxkc2xBTXNvbzFYUUFVSUU0ZEplQVR5T19OVUJUNVVHWGJqOXBjRjIxT2haU1B0MXZrM19jX2l5Q2I0OXhNVE9HWmpvV1hSRU9LdjhYcnIyWE8zRktXcw?oc=5",
+   "source": "أخبار السعودية | saudi news",
+   "sourceUrl": "https://news50.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-19T17:12:23.000Z",
    "summary": ""
   },
   {
@@ -678,7 +726,7 @@
    "id": "1e7c8701505d",
    "title": "النائب العام يلتقي رؤساء النيابات بالمناطق ويؤكد ترسيخ قيم العدالة",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GVnZmRkkwS1RHWjlnR0F3V1Q3aVhsOG1Wd1o0Sm1TVmp6MHVudFFTOGd3aFZjOU1SSkxkMmFKOXpDVDRTSWQ0?oc=5",
-   "source": "سبق",
+   "source": "صحيفة سبق الإلكترونية",
    "sourceUrl": "https://sabq.org",
    "scope": "محلي",
    "topic": "prosecution",
