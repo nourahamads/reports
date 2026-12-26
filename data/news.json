@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:49:31.259Z",
+ "updated": "2026-12-26T05:47:32.361Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,13 +9,13 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 60,
-   "kept": 8
+   "fetched": 61,
+   "kept": 10
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 65,
+   "fetched": 68,
    "kept": 2
   },
   {
@@ -39,17 +39,41 @@
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 64,
-   "kept": 8
+   "fetched": 65,
+   "kept": 7
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 68,
-   "kept": 17
+   "fetched": 69,
+   "kept": 16
   }
  ],
  "items": [
+  {
+   "id": "00d248b374cb",
+   "title": "Keringkam artisans seek intellectual property protection to preserve heritage",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnJ6c3dNbEFxR0FETFV6WG5xYUpZWnNHUnFZSHdncWVpeVF3cWdHZ3VQMlhMOTZlRHQxR2hpaUFKX3VqMk1lNXJPbmc3cUMxeGpsd2xhd2FmRFE4OGhCMHhwUXIyWW1qbkFjSW9IYmZIVmQzcHc1SHhGUXZtb0ZvM05xcmFUSmVnaW80NG9ORUtBWUxrWHFrZWVNbXltX2lmcTdHTTVUZWhNaWRVb2Vqb3BSQml4djlhcFhUNlJIc1hyOXFWTFhmaHAxTDVuR09MRTZFWW9R?oc=5",
+   "source": "Sinar Daily",
+   "sourceUrl": "https://www.sinardaily.my",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-26T03:09:55.000Z",
+   "summary": ""
+  },
+  {
+   "id": "36996613da7f",
+   "title": "«هيئة الكتاب» تسجل علاماتها رسميًا لدى جهاز الملكية الفكرية.. وتحذر من استخدام اسمها",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxONExHTnM4eXpTOHJ5dlFzNVFYeDhONTV3dFFhcVAzRl8wV2tCLVcwMkJyUHdvUjNodjV4ZUhzM0tXUXB4LS1HS3Rsem15NFNSNzJldUdTc2VmOEcxSkF2WXdvLWY4R3lDVHpOS0IxbllzN1E3VE1kal91LTBjRHRuSEpOVktua2ZCQ2tJUkZ0THprNmVra2E0d1N1SVhCUlNWVlJwTWJVUEVOWkJMNnlIdlRGTTlaNjdvbnRNV0l1anR1SkRMU3Vma2VGc1pIMVRsWkMtaTh1LWVDN1pkWWROcVhQQThQdE5VbE10M3Yta1BlbE16R0VHakVfbndQSloycnJLRkdpTjVIcHk4cy1hYk1GNTIteDZsWlc4YlBPcHNQOFJHMGI2ZnlTTHBWazlxV05oUXgxNEtaTFNGMUJkeF9BSDlPMFNUWURjVTdybmpFU1huN3pRZEpXamRicmJ1QXRIakhGWG5KZ1k1Z193YQ?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "sourceUrl": "https://akhbarelyom.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-25T18:13:29.000Z",
+   "summary": ""
+  },
   {
    "id": "e9a1a1550fdd",
    "title": "Opinion: Wedding faces copyright music—an exception for celebrations or a licence for confusion?",
@@ -75,15 +99,15 @@
    "summary": ""
   },
   {
-   "id": "8c46eda4bb0c",
-   "title": "وظائف وزارة العمل توفر 350 فرصة في 6 مناطق برواتب 10500 جنيه ومزايا سكن ومواصلات",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWVVQTk0yamlaT0NCelBNWWJGMVBzcDYtM1BadVJSV0hCVUo4X1VGT1J4T1R5T0hrbTV1eXVVajdlRkpEcEVvMDJhNk9VelYxdVI3bkkyc1F2MEswc21QMC1Zb1lZZDdzT2ZITDhSbTdTZTBZRlV5Y1BVYzBwLUJJMmVKYlh6Tl9wY3R5ckdKX3hNNmtWMG1jNWNlRFdtZ3lrVEJyaWNhZFhUc25sa2JHZTZhTU9BWjBEOF80VEVMWkxnakJySFZTWEQycVhXUzZ5d1habjdpTVNCMHZpV1VzWkd2MTI0YTY3Y3lfVThHVG9WeGtwaTVNX2hjNHA0NDdiejZQNjU4TG5JdkpmNWx0WTVua2ZwTk5XMTY4VEU5RC1fNnphUUNXQ1RuTmZZbmtMLU5LZTEyZlFGVU9CRjJnczdCVDFhMWdjLW83ajB5QTM?oc=5",
-   "source": "الاستاد الرياضي",
-   "sourceUrl": "https://www.alestad.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-25T15:59:13.000Z",
+   "id": "71b63d84ff23",
+   "title": "2 women face charges for allegedly selling counterfeit goods",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHY1RWw0WEV3ZzBkSkVZazItZDdLX1ZHSFBhMmxLeEpIVFluRzRvRHZDbFU2ZHNTa2Q5MGNZVVRrSU12RktneEJveElUTU5wcFNiU3IzOHVKbjhBaHBTcGoyZGxRc09TRHdYVXJ1aXZwUWUtZ1plOC1MRk0wdmR4SHVRa3Y2bFJVTHlnY1N5SjJIWXI0azlnWk1oZE10cV95YUNhd19pUUFkM1k?oc=5",
+   "source": "Atlanta News First",
+   "sourceUrl": "https://www.atlantanewsfirst.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T23:43:12.000Z",
    "summary": ""
   },
   {
@@ -144,18 +168,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-24T13:52:49.000Z",
-   "summary": ""
-  },
-  {
-   "id": "71b63d84ff23",
-   "title": "2 women face charges for allegedly selling counterfeit goods",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHY1RWw0WEV3ZzBkSkVZazItZDdLX1ZHSFBhMmxLeEpIVFluRzRvRHZDbFU2ZHNTa2Q5MGNZVVRrSU12RktneEJveElUTU5wcFNiU3IzOHVKbjhBaHBTcGoyZGxRc09TRHdYVXJ1aXZwUWUtZ1plOC1MRk0wdmR4SHVRa3Y2bFJVTHlnY1N5SjJIWXI0azlnWk1oZE10cV95YUNhd19pUUFkM1k?oc=5",
-   "source": "Atlanta News First",
-   "sourceUrl": "https://www.atlantanewsfirst.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T13:05:30.000Z",
    "summary": ""
   },
   {
@@ -459,30 +471,6 @@
    "summary": ""
   },
   {
-   "id": "dd68483d3365",
-   "title": "النيابة العامة: 60 يوماً مهلة للتظلم من قرارات الغرامة أو إغلاق المنشأة",
-   "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxPNHk3NVFzS0lybEVJQktXZE9SUTF5LXp6SS1uSnJKdVFEMy03ZEhyc1dkVUFPYTE0YWhzRmZtM0YxMHdYdW9TZEsxNEY5R0UzTWJDZ1dIbUdRMUd4dTBiT3BfcFFUeENLWUVMSDhnd015Y1hGdTJhbmZibnp0NjFQTFBlWHExdV9xNTFuQkYyMzFSMUZQRVVsdVZ6di1iRTJiR1NkVFNobnl6OU9FVExlVGhoYlJ2UTg2aE5kZ09aUE40WllCVDA5MWRETnpFS1RSaTJ6cXFxWi01TnJ6cUtNQTloWlVKUzRzV3RVSDU2eXVZRERkb1VNb0xpcUtFZ09VS29zSm4tamxkdVp0d1psQm5kc1d2YXRLTTVlbnJjWXI4a2pQTXBLODJCS3NZWXJnYXEydEhyWGhON1ZlLXJEZnppX2Zrb1FtVDVVXy1ISmI1SVlJYlh3YXRyeVVLNmt4NFJEOUlGOEFSc2ZLTVoxR2d6eV8wVVlzeldSVktfZUhhWUQ4Sktoa0tHVkxsNXkxODJSQ0JVOWxWRUY4eUdXNzB5V3lmVHJma2pmQ0JhenpmSnloQWZJcVRmMXJheXpoaEpKY1BFcnYweUZ4ZnJJUHliQ243OGVTREVLM2dRZExQc0QzNkNPb2tSVjlNT3RxRHhRbTBEbFFKdDhlQzBqRGZiY21ZWTVXQ1JEU0dOM0pEbzN6TnlmVm5yMHB2WWtacFRzUHBsaTc5RmhRSHQ5MXhLTkpvZ28xejFTU0lFeTZPRXZKRXRMTlNna2V3QTF0Y3V6T05Cd29JczdiVTVoUHFWWWpWcGl0RE9mdHJOd1N3WDFNWFNkSkV6d0NyZ1ItTUVGdFhqWUtBV0xKRUFNZldobmthWi1HUUR0NXZtU1k5WFhoZE5HLXNNc2dWZTBCdnJ6THlfdmJNa3dQOGdJ0gFTQVVfeXFMT1NqWmREU1oxSWlYamNxb1Z6ZWkxaGpRSXpiRjRsd01PanlYR1ZZRWNlYlhNT3FhajRDTEdleUdhcjFlV0N6dWs0cFdtcmstLXdidUE?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-22T08:58:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "d68914010510",
-   "title": "Madras HC: Loan Agreement Cannot Transfer Copyright Ownership Without Valid Assignment",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXBsTUxYT0tzaHpwY2REdEtWT2FPRm5EVExPM2U3STBCa0ZzVTB0Y1BubmtPRG55MzJHZWxrNVpKaTRPUVlVLUpZckFvdU5fTUpGU2lPMlVQbVJJUXB2WXEycF8wVUFxcUd1Y1B0eHBlclZxYmdoeWRDOFVSaGJWNldkOVg4cHFoNnZsaHRYcWlUQQ?oc=5",
-   "source": "The Bar Bulletin",
-   "sourceUrl": "https://thebarbulletin.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T08:00:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "83061f0a05e6",
    "title": "مجلس إدارة الهيئة السعودية للملكية الفكرية يعقد اجتماعه الثالث والأربعين",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VE5FZkRhY09nNHVDenU1RThOblJDMW96QzlvOGZEelpLTTUzR0pRYWxQWWRMaEt2aWJWVUZOX0dXZVlYTkI1dHN4eW1UWkZJbEhMd0owSTFoQUl1V3U2WA?oc=5",
@@ -540,6 +528,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-20T02:22:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ac162430e0d8",
+   "title": "الهيئة السعودية للملكية الفكرية تشارك في معرض الرياض الدولي للكتاب لأول مرة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ob21QRDRPQlpnUkpCcHRIRzJxVmtQZXZ3MmxjYkFWNk9jSU5NR283OEgxRHRQelFRa0RVVGZfd2FpOFkxc0k0?oc=5",
+   "source": "صحيفة الشمال الإلكترونية",
+   "sourceUrl": "https://www.alshaamal.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-19T16:25:56.000Z",
    "summary": ""
   },
   {
