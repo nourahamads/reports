@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:45:31.419Z",
+ "updated": "2026-12-27T05:38:49.777Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,20 +9,20 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 68,
-   "kept": 12
+   "fetched": 67,
+   "kept": 13
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 63,
+   "fetched": 62,
    "kept": 2
   },
   {
    "id": "ip-global-enf",
    "ok": true,
    "fetched": 61,
-   "kept": 53
+   "kept": 52
   },
   {
    "id": "ip-global-piracy",
@@ -39,17 +39,29 @@
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 64,
+   "fetched": 67,
    "kept": 7
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 65,
-   "kept": 16
+   "fetched": 63,
+   "kept": 14
   }
  ],
  "items": [
+  {
+   "id": "5d9e60bac1aa",
+   "title": "«الموارد البشرية» السعودية: مراجعات المستشفيات تُحتسب ضمن الإجازة المرضية",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90TE9jdE9VRENlZktLVVM4SnVoamFMdUdEbnhLYy1fblZjTXFHZHJrX0prSXRBS3pOSjdfOG83d3ItQ29pcXl6eDh5TW1OTlBnUzdwZVBPUnhVclV6aTdPb0pQVEJVdFdvNnU4emJjZm9PajVHZkhjTGRRaGxPRmc?oc=5",
+   "source": "أقرأ 24",
+   "sourceUrl": "https://www.iqraa24.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-27T01:18:18.000Z",
+   "summary": ""
+  },
   {
    "id": "f31d4451cdec",
    "title": "Nigerian Publishers Association Calls for Stronger Copyright Protection, Action Against Book Piracy",
@@ -59,7 +71,19 @@
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T18:22:30.000Z",
+   "date": "2026-12-27T00:07:33.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5bec1d55bd4a",
+   "title": "السعودية تُقرّ «سياسة الملكية الفكرية» لدعم الإبداع والابتكار",
+   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQZ0YtZGktbzZrQ29ldGEta3hnX19yUzRCZ0h4LVJNSFVEUkw0bGUwSVdnVXI3eFVrYWtpYVRtd3FER0ZlaFNrQWtHeXJMV1hPNmUySy1NbmxZSkxaRjFrSnlwdjhwUnVRVHYyZEdDa0NaTExJbXBlNXFkYzc0em5hcHdNVW5aNmo0cGtZdGlQZ2IyRVBrMVJ6dGhvT0tEU2xPaG9tQjlLUW9GSUdYeEd0Nk92Uy1BNXZyQVlsb1A3SlFUTDFKMHlfd3UtVWtfUVlSODZaTDd1MUZIUVltWTBCQkRfM2p5cmZ1amVEZUpHNmxkUTZSY0VvY3RxLTVSaVE4eW9yQV9tY212WlJjSzRlb3VyTl9IU1FLUVViSHRQdTBhWERwVVAtMC1EN3otbm9HeFA0NVU3NW9hSnFnWWU0bHZFYU1zNjFmOHJ0VElSRXFOZGI0SS1YbW14ZzZSd0JEZ1ExdVZfSDJUcXppeTlaQndSOExWbVVvc2MtSDJwWDQxNzhFZXpuWEIzamdyX3ZxbThnbzRManZoQkYzSTdsRndtcW1CVnhMeGUyTkVNajdSOE1JUnB4cTYwTDRveVR6Zi16UEhONlAtV2FWUzJJVjVRbnQtcXI2ZEtEX002ZWJ4Nnl3RXh1NFozQVk5dGVDR0s2enZtWlBrYUphcG1lSVhITUZGRFdfY0Nybk1iYVlmdDZxS2VsbU1GMnpXRkl2UnFoa1MtNmx5OUxET2hXMWNfTTZSMTdVNEN4R0llUkdRTU0x?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-26T20:40:20.000Z",
    "summary": ""
   },
   {
@@ -159,18 +183,6 @@
    "summary": ""
   },
   {
-   "id": "41e90772010a",
-   "title": "السعودية تعزز العدالة الجنائية بأول استراتيجية للنيابة العامة",
-   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOYzZHNkdqcnRlaGlocEtSbG9ZUXIwT2lXZlJ1NmpGR0dPaFpnZkhJbUlOT2xodWZsZDhnYWVOMWxTMVZPbDk5WlllZVRFdUQxYmZISXFKTURaalRTZ1I4d2IzYWhvbTMyQl9aVjRGWnV1ZlRKa0xzelZ6MDFnblFLVmNfeHhXUnBPUXNCY20xRnA5QjNqWU02TkVFajZtLUt6eUhEdFlIV3pSVFZKelBVdVRLSWxWTmRzVm5oNTFkeXdPa1NKbHhOanhvN0VTay1FbmgtQ3k1bVRSODlJUVFSRjBXNk5QZEdBT1NpclVWVkhONERjN3VPOTBkeEQwblVqZDdzS2U2bHZoU2NBV2c4c2RHamhVdHlUV1dPaGVmWGpuRzQwa3IyQ3lVSDVRbjdKdTJCMDJubTJsLU9Jb0YtU1FLZUViMVFDTk1XSEdmZi1lQXBEN0R4OXoxRnJVOUtxclRoVi1fR3FkbmpFRmFWRlN2SXdER1RjSTVBaUVtZzFPcW5PcThYQ3pteGdWS0dhbk1IODd3NjBacUZsZDBtd0szWnZ5TTFJRWZCRmp0Z3NlbEhybVI4TVdPcmU3S0hrdDZOZXZyZ29iaVFDWE93YnM5eHQyMXRSY25UZ3NVR09zQi1hWU5MY1huQ3hnQmVNLS1ZLXVjWUNJTVZsVkNwM092RjQ5Mlprejh3eXZleHQ5U2dyN0pjaC1EZ2dPTXEwWFBwaVJkalptbWdnMW5wZ1JBaHdMN18yTThrZ1hWNnBmWkVMSXJGZ0xKaFZndi10Q1I1UDVwMlVMNjhkMFl0X0NnejcxSG9HVkVSbkxpRG9XSGhXVzdUN3pkdFBqRUhkdmY1dExZamllY1EwcVE?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-24T17:41:20.000Z",
-   "summary": ""
-  },
-  {
    "id": "169edfec8397",
    "title": "7,000 suspected counterfeit goods seized from Gwinnett County discount store",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmliWjI0dkRzWTZfcF9ZT1ZVNmFuVU5IclBWc1R0QmN1RWlrVXU3cjNxU0xFeHd1dHliLXB4M1NsYnZvTFJOb1VsMFVWTTNoakV3eDZUSk54R2NCTWNVYzltS3Z6WkE4OFpPQnJlTFpaOF9RckZ5ZFVQLXB0Ulk0ZUxySG43Z1c0VnNpQXFVaEF3Mm1Xb0FOeWo3OFhqYklvSm91N2ZOb0xNV3hPSFRWR19QYkVZeEZV0gHMAUFVX3lxTE5mWDB0RE0teE5sbFF5OC1xN3JwaVV1TDZqTWJBcnBfSmRScjhlcnQ5a2FwNHVkWGgyLU5uQWRZeGlQWkpxNUIwa093V1VTZGplQnVJbWdGUHBsMHNHRnVtQTd4bXJSeEljbS1wMURSUlVNWDZlV1g1NHRDMmZSTkptSmw0a1lNcFByd000NGlQRnlZamxfek5mQ1BXM1ZtSzYtenU3TzdtdlRuMnlWVkhYUjJNeF93VDFhb1dBQ3RLT1FzY0RwM0NlQTZoUA?oc=5",
@@ -255,6 +267,18 @@
    "summary": ""
   },
   {
+   "id": "885e8d9c0f63",
+   "title": "45 Ghanaian women agripreneurs file 35 trademarks under WIPO scheme",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBaGthZ1RyOU5fclFzXzFkclJlVEZYb2ZWbG5UcW1JT0lBSWlZbFVCM3BCdmJVaV9HaEFDX0hzSmZ3NzdYelp6U3QzbkptUTlZNHIwVERfaVRGTFlYTlhVUlBQSktIMF9Ed2xKVHdwRjdCeHdtYkE?oc=5",
+   "source": "NewsGhana",
+   "sourceUrl": "https://newsghana.com.gh",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T09:14:43.000Z",
+   "summary": ""
+  },
+  {
    "id": "2a09eddcc8ab",
    "title": "علوم وتقنيات / جامعة الأمير سطام تسجّل 4 براءات اختراع في أمريكا",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjcXFmazNldGl5OWRGNXZtWnNjX2NQUVF3MUNVTmVLRVB2Qkw0TERITS1XSFNRMnJNa0I1Y0V1YkM4Rjdjenc?oc=5",
@@ -315,18 +339,6 @@
    "summary": ""
   },
   {
-   "id": "ced4e8733657",
-   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
-   "source": "THISDAYLIVE",
-   "sourceUrl": "https://www.thisdaylive.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T19:47:29.000Z",
-   "summary": ""
-  },
-  {
    "id": "55efce43f83b",
    "title": "إحالة 237 ملفاً إلى النيابة العامة بشأن انتهاكات النظام السعودي المدعو… · أخبار الشرق الأدنى",
    "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNQ29VSUlUYTZRb3IyYTVpV1lsSUFSOWIzcVFoNnhQeHUwSUg3dDdDYkd3SDNXU205RlpFRDRqS2puMEZ5bGJWTllYc2NWLTI3ZmhSNFRnOVNLNk45R1RRMFYtVlBUWERQMTFIU2JJcUdBdmFON1Q0enFRWWFuRW8wNGFwY0xRX2t6SjJXczJSWXFGdUV5RWQyZmp0NzNKM1FodHlOWmtTTXdXaEw0bkllakxwYk8tVlhzTGVrNTUtVkhTTXI1NjJiVm1fMXpTclRPNHp0S3IzRG11Yl9jTGdFRU5lUXhYTnBBV0lBdmJiWlI2THduRklONW9Qdk9iQndwOWpUVGhzbGh3TW1IeURTc2V5UjdLMlRCLUl4WkxFMFRtdi1jSmU3OHlKZXM2ZWZiX1FtZDd6UnA5YjRFYTVHS1pCSVMyVHItNXVYYVVzY2xpUmhXWXRnc0dWRUZYZFdjcGZCaWQxdFNuSTg2eUprQXdWQ0xxb1Q5c2NKbXQ2bC1iVTAyWnFaVlhsWUdUeW9ZSjg4bHJ6VWVqcng1QzZPLXR3SzBBRjkyb2NXMk9waW1xc3AxYkh4OWlfWGxLU3ZsWGtsYm9ELTMxWGhVRGJ5OVIzbVc?oc=5",
@@ -360,6 +372,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-23T17:49:39.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ced4e8733657",
+   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
+   "source": "THISDAYLIVE",
+   "sourceUrl": "https://www.thisdaylive.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-23T16:58:43.000Z",
    "summary": ""
   },
   {
@@ -423,18 +447,6 @@
    "summary": ""
   },
   {
-   "id": "71c47a1cd07c",
-   "title": "Trademark Enforcement, Trademark \"Bullies\" And Social Media",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSnFYd3MyQ2hJNDEyekhMcnZJWks1QUJWM1lnOTRhYm9RTU5VWWV0U3VfM1hWNXRsODhfZXk1R1l5X0tiOHdfS1EwOTJvZV9rUkFHZThIUnpQbTlhLXZGSE5JS1lHRWZOanoxRmpMTk96YmdkNDRUYmVMdnlZVWlJT0p4NUZ4STRadHQtd25QdlRmTFVXa3ZteHMxZl8tZklVaEROckd5UEZ3WklnU2dvWHpzUW5WVkFmTmI5U3JZUENWVXFWam9xZWN3?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T20:58:21.000Z",
-   "summary": ""
-  },
-  {
    "id": "2f219759cf6e",
    "title": "A former Philly police officer was charged with running an illegal streaming service, feds say",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnJPYWlrR0RYWmNUUjhMZHc4aERfTnZNTkhidGhndTZWTEw5d3NiTGtmOXBVZHNobFkyby1XMnRnLUs1aklSMlRySGhFVkFiVHhMbk90VmZkaWpGRVVNRDJnTFRkWmxUWUota214b1NFQ3FjOHpxMDBkY295T0h4OXZPNVN3Zy1VVFk2UnNGMDRXeDNQZjBManpBZnZ5QQ?oc=5",
@@ -456,18 +468,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-22T20:04:03.000Z",
-   "summary": ""
-  },
-  {
-   "id": "2d3e66da96ac",
-   "title": "النائب العام يشهد مناقشة رسالة الدكتوراه المقدمة من نظيره بسلطنة عُمان بجامعة عين شمس",
-   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPUnJvNjVnT0daYURoREFYc1hoRENSeGNlclVTRkdqb1JZTnVzLVprOXE2elV5dmRENjVyZjkyTVEwYnQydzAxcVBJY1JLVHJhRnlDWWx0MUp5dnJ4cW1qaE13S0xXSkdkcVBnaVdXdU8zR2p1Uncya0w0MnFtWFVSb01rTUlXTDBFelRUemFKRDBwdU9rTDlEcDgzeEVRVzVlc2xXeEp4S2xJeENoOFVkV0I2eDdjRjZnVVF1azN3b0I0dzk4OVRxNnNsYnBDQTR5MzRWYmE1c0kwWU40Q3QxZmZiUGlWdVplcm1IV0hSSGEwb3dqcWcxdGdENVFPTDBfVXYweHB0S0QzVkYwYjRKeG9GMVJVNFoySjhCYkM5MXNwWjFaeUxIYnE5dU1Kak1mNkR4RnJpa1BEU0xmNXJRU2l0NmpJNDhkWWlTYzJ4OFMwbWwydllPa2ctVjY3dVRzUTNjanl2TVZNa05nWFBqZFJjaEQ1ZzZXem5hcGdB?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "sourceUrl": "https://akhbarelyom.com",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-22T18:29:05.000Z",
    "summary": ""
   },
   {
@@ -516,18 +516,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-21T11:03:53.000Z",
-   "summary": ""
-  },
-  {
-   "id": "a4eccb742411",
-   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تحصد الجائزة البلاتينية في \"التميز في تطوير قيادات المستقبل\" ضمن جوائز SHRM MENA 2026",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KZVh5eGRGNjRpajZqRjNRZmVZNXpMcU1DVHhmLS0xcmdSWlpqNjBwa21TQU1HQzh0dDQ0ZldTMHl6bTl0ZkE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-20T14:25:24.000Z",
    "summary": ""
   },
   {
@@ -627,18 +615,6 @@
    "summary": ""
   },
   {
-   "id": "d7ee234ef67c",
-   "title": "«نزاهة» تبحث مكافحة جرائم الفساد العابرة للحدود مع النيابة الكورية",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hVk1ISVlaSEIxU2pVZWhVcGNvX1FGOVoyWmdUSmRGR3JUQ0tnYzBPblQ1REhZOWZhcGhKN1RmWTFvc3lVY0NDSm92S0lEU1VwckE?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-16T13:59:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "883e89eb824b",
    "title": "عام / رئيس هيئة الرقابة ومكافحة الفساد يلتقي النائب العام لجمهورية كوريا",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ma25KQW1uQjJqMEFadExNSlhqOGJLc3NlNUR6S1ZNbXZBekhwN21XTFVlRzE5NFlKTFhVN2FVa0dXdkRYbmc?oc=5",
@@ -648,6 +624,18 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-16T11:04:53.000Z",
+   "summary": ""
+  },
+  {
+   "id": "8951023e5c8c",
+   "title": "«نزاهة» تبحث مكافحة جرائم الفساد العابرة للحدود مع النيابة الكورية",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hVk1ISVlaSEIxU2pVZWhVcGNvX1FGOVoyWmdUSmRGR3JUQ0tnYzBPblQ1REhZOWZhcGhKN1RmWTFvc3lVY0NDSm92S0lEU1VwckHSAVRBVV95cUxNamtDZ2l3M2NDWUZtb0hHdjdjQ3RPaTFwcjZ4akdrVUFEempza3hKeG40M3dxZ2NGMEt1dGRGR1o2Y3l4TUs2WmJaNEx2MzdGdzFpTzc?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2026-12-16T08:00:00.000Z",
    "summary": ""
   },
   {
