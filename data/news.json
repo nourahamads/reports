@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:18:07.849Z",
+ "updated": "2026-12-28T22:23:08.318Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -15,14 +15,14 @@
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 59,
-   "kept": 3
+   "fetched": 60,
+   "kept": 4
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 55,
-   "kept": 47
+   "fetched": 54,
+   "kept": 44
   },
   {
    "id": "ip-global-piracy",
@@ -33,23 +33,131 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 56,
-   "kept": 36
+   "fetched": 57,
+   "kept": 37
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 68,
-   "kept": 7
+   "fetched": 66,
+   "kept": 12
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 67,
-   "kept": 17
+   "fetched": 68,
+   "kept": 11
   }
  ],
  "items": [
+  {
+   "id": "894741aed644",
+   "title": "السعودية تستبعد نحو 50 ألف حالة توطين وهمي من حساب نسب «نطاقات»",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS24wSXdoQWlORVp4U2h5M0VaWXMzeGxMUzNDcGNfNVpacUFMRXE2a283SlRDVlBxN0UwSzduTVdiYXNFblhzREk0T0NSWThvanVRMmRCaTJ4bVUtS0w5RG9UdkNsWTczRVZveEtScEc5ZnZQQmdpdFFrZnlMZ3ZuS2RWY3JhZngtTmF0VGRyWGhCOV9qdXB3NzhFMEs?oc=5",
+   "source": "Traders Union",
+   "sourceUrl": "https://tradersunion.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-28T18:09:40.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7dcff37b9330",
+   "title": "نطاقات: الحد الأدنى لاحتساب السعودي 5 آلاف ريال من أبريل 2027",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjdhdHBrcWFLWUNBZkFzOFA2TlFOSzYwOVhrZ0pJX0VpeGhxUERwLXVDaGVLSUhHbGlsOUV4UGxXQzNOQjBCWlV6ZTU0UHFvcElJams1WUk3YzZRc1VabHNMN25yMzYtOTEtLUZDbFhPWm94TWo0UEQ5ZTRJc25EMEdsU3o4UWd6Z1k2WXhONXlja2Rkbkd1OUtIRFhjNEFnX29UZ3dmVXdYSDRZWEMtWUprY3F1UGZzcWNMVDNQV21LVXB6ejZBbUpTbFU?oc=5",
+   "source": "أقرأ 24",
+   "sourceUrl": "https://www.iqraa24.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-28T13:49:08.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4209ab24bbf5",
+   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تنفّذ أكثر من 297 ألف زيارة رقابية خلال الربع الثالث من 2026م",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE81WlhWX1RXaXZibmw5eUt5Ui1PT3JNRkFyTEVNSHpNQkctZ3I0NzBDdnA4S3RoYmx0WjhydXA5SXo?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://spa.gov.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-28T13:08:12.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1ee95d343965",
+   "title": "Clearmind Medicine subsidiary secures WIPO design registration for wireless EV charging handle in eight markets",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTGs1YTF3OUZSeHhZNndkSExuQVBuVk0tSHlLWkZYYnNUVjJQV0plT09pTHBMcVFFcDNHUU83cWRNN1M3UFk4amo4cm5Fei1yY1pXU2NJV0w3bkJGQWp6UU5BdFVOUkVXbFo2RHczSFhQWDFVOHhIV0ZtNXVvbEVWMWhGNGRseF9GdG02TTF0TGpxaFdVbmw1R1VGMWppZ1Z5YV9QXy14ZWViNlpZMlZpVHA2ZzNKd1FBdDhJUHBaN2dNRG16TTY1QWJVV2tSRVZrUWFMTUNLX1JDREpRd3FRYTBNMkg0SUdQbkhaaXVOWDRBUQ?oc=5",
+   "source": "Business Upturn",
+   "sourceUrl": "https://businessupturn.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T12:50:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7d09c21afe25",
+   "title": "براءات الاختراع العالمية تسجل مستوى قياسيا.. أين يقف العرب؟",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tOUVETWxiaEpDLWpuUEN3eDQ1WGY4UnpOUWlXWlBxNzlQQUt0cTBSWU4tSkduTml4a0ZPRkp4dDJVaUpXcTdjOER4eW50SzhYR3dzQXJzMFVpTDNQbk5PTVhqejZ0RldwMkNtZDFuQkQ?oc=5",
+   "source": "ARABNEWS24.CA",
+   "sourceUrl": "https://arabnews24.ca",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T11:23:56.000Z",
+   "summary": ""
+  },
+  {
+   "id": "d507dbb515c9",
+   "title": "حقوق الموظف عند التكليف وتقييم الأداء في نظام العمل",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzBIOGlubDVSN0FfX1JKV08wODJqeXc3Z21QNVJpZE05SzlsbGE0YlFfUXZ5NXlBZ3RaVXZwYTVMRV81QVNGMF9wVlg0VUZBU2tCUDQ2bkMwS1JNWkpMcGlNU3lKUU1UYWx6RzR1ZlBZS21CLVQ4ZURuSWRONkNGRXFCenF1M0YwVlhGbkNSaW85VVdzSVZabFNQTEllWnc1ZFJtZmpJd0FNZTloamFMWTJRMnJHeUVabTdpUWhn?oc=5",
+   "source": "أخبار السعودية | saudi news",
+   "sourceUrl": "https://news50.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-28T11:12:01.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4d852a6a6e93",
+   "title": "Centre Introduces Three Bills To Amend Trademark, GI And Design Laws",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkxRWGlzejFhemZIQ3RtN3Q3anFEazU5Yzg2Z1FzeW9FMUY2dzdDaDVUSHBCUVZjREQtWE1vcXJ5Vm1XSEs0clFGYkE2dEYxbU45ZVVZTmhjWmdBNzhZQnVBRlYxZzFmWV9Bb2lfVUpxSlV5SU9lSS1mMDd2ZktYLTNBOVJoOFQtZFRpOVBYQnV1bnFtX2syQmg3VVREWHBoYzBpQUxRODFNcHVNS0w3Rw?oc=5",
+   "source": "BW Businessworld",
+   "sourceUrl": "https://www.businessworld.in",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T10:30:05.000Z",
+   "summary": ""
+  },
+  {
+   "id": "0b448e893821",
+   "title": "براءة اختراع أمريكية لمركب سعودي يعالج اضطرابات اللغة والتعبير عن المشاعر",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbkEtSU1Ic2ExWVBPaEl4Q0pOcTNwU2ZiWGh2cE01c0xuckk1NDFmQzNrUFBSQ2FVcFlZUTREV2hMWDVJdTVodVpMUGltQk15RVHSAVRBVV95cUxPdlV5UVFvYldqeDFYbmUzQjV3MXM0RW9qRk5xY0h6QkFmYm5xU0w2VklKNFhOR19XOUVZcnB4ZnAtbl96eXhRZWhHeTlYZHl0V1Z4Vlo?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T10:27:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "5bec1d55bd4a",
+   "title": "السعودية تُقرّ «سياسة الملكية الفكرية» لدعم الإبداع والابتكار",
+   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQZ0YtZGktbzZrQ29ldGEta3hnX19yUzRCZ0h4LVJNSFVEUkw0bGUwSVdnVXI3eFVrYWtpYVRtd3FER0ZlaFNrQWtHeXJMV1hPNmUySy1NbmxZSkxaRjFrSnlwdjhwUnVRVHYyZEdDa0NaTExJbXBlNXFkYzc0em5hcHdNVW5aNmo0cGtZdGlQZ2IyRVBrMVJ6dGhvT0tEU2xPaG9tQjlLUW9GSUdYeEd0Nk92Uy1BNXZyQVlsb1A3SlFUTDFKMHlfd3UtVWtfUVlSODZaTDd1MUZIUVltWTBCQkRfM2p5cmZ1amVEZUpHNmxkUTZSY0VvY3RxLTVSaVE4eW9yQV9tY212WlJjSzRlb3VyTl9IU1FLUVViSHRQdTBhWERwVVAtMC1EN3otbm9HeFA0NVU3NW9hSnFnWWU0bHZFYU1zNjFmOHJ0VElSRXFOZGI0SS1YbW14ZzZSd0JEZ1ExdVZfSDJUcXppeTlaQndSOExWbVVvc2MtSDJwWDQxNzhFZXpuWEIzamdyX3ZxbThnbzRManZoQkYzSTdsRndtcW1CVnhMeGUyTkVNajdSOE1JUnB4cTYwTDRveVR6Zi16UEhONlAtV2FWUzJJVjVRbnQtcXI2ZEtEX002ZWJ4Nnl3RXh1NFozQVk5dGVDR0s2enZtWlBrYUphcG1lSVhITUZGRFdfY0Nybk1iYVlmdDZxS2VsbU1GMnpXRkl2UnFoa1MtNmx5OUxET2hXMWNfTTZSMTdVNEN4R0llUkdRTU0x?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T07:38:01.000Z",
+   "summary": ""
+  },
   {
    "id": "c7478c5bbdc1",
    "title": "Moving towards ending smuggling, trade fraud, counterfeit goods, and intellectual property infringement.",
@@ -60,6 +168,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-28T05:01:07.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ca1e3eed6e0e",
+   "title": "IPOPHL, WIPO aim to help entrepreneurs",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuWG94VEd5T2JSSzVydk0zeFp5OUNuUURieW9NdlRJaG5sTTA5Q2t3a2xUNHFrazhUMXAwQkdaOG5ja0NSMk9HOUl2SHNzd3lFQUdtRXc0UjNJOXVlMEx6VTdnWUhEbGpwUWd5Mk52VW5FV3RDak02bElnRE5nZw?oc=5",
+   "source": "Manila Standard",
+   "sourceUrl": "https://manilastandard.net",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T04:54:06.000Z",
    "summary": ""
   },
   {
@@ -87,6 +207,18 @@
    "summary": ""
   },
   {
+   "id": "5317cd3f11d7",
+   "title": "\"العمل\" تدعو العمالة التي دخلت المملكة بغير قصد العمل إلى تصويب أوضاعها قبل نهاية الشهر الحالي",
+   "url": "https://news.google.com/rss/articles/CBMi2wVBVV95cUxOR1ZVNmZhUHN6Q285U1YzSUhoOFJ5bWpHSkdaQWx0RTNFeGR1MUE1QjJPU3J3U3k5Qm9xcVk2YTVJZzRGdXd5ZEN5X01JVXRoLVZ4NGlNYkZOS3RfNGRuUm04NDdGSEFkZ0tvWGZEV2N5T1hEcFM5aUNrM09yVkRJUVhvbmZWY3VHeGdjRS1TOVN1R2dqZkx0Q3c3LTNQaEo0Q0lFUnFMdmhqV3VsUndQRndmcmVuLUhQN1ZscVNKSlh0eFh1ZHZSRDV1bjBVeVBpOW5rc1MzekVYaF9fb2JOVy1NaUFZaTVXdmFyZV9EZ0FqZHNXa3RzelhoQWtwSFhNemtfUXNiaHN0em9zVjh3SFVhanV5V1BvZklaSXktZ0lIR3dQRHVja0U0RFFubWljMzYyVC1JTzVSU2NjZmlnclZkRzJoaXdxdlh0WEl3eXdGV3R5aVBNSVd2bWc4dWN3TU1aaENQc0hocnZxSmFvWEFoTWdvYzhQZ1ZhOHVnbXlZMlhyVVVKbDhFdExlX2hpdmxlNW8xZXMzbEZiRjk4dDM2U1BfdWhQb3piMjBUVFJQYngtVERJQ0VseVFUb1MweHY0dG9tcUt0Y3BwNG5VU2VnVWMwWHZOeXlYdlpFNWJtcWs1Q2pqZS1OVWtKdnI3RHZmT2Nha000c0dFdUNMV1VUR0dhcXVpUHNjMWFNdndxMzUwUVM1ZU94UnF5UWNRVXYydEpHMzRJdkQ1SGljT2VOZTc0NEloaWlwVWFhcXZqd3hwbjF1eVZGYzQ1R0trTlRhYjdxa2pGN2RPNzVmTWVFVU1waXpLaUxNUWh3eVRPY2x4WjQ1WlhETFVrVnNxaHpzYVJCUWdMX2Z6Nk96V0poZl92WlZ1ZU13SUxOOHl4d21KYmpEemdXbVN4TUQ0Z3J2RXk3bFRnUVlxeWhka1NQcGRDdVktMDVxbk1rNmdaNGdQNllNeVBRSQ?oc=5",
+   "source": "وكالة الانباء الاردنية",
+   "sourceUrl": "https://petra.gov.jo",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-27T18:00:05.000Z",
+   "summary": ""
+  },
+  {
    "id": "9fb13c40f306",
    "title": "النيابة العامة تستعرض مجالات تطوير العدالة الجنائية بالمملكة",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCVXNpV1JFT21BNzRCNmktTUV4MFJSWmZuMlRpajFnenhWdURzbjlkVjRETzNIZWE1ZnR1eTBRR09pUzd5TVh3?oc=5",
@@ -111,30 +243,6 @@
    "summary": ""
   },
   {
-   "id": "b48677e5372c",
-   "title": "Seminar examines Viet Nam’s intellectual property legal framework",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3R3SFNMaVh6NllncC1YbGZEdE9OQ294ZnF4NTF0em9kYUNHOEZsZUQ1Mk5vYlpyampqVThtV1pHVXJqcTFhRlJVdzlzUWlBRFp6NWlRWDlEb00yZ0V2eE1mY0tVTVg3Tk5uNU50MTZkY1FxdWhiWUw3MTc2NWRPSlY3NGxMZmp6cjRvUjEzYmFWaDZvcG5wMFpzazIzMFlnN3pYbw?oc=5",
-   "source": "Nhan Dan Online",
-   "sourceUrl": "https://en.nhandan.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-27T02:46:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "effc31245f3a",
-   "title": "وزارة السياحة والآثار تعلن عن 5 فرص عمل في وحدة حقوق الملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPTy0wZzdYbV9fRzM4ZlFrTlhzSTByT2N2eG1GazNxMS1MaXJYTnBRaDYzUlRJYUNlQW1NVTViVmlfMjNuMUpSdVEtWi1lMW9pem1jSnd5dWJEcS1nVUR5VVFSZ0FReER6MlV2SVpxNTF4cGJERXZXbkc1QlNFTm9faTBhQ0hjaWJ5ZHlIRzA4XzZxX3AwRFk3Wkkyc3NLZUlmSGFTVHFOQkVMTFQySDMyQ1NBQ28yTnkxXzVJUTFKNVBFcjFWcmxKNm04ajZoZkQxNTFUbGN6RlV3eDEzTnNkWFR6RmllVmZtcnNLaUpiRXNreHp5T3BveFgzMVJnb3ZyT1N1LUZkWWVLbkV5SllFWkExQld4RWtEelhQc3RyY0I5NHc0NmRYQzdTdDlVTlJfZDRvOGFaWVdzajhDLUNEUzM3UEUtZ3lVX1E?oc=5",
-   "source": "الاستاد الرياضي",
-   "sourceUrl": "https://www.alestad.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-27T02:00:30.000Z",
-   "summary": ""
-  },
-  {
    "id": "5d9e60bac1aa",
    "title": "«الموارد البشرية» السعودية: مراجعات المستشفيات تُحتسب ضمن الإجازة المرضية",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90TE9jdE9VRENlZktLVVM4SnVoamFMdUdEbnhLYy1fblZjTXFHZHJrX0prSXRBS3pOSjdfOG83d3ItQ29pcXl6eDh5TW1OTlBnUzdwZVBPUnhVclV6aTdPb0pQVEJVdFdvNnU4emJjZm9PajVHZkhjTGRRaGxPRmc?oc=5",
@@ -144,18 +252,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-27T01:18:18.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5bec1d55bd4a",
-   "title": "السعودية تُقرّ «سياسة الملكية الفكرية» لدعم الإبداع والابتكار",
-   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQZ0YtZGktbzZrQ29ldGEta3hnX19yUzRCZ0h4LVJNSFVEUkw0bGUwSVdnVXI3eFVrYWtpYVRtd3FER0ZlaFNrQWtHeXJMV1hPNmUySy1NbmxZSkxaRjFrSnlwdjhwUnVRVHYyZEdDa0NaTExJbXBlNXFkYzc0em5hcHdNVW5aNmo0cGtZdGlQZ2IyRVBrMVJ6dGhvT0tEU2xPaG9tQjlLUW9GSUdYeEd0Nk92Uy1BNXZyQVlsb1A3SlFUTDFKMHlfd3UtVWtfUVlSODZaTDd1MUZIUVltWTBCQkRfM2p5cmZ1amVEZUpHNmxkUTZSY0VvY3RxLTVSaVE4eW9yQV9tY212WlJjSzRlb3VyTl9IU1FLUVViSHRQdTBhWERwVVAtMC1EN3otbm9HeFA0NVU3NW9hSnFnWWU0bHZFYU1zNjFmOHJ0VElSRXFOZGI0SS1YbW14ZzZSd0JEZ1ExdVZfSDJUcXppeTlaQndSOExWbVVvc2MtSDJwWDQxNzhFZXpuWEIzamdyX3ZxbThnbzRManZoQkYzSTdsRndtcW1CVnhMeGUyTkVNajdSOE1JUnB4cTYwTDRveVR6Zi16UEhONlAtV2FWUzJJVjVRbnQtcXI2ZEtEX002ZWJ4Nnl3RXh1NFozQVk5dGVDR0s2enZtWlBrYUphcG1lSVhITUZGRFdfY0Nybk1iYVlmdDZxS2VsbU1GMnpXRkl2UnFoa1MtNmx5OUxET2hXMWNfTTZSMTdVNEN4R0llUkdRTU0x?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T20:40:20.000Z",
    "summary": ""
   },
   {
@@ -192,18 +288,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-26T09:22:16.000Z",
-   "summary": ""
-  },
-  {
-   "id": "a88384c16c5a",
-   "title": "Reviewing intellectual property laws to meet development requirements in the digital age.",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY294MXZyY2szQ2dUcExZTzZOOVRmdEUtLWpxU2ljcFlSR0FSaGM3MzFsU1lpVHc0cjkyTW1VdWxKVGxuZHR0WGgwNERFTS1yRnY4MW1sYm45XzBPODNzQ3FmRE84anI0VXMtOF9vT0NkR0I4YTU1cS1za2E5QWFYcXRJUVNTVVg4OUIwTE50dGEzc0tuTE5lc25lT3Zvd0x6YlFnWGFzMA?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -255,18 +339,6 @@
    "summary": ""
   },
   {
-   "id": "476e02153396",
-   "title": "Clearmind Medicine Inc. (CMND) Stock: Gains 1.38% Following WIPO Wireless EV Charging Registration",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmF5Ni0xUF80SldiZ0hKNEJaTmVURDJXeTctSy1YdEpNZmJDN1hsRVpaQVJ6UXB1OTNsV0Z2WnZyWlUtV0MxVmhrZV9lZThKcWZLdmpxaVEzOWt6UmI0OHFLcnczSkg2QklNN3E0S28xLTdENXpOWS1OdFo3UHI1QVBObFdmUXd5dVN2YzNMaG9qSlRGMWNSX0xmY1FnbXhaUW1NeXdZV3FubXNScWpocHZYUUdmNGVP?oc=5",
-   "source": "Blockonomi",
-   "sourceUrl": "https://blockonomi.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T19:57:43.000Z",
-   "summary": ""
-  },
-  {
    "id": "169edfec8397",
    "title": "7,000 suspected counterfeit goods seized from Gwinnett County discount store",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmliWjI0dkRzWTZfcF9ZT1ZVNmFuVU5IclBWc1R0QmN1RWlrVXU3cjNxU0xFeHd1dHliLXB4M1NsYnZvTFJOb1VsMFVWTTNoakV3eDZUSk54R2NCTWNVYzltS3Z6WkE4OFpPQnJlTFpaOF9RckZ5ZFVQLXB0Ulk0ZUxySG43Z1c0VnNpQXFVaEF3Mm1Xb0FOeWo3OFhqYklvSm91N2ZOb0xNV3hPSFRWR19QYkVZeEZV0gHMAUFVX3lxTE5mWDB0RE0teE5sbFF5OC1xN3JwaVV1TDZqTWJBcnBfSmRScjhlcnQ5a2FwNHVkWGgyLU5uQWRZeGlQWkpxNUIwa093V1VTZGplQnVJbWdGUHBsMHNHRnVtQTd4bXJSeEljbS1wMURSUlVNWDZlV1g1NHRDMmZSTkptSmw0a1lNcFByd000NGlQRnlZamxfek5mQ1BXM1ZtSzYtenU3TzdtdlRuMnlWVkhYUjJNeF93VDFhb1dBQ3RLT1FzY0RwM0NlQTZoUA?oc=5",
@@ -291,6 +363,18 @@
    "summary": ""
   },
   {
+   "id": "cec7f5ce1785",
+   "title": "CMND Subsidiary Wins WIPO Design Registration for EV Charger",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXE1ZklXSURhbHBuczhYRENFNTczdml4cU9nM0RzSEpoOFVnbUJZYmZSX0dYZ1FWTHhGM2RHaHRnTVBIc01IbmdsMjVYN3VTWVB2S3o1RkYteUNLeWRzM1c1R1oxMXcxeHlTbC1fN3ZxOE45dHJrZTVmQUppYmxwQnBQck43N05uOFlEalM5LWc4OURsSGR3LV90dkhlNEhV?oc=5",
+   "source": "GuruFocus",
+   "sourceUrl": "https://www.gurufocus.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T13:52:49.000Z",
+   "summary": ""
+  },
+  {
    "id": "c2b0382c3fb3",
    "title": "Charging Robotics secures WIPO design registrat...",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWtxVzhJcnVnNEdORHVZQjdKakdXRGNQVW9KdGRGMktyT2JwREQzRUo0cXZDQ0hyWDd2dlNFazlkOHpfQ1B3el9xbjBWdmVubUplRzNDci1USzdhOVBoTENhWWdCbGZNM09YczRNZEdJTzVzM3lSN3NpSWxyMC14alFpelU1QkNaRzNyTTY4N1lwWVhpekEwZjRCWi1sUGlpOXFJeXFTNVpvczVsclE?oc=5",
@@ -312,6 +396,18 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-24T12:31:02.000Z",
+   "summary": ""
+  },
+  {
+   "id": "93b7534ca961",
+   "title": "«مساند» تتيح لأصحاب العمل تفويض الغير بدفع رواتب العمالة المنزلية",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10LWRWTmxLZUduSUNkcjJlTDBkSjIzRWhzekhzdHpuVGlzR2FlYW5VclphMGg1QWQ4cnZqQUwzc1dDNU1TUGVlYXhHOXFUVGczRVdFLdIBVEFVX3lxTE9oYVlCLTMtemY4dU5qV3ktT1BDNm5oZ1VTRjFvdmxnU2hVdlRJN2ctTnBWdnhrS1JTSC1WTzVva2xvdVlOS0Y4TVBIdm81Q1l4NGExbA?oc=5",
+   "source": "عكاظ",
+   "sourceUrl": "https://www.okaz.com.sa",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-24T11:06:00.000Z",
    "summary": ""
   },
   {
@@ -399,18 +495,6 @@
    "summary": ""
   },
   {
-   "id": "55efce43f83b",
-   "title": "إحالة 237 ملفاً إلى النيابة العامة بشأن انتهاكات النظام السعودي المدعو… · أخبار الشرق الأدنى",
-   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNQ29VSUlUYTZRb3IyYTVpV1lsSUFSOWIzcVFoNnhQeHUwSUg3dDdDYkd3SDNXU205RlpFRDRqS2puMEZ5bGJWTllYc2NWLTI3ZmhSNFRnOVNLNk45R1RRMFYtVlBUWERQMTFIU2JJcUdBdmFON1Q0enFRWWFuRW8wNGFwY0xRX2t6SjJXczJSWXFGdUV5RWQyZmp0NzNKM1FodHlOWmtTTXdXaEw0bkllakxwYk8tVlhzTGVrNTUtVkhTTXI1NjJiVm1fMXpTclRPNHp0S3IzRG11Yl9jTGdFRU5lUXhYTnBBV0lBdmJiWlI2THduRklONW9Qdk9iQndwOWpUVGhzbGh3TW1IeURTc2V5UjdLMlRCLUl4WkxFMFRtdi1jSmU3OHlKZXM2ZWZiX1FtZDd6UnA5YjRFYTVHS1pCSVMyVHItNXVYYVVzY2xpUmhXWXRnc0dWRUZYZFdjcGZCaWQxdFNuSTg2eUprQXdWQ0xxb1Q5c2NKbXQ2bC1iVTAyWnFaVlhsWUdUeW9ZSjg4bHJ6VWVqcng1QzZPLXR3SzBBRjkyb2NXMk9waW1xc3AxYkh4OWlfWGxLU3ZsWGtsYm9ELTMxWGhVRGJ5OVIzbVc?oc=5",
-   "source": "Yakın Doğu Haber",
-   "sourceUrl": "https://ydh.com.tr",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-23T19:37:05.000Z",
-   "summary": ""
-  },
-  {
    "id": "615d94423759",
    "title": "The Briefing: Trademark Infringement by Hallucination: Breaking Down NYT v Perplexity (Featured)",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORGFnLTZPVnVVaXdBeEZiRnZLMUY4UHpyNEo4VHAzbmdkR1pIWWl3SWU0cmhIamI5cTlFSlZ3RG02VWR6b2NkUmZFbGZ1LUdsRWVQeVJUUnVMYkNlZXRUcEppVlNNMThfZzZrbzB3SFI2cmFzQjU1MDlVazFPZzFGZkEzVHU1Zw?oc=5",
@@ -492,18 +576,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-22T23:35:14.000Z",
-   "summary": ""
-  },
-  {
-   "id": "7680fdc44378",
-   "title": "Cocaine to counterfeit goods: Inside peak season for package inspections at a NKY shipping facility",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVzBlNzg4TEZUNU5PQ1JDY3BoTE92QlNDci1NcG5ybTY2Sl91aU9FOHJSajRNdWJkVHpYa0ZtMkdHNEFZcHZoOThXLTlUYVJMOURfNmZlaDNLLVI0SFJqUXVJVEItNGNubnRuUTBjcnFOTVBFaTJZaVBLNi1Qb1NfMjZ1R0NuVkJXdWpoZmg4TlpkWFZDQlBnZjRheTJHMjcwS0hlaUtCLUEzVXlNa2VHOFVzeE8yREtSU0pBdk00LTNUdUpyRUh0UXhvMEdmU1FQNk5jX1RQZ2t0Z0tqZGhMeDBCZmk?oc=5",
-   "source": "LEX 18 News",
-   "sourceUrl": "https://www.lex18.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T22:59:38.000Z",
    "summary": ""
   },
   {
@@ -635,7 +707,7 @@
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-16T11:04:53.000Z",
+   "date": "2026-12-16T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -648,18 +720,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-16T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "df7333801591",
-   "title": "عام / النائب العام يرفع الشكر للقيادة بمناسبة موافقة مجلس الوزراء على إستراتيجية تطوير المرفق العدلي",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTNUROdjZacnViWm9YUlluMHE1U080UWVpVDhXMU5qTHNrd05QazdpWkg4LTVUcnhicDRqUmdGcDUwTTVHbUE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-16T02:19:12.000Z",
    "summary": ""
   },
   {
@@ -683,19 +743,7 @@
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-15T05:36:07.000Z",
-   "summary": ""
-  },
-  {
-   "id": "802a37803dc4",
-   "title": "النائب العام: العدالة وصون الحقوق أساس العمل القضائي",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZ1dfMnF0ZmhLeXA3SWhaVzZwN2lJdUVyZk10VGNacWkyNnlGZE95djdPMzQ5OG1LRlVQcGRxQ21jT2xvRVlFNDF0bUY3MWtMeUHSAVRBVV95cUxQZUNYaHBtTnF2YlB4ZFhlcFJnTUxqbmoybkJuUngwMGtBeTduTVJhbW9KYzRiMGpLUzZ4dXN4V3BseC1aY2tjQzZRQ19Gc2VyLW9fdjk?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T11:34:00.000Z",
+   "date": "2026-12-15T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -708,54 +756,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-14T11:03:06.000Z",
-   "summary": ""
-  },
-  {
-   "id": "399cfc0f1e98",
-   "title": "عام / النائب العام يلتقي رؤساء النيابات العامة بمناطق المملكة ومساعديهم",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Oa0xtT1VWRFJKZ1p0Z2tKNjdiTnZyTi1Gdko0RGU4bF8wRGJMd2JnOWJVM1FSLWFOS2ZYanNIb1JDOXpBelE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T08:27:09.000Z",
-   "summary": ""
-  },
-  {
-   "id": "229a24cdacbd",
-   "title": "نداء مهم من 'الموارد البشرية' لمقدمي الخدمات المرخصين.. اعرف التفاصيل",
-   "url": "https://news.google.com/rss/articles/CBMiugVBVV95cUxPU0ZXa2R4a29oYmdJNUQySU1nVWZ1UElNSk1WOTV6c0s5M2hxQUVOc0VUMlMzb25NcnZIS0txVlNVZ2ladDVUWFkwUW5CZWlvQURGSG4xekRTNE50cVBwcFBIMER2NU9lc2twbUh1NV9UYzktd091V0J0eVlvR0pDY09UMWw3VTlBbVZINkk1NUpfMkFRZzBWaUhvQnRtVk5IU19TXy05eHpQeHYzMWJfUnd3dk9pWEdTOC05SnpTRWpOcUYxRlBKVmhEV2FCNmVaRmRzMzd5bWtLM256WWd1SF9ZYXJCSnM2ZTZDSkh0V2R5cDFwcTNqcmplUlc5UnNHbGtzNzRHeWt1TFo2RmdMckNoNEw1RG84aF9ocWtOc3VwS2o5TENqUGg1ME4zQy1HNmtWalRVZ3VHSWpxV3BwR0ZaQlM2aC1yU1ladmF0cmJoa0dOUmdXNE5BTkZPNUY1ckVhaktMZ0hoNWU4Z0NJdll1ZlRKTGo5NTlnWUxmZUNvQkRTRVUtajFfYmI3U2QydDJXeXVxM3RhSERfTDRsQkpOVktrOWhuSmxVek43RmsyVE43YkhxWVp3WVVQYWhWZ1dvSVJVQmFBMEU2UGtYR3lSYndMekdaajBYMmtFVG9GY3lBa3dJUzhFbTRjV2tQWjdpamNPZTBWVjBBZXZWZEhFWW8ybzNZSFdDcVE2RG5wUzhqNm1RVkM3WWpWZEF5c25IbXpNU3dTYThXSmtlaXB0Y1Q3Z0d6ZGVGem9QUmJaaGg4TXVnb1Q0dFk3WkdhQ0t5dUNLRHliaTczTFJLX3JPcnd0Sjg3SEZxMm1ZMWxraHBPZy0xV3pLNF9EU2RCUTZmako5NUNPOVJZcmR1V25QMmNtejBrQjRFSTl2NFFIbk0zUUktcTd5cDFnLUZ3S1ZGV2dOUlYyUdIBU0FVX3lxTE5TUzBfNVFSdGtnY0YxUjUzRElSTEhKejN1cFI3WUFPUzhwdWRobWRqd0VadUxhLThxYWppVHJTSTJEak92WE5aNHYtSTdkcTZrTEhB?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-14T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "1e7c8701505d",
-   "title": "النائب العام يلتقي رؤساء النيابات بالمناطق ويؤكد ترسيخ قيم العدالة",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GVnZmRkkwS1RHWjlnR0F3V1Q3aVhsOG1Wd1o0Sm1TVmp6MHVudFFTOGd3aFZjOU1SSkxkMmFKOXpDVDRTSWQ0?oc=5",
-   "source": "صحيفة سبق الإلكترونية",
-   "sourceUrl": "https://sabq.org",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "e36ebfc39cdc",
-   "title": "النائب العام يلتقي رؤساء النيابات العامة ويؤكد: استشعار أمانة المسؤولية القضائية أساسٌ لحماية المجتمع وصون حقوق أفراده",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DMnJDcEdaaTFBVkl3U21sek4zZ3pWdGEzUXVxQUFZc05LanI4dmx1dmpxRTRMSFFhNnlvQW9fbm9udGZpNjF1WVJuUk1pVnQ4Slh3StIBVEFVX3lxTFBGU3paZWlVMkRyVG9YRmpjVEJDS2xJakpxTV9tTk9LRGpKODBDdkdVNkttSzQ3T201VUJRT21abHhIclNnVVpaUDVGc1A2NmE0UGJOUw?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-14T08:00:00.000Z",
    "summary": ""
   },
   {
