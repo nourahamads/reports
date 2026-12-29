@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:23:08.318Z",
+ "updated": "2026-12-29T06:59:39.500Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,19 +9,19 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 67,
+   "fetched": 65,
    "kept": 10
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 60,
+   "fetched": 57,
    "kept": 4
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 54,
+   "fetched": 55,
    "kept": 44
   },
   {
@@ -33,23 +33,59 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 57,
-   "kept": 37
+   "fetched": 59,
+   "kept": 38
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 66,
+   "fetched": 62,
    "kept": 12
   },
   {
    "id": "prosecution-local",
    "ok": true,
    "fetched": 68,
-   "kept": 11
+   "kept": 9
   }
  ],
  "items": [
+  {
+   "id": "253920769658",
+   "title": "India’s New Trademark Bill Could Turn Brand Equity into a Financial Asset",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdW1BU3NURnhmWEtETjZ6UjdmamVOcWhtdVZfaTI0M2lPZUtHeTI3b3E3THRqTkstZ1ZVbVNyN054RnQzd0ZIYkJYbWhGR2x1bHFpNmVKc2xWT2QzZHluR2MyelVRVUVoTDRUeThPV0tfYVFMTldKQVJBSDFiNzBjVHJwa2kwNnhoZThndlNmREc0Q0dmMnE2MXROM3dSTE0xNzBV?oc=5",
+   "source": "MediaNews4U",
+   "sourceUrl": "https://www.medianews4u.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-29T03:34:25.000Z",
+   "summary": ""
+  },
+  {
+   "id": "68575bb49d0f",
+   "title": "Pharmaceutical innovation and the role of intellectual property",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2hZZkdNaDlnLW9FeWY3c2JhaHE0dExQRnRjbk9ILVVaZGR5aFE3VFJrUXE0ZUNNQjJXbWRFYS0zSTJqdUFvYndkNGpJa01CeXBkZVBNRnJWUnA4Sm4wc0hIMkI1M256MzNDLXFHRTNjUGJsckFTV3NHOXhzV0xReU9YSjctS01kd3c5V19GMXNuV0NTSzlYamhB?oc=5",
+   "source": "Vietnam Investment Review - VIR",
+   "sourceUrl": "https://vir.com.vn",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-29T02:57:10.000Z",
+   "summary": ""
+  },
+  {
+   "id": "6492bd28ba3b",
+   "title": "Tunisia registers 3 new agricultural products with WIPO",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWFiZ2JTLXE4aXNVTDUyZjJXZkhIM3BBMjY0WGNKTVBmSEZtQ2RTbmlza0czcVFDZnNYVVNVYVVWN3BsOHFzRjB4LVVFRkhiU0kzaHRkRlFhWTQtTlAwQmNMMWh6bUoxUFpQUGx6NGRnQnNrTlhWV2ZrUDcxZnhoQXYzc21oTEZ2cmN5eFowMVdpNlNZMEY4c0FEMzVVclJJU3fSAacBQVVfeXFMT1hLMlNqQjdaTmVLYmNxMGFUY0VMaU1kMVhScEdhVjFNTWJTZGdfeVRUYWhSeGhCVVp5S25SeUg2NURJSnItWE1nSUNMZHdnMndxb295dFVtbkZqTzRUeGNUVzNGOHMyY0FPQldIT2p3bzF5Vl9fcnMtYl9kWWhoUzVsSURPRHc3YTBOVXlGdURkbkU0UEYxUVkzdUd1MEM4TGJZR3ZkSU0?oc=5",
+   "source": "Nessma TV",
+   "sourceUrl": "https://www.nessma.tv",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T22:06:00.000Z",
+   "summary": ""
+  },
   {
    "id": "894741aed644",
    "title": "السعودية تستبعد نحو 50 ألف حالة توطين وهمي من حساب نسب «نطاقات»",
@@ -60,6 +96,18 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-28T18:09:40.000Z",
+   "summary": ""
+  },
+  {
+   "id": "4d852a6a6e93",
+   "title": "Centre Introduces Three Bills To Amend Trademark, GI And Design Laws",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkxRWGlzejFhemZIQ3RtN3Q3anFEazU5Yzg2Z1FzeW9FMUY2dzdDaDVUSHBCUVZjREQtWE1vcXJ5Vm1XSEs0clFGYkE2dEYxbU45ZVVZTmhjWmdBNzhZQnVBRlYxZzFmWV9Bb2lfVUpxSlV5SU9lSS1mMDd2ZktYLTNBOVJoOFQtZFRpOVBYQnV1bnFtX2syQmg3VVREWHBoYzBpQUxRODFNcHVNS0w3Rw?oc=5",
+   "source": "BW Businessworld",
+   "sourceUrl": "https://www.businessworld.in",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T15:30:03.000Z",
    "summary": ""
   },
   {
@@ -75,15 +123,15 @@
    "summary": ""
   },
   {
-   "id": "4209ab24bbf5",
+   "id": "0a8495d13b49",
    "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تنفّذ أكثر من 297 ألف زيارة رقابية خلال الربع الثالث من 2026م",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE81WlhWX1RXaXZibmw5eUt5Ui1PT3JNRkFyTEVNSHpNQkctZ3I0NzBDdnA4S3RoYmx0WjhydXA5SXo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53Q3NjbjJ6dFlYbG9STmh4bnJMRmxSMHdiRlhVWnc3TXFYbElBd20wVnZNWTRkY1ZUVUlnRlpRNTZMVHlIVEE?oc=5",
    "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://spa.gov.sa",
+   "sourceUrl": "https://www.spa.gov.sa",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-28T13:08:12.000Z",
+   "date": "2026-12-28T13:02:52.000Z",
    "summary": ""
   },
   {
@@ -120,18 +168,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-28T11:12:01.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4d852a6a6e93",
-   "title": "Centre Introduces Three Bills To Amend Trademark, GI And Design Laws",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkxRWGlzejFhemZIQ3RtN3Q3anFEazU5Yzg2Z1FzeW9FMUY2dzdDaDVUSHBCUVZjREQtWE1vcXJ5Vm1XSEs0clFGYkE2dEYxbU45ZVVZTmhjWmdBNzhZQnVBRlYxZzFmWV9Bb2lfVUpxSlV5SU9lSS1mMDd2ZktYLTNBOVJoOFQtZFRpOVBYQnV1bnFtX2syQmg3VVREWHBoYzBpQUxRODFNcHVNS0w3Rw?oc=5",
-   "source": "BW Businessworld",
-   "sourceUrl": "https://www.businessworld.in",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T10:30:05.000Z",
    "summary": ""
   },
   {
@@ -255,18 +291,6 @@
    "summary": ""
   },
   {
-   "id": "00d248b374cb",
-   "title": "Keringkam artisans seek intellectual property protection to preserve heritage",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnJ6c3dNbEFxR0FETFV6WG5xYUpZWnNHUnFZSHdncWVpeVF3cWdHZ3VQMlhMOTZlRHQxR2hpaUFKX3VqMk1lNXJPbmc3cUMxeGpsd2xhd2FmRFE4OGhCMHhwUXIyWW1qbkFjSW9IYmZIVmQzcHc1SHhGUXZtb0ZvM05xcmFUSmVnaW80NG9ORUtBWUxrWHFrZWVNbXltX2lmcTdHTTVUZWhNaWRVb2Vqb3BSQml4djlhcFhUNlJIc1hyOXFWTFhmaHAxTDVuR09MRTZFWW9R?oc=5",
-   "source": "Sinar Daily",
-   "sourceUrl": "https://www.sinardaily.my",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T17:04:47.000Z",
-   "summary": ""
-  },
-  {
    "id": "5995b11ccc2f",
    "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
@@ -336,6 +360,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-25T18:00:17.000Z",
+   "summary": ""
+  },
+  {
+   "id": "8c46eda4bb0c",
+   "title": "وظائف وزارة العمل توفر 350 فرصة في 6 مناطق برواتب 10500 جنيه ومزايا سكن ومواصلات",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWVVQTk0yamlaT0NCelBNWWJGMVBzcDYtM1BadVJSV0hCVUo4X1VGT1J4T1R5T0hrbTV1eXVVajdlRkpEcEVvMDJhNk9VelYxdVI3bkkyc1F2MEswc21QMC1Zb1lZZDdzT2ZITDhSbTdTZTBZRlV5Y1BVYzBwLUJJMmVKYlh6Tl9wY3R5ckdKX3hNNmtWMG1jNWNlRFdtZ3lrVEJyaWNhZFhUc25sa2JHZTZhTU9BWjBEOF80VEVMWkxnakJySFZTWEQycVhXUzZ5d1habjdpTVNCMHZpV1VzWkd2MTI0YTY3Y3lfVThHVG9WeGtwaTVNX2hjNHA0NDdiejZQNjU4TG5JdkpmNWx0WTVua2ZwTk5XMTY4VEU5RC1fNnphUUNXQ1RuTmZZbmtMLU5LZTEyZlFGVU9CRjJnczdCVDFhMWdjLW83ajB5QTM?oc=5",
+   "source": "الاستاد الرياضي",
+   "sourceUrl": "https://www.alestad.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-25T15:59:13.000Z",
    "summary": ""
   },
   {
@@ -555,30 +591,6 @@
    "summary": ""
   },
   {
-   "id": "ced4e8733657",
-   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
-   "source": "THISDAYLIVE",
-   "sourceUrl": "https://www.thisdaylive.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-23T00:52:03.000Z",
-   "summary": ""
-  },
-  {
-   "id": "bd481c267db5",
-   "title": "Yamaha Pakistan Readies Legal Action Over Trademark Misuse",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTlZYMjdIWkdSd3laZ0FfTmZZUUEwbHJtcDdyNzlKb0x3blNSN0VKckVuaER4WHoxcjhqeXAxUjYxQTdZaXpFb0pwMkFOenRzWV9oaGFaczBjeVVVRmNvZ0FobGJvWjBfbzUySG9yd0lVOU11NU90MkliOTBIajRjbFJ4alItZ0FDeHhQWg?oc=5",
-   "source": "TechJuice",
-   "sourceUrl": "https://www.techjuice.pk",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-22T23:35:14.000Z",
-   "summary": ""
-  },
-  {
    "id": "83061f0a05e6",
    "title": "مجلس إدارة الهيئة السعودية للملكية الفكرية يعقد اجتماعه الثالث والأربعين",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VE5FZkRhY09nNHVDenU1RThOblJDMW96QzlvOGZEelpLTTUzR0pRYWxQWWRMaEt2aWJWVUZOX0dXZVlYTkI1dHN4eW1UWkZJbEhMd0owSTFoQUl1V3U2WA?oc=5",
@@ -651,18 +663,6 @@
    "summary": ""
   },
   {
-   "id": "48800e094061",
-   "title": "السعودية تنشر لائحة العمالة المنزلية الجديدة.. 10 ساعات عمل يوميًا وأجر إضافي وإجازات مدفوعة",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50MkFLN21YUWVGZkR1eXBrOUVveHJmbnREbjlJN0RQcnpYVHo2Q0pOZ01XUHl2dy1wTFQ4VkFkVEVWMHdWSlhCQjgtcWZDRml6c05MeHhBcGpNQ2ZVeERqcTVyNHI1ZzRkaE54TmVaR3BMTEFocFktaWdR?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-19T06:14:17.000Z",
-   "summary": ""
-  },
-  {
    "id": "b04f9f21ab49",
    "title": "علوم وتقنيات / جامعة القصيم تسجل براءات اختراع لمنسوبيها في المجالات العلمية والتقنية المتعددة",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PdzhWb0ctcnNURjdtdjhUbVlJb0Vqc1g3Y0g1RzVzS29rRm5rZXlmU3M5NlI0bmtzdmlqdTdpWE5meEg5Qmc?oc=5",
@@ -707,7 +707,7 @@
    "scope": "محلي",
    "topic": "prosecution",
    "topicName": "النيابة العامة",
-   "date": "2026-12-16T08:00:00.000Z",
+   "date": "2026-12-16T11:04:53.000Z",
    "summary": ""
   },
   {
@@ -720,30 +720,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-16T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "98c6fbe0a524",
-   "title": "النائب العام: إستراتيجية تطوير المرفق العدلي تمثل إطاراً شاملاً للمكتسبات التشريعية والقضائية",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tTUNHbDY1UGxHV0UxZnBXeXB6ZlZrbXMxeUZDNlhCZTl4WnZPZjFmbGxfUFlVRzJzeUgtUXYycWpuRXVaRnJDdHB6ZHlFakZIcVHSAVRBVV95cUxQbG02YXp1T1hySkdVZWRkN1F6NkdsclA1dGxYakxGeTZ6M3hBc3BwWWhkZDJLWnBFdVVzT1IyY2RDaUZJRXBKNnpRaGV3WXhZMERsSjc?oc=5",
-   "source": "عكاظ",
-   "sourceUrl": "https://www.okaz.com.sa",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-15T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "75cc330dc2ec",
-   "title": "النائب العام يؤكد دور قيادات النيابات في تنفيذ استراتيجية 2027-2030 ويشدد على صون الحقوق وتعزيز العدالة",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pa1pYTFZKYU5ESWpFeWRJOVNWcFdlMVdsVVJyR2dvbjFHbXl0UzQzTmJVcEV5R0p1QXVLMGZOMmxtNEk4X1h5U1k1cVV2SjIt?oc=5",
-   "source": "https://alsaudi.news/",
-   "sourceUrl": "https://alsaudi.news",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-15T08:00:00.000Z",
    "summary": ""
   },
   {
