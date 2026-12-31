@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:12:16.927Z",
+ "updated": "2026-12-31T14:27:39.930Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,20 +9,20 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "kept": 9
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 66,
+   "fetched": 67,
    "kept": 4
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 55,
-   "kept": 41
+   "fetched": 61,
+   "kept": 48
   },
   {
    "id": "ip-global-piracy",
@@ -33,33 +33,45 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 56,
+   "fetched": 53,
    "kept": 32
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 63,
+   "fetched": 61,
    "kept": 12
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 58,
-   "kept": 6
+   "fetched": 59,
+   "kept": 5
   }
  ],
  "items": [
   {
-   "id": "ced4e8733657",
-   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
-   "source": "THISDAYLIVE",
-   "sourceUrl": "https://www.thisdaylive.com",
+   "id": "4ee9103a04b1",
+   "title": "Four reasons why intellectual property infringement remains a complex issue.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdGY3TElFWDFrQVd6YS1QV0o5VGV6UmlwN19kMDlad3FtZ3pfMnl3R1pSN0NDcmRESVBFeXBpUFpSeUd1ZlYyNFlLYjlXck5jWFU0eUFvRjQ2aHJ3QnNHX0JNMUNBeHd5R3B5a1lJVzJDX3ZqU2toN3Rfa1BOUmdKek50VmF0Tmc2QVNV?oc=5",
+   "source": "Vietnam.vn",
+   "sourceUrl": "https://www.vietnam.vn",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-31T01:18:30.000Z",
+   "date": "2026-12-31T09:07:22.000Z",
+   "summary": ""
+  },
+  {
+   "id": "d86dda185fdf",
+   "title": "Inside India’s new trademark bill—protection for distinct scents, brand-backed loans, tighter deadlines",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWhyVFZENl9tRGhsZTFzTzNrc21OTUdCQmNSSG1BWWZOUTdTSHdwUDBtUWhzNXNQTDE0cHBWOGdaY0NsVWVWbFo2ZkR5dWZFVHFiZjRDY2FkYXNpQkI0WG01U2NRREtYYmx1dkQ1dV80Z3FsRVFKWUxCdUFXdnJmS00yVjI4Q0lNblNmUnM4ODBCeEFLSTBkd1hwdTBvcUM1bjlUMDlCOHRvSWRzd203VTlYbnFDNWs1aFdpZnVCRFdJUWRKamFzZmNrUFJIdnJoWHdKdktB0gHbAUFVX3lxTE1NRHZDeWFZRVB2VWhzT1E2amsybkV3RGdnSHk1LU52RzZrN3NNTDZIVmFQV3JwUW9mTXRrRDctOGk5VkJSRE5pRkd2WXU3blRzeDUxRjJKck1yNjhyTDNTeGdIczdlUERVazFfRERfd3JzbHoxSnUwZUJvLVZlTUl1RmZVazNlOERadUpVd0RpQWNKcll1bmFhTHR1TmlwWllOSG9YclFaVVdYdTVtQTZpMW9NWEp3azJWbEpvb1poMGRSUlBaTVZjUWVFMHN5MzJwOC1HMVotYmJWWQ?oc=5",
+   "source": "ThePrint",
+   "sourceUrl": "https://theprint.in",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-31T07:02:16.000Z",
    "summary": ""
   },
   {
@@ -171,6 +183,18 @@
    "summary": ""
   },
   {
+   "id": "11d95f642670",
+   "title": "Trademark Infringement News and Updates",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NRWN4OHVwdXk3M0VZSi1oNVN3YTFqNFkzMEUxR3BpOXlBZVhNdjM2Ym8yT2h1OE1TbDY1NE5lcHB5TUItX2NiaA?oc=5",
+   "source": "Adgully",
+   "sourceUrl": "https://www.adgully.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-30T05:53:27.000Z",
+   "summary": ""
+  },
+  {
    "id": "101fcd4e94fa",
    "title": "Korea Patent Attorneys Association Signs Pact With WIPO; Korean Patent Attorneys to Help Resolve International Patent Disputes",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tV2tLUzc0U0NvY1c3V25wSXVkXzlFWVF2X0xYYlBxYlZ3SnVZTElFZnZpc0NndHNsX0Q0SFFwMFpQSjNNZ2tDVVNOVmxXWVNPS2c?oc=5",
@@ -204,6 +228,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-30T00:44:30.000Z",
+   "summary": ""
+  },
+  {
+   "id": "92e31c1c4b6e",
+   "title": "Increased US Enforcement Laws Provided by Newly Signed “Prioritizing Resources and Organization for Intellectual Property Act of 2008”",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQXzFLOWFnZURXVlV6Wm5RS1hxekZYeThwalNjUFpJcFplRkRBODllMWxOaDVNX2ZpREduYnMyNHBwSGcyMHQ5LWZ4cjRMbHR1dEdrOVFCUDE1Y0hKRFdmdU01dm9EWTl1SFBBQkF5RDhxREhuX0h4UTN4QzRNLXR1WVVDdmN1VXVuTHJQaG9EamJhREpZMHRuTENRRkJmV3pGNDZkZkU5eFF3ODh4dUF0VjZuNHBVQkhiQjJDay1Nbk9JWDhkbXJvMnhiSGtyM19Mc29QN25famVkdm1vWkh5UlZKLTRnNGtSUjVrd0RBdEFIWmRsdnZ2Y0cxcEUxR2ZJVDhHMVlBT1hpYnhkY3lWeGJEQ0lXNzM1LUVfcndPUmdRTXJ4b2kxbklsT2tvdVRqWWw3SjY0UlIzb1RxUGlYc3U4SXJwRFU?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-29T19:39:07.000Z",
    "summary": ""
   },
   {
@@ -291,15 +327,15 @@
    "summary": ""
   },
   {
-   "id": "b867f5ccb360",
-   "title": "Trade Marks Amendment Bill 2026: Centre proposes wider protection for brand identities, faster trademark registration",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0UtY2Vsb3FCdHI2eVBEcjFXZU1zb2kyUTRaNDFUS01vWVlaeHNxbHBBckhRQUdMS2xHM2ZWUDNtUEdPYTRlWm5aMDg2TGRQaXpGWnVCc0Y5ZkhVQzNDWmptSk1sOXVMR1F0cVMzbnIxOXVsTzRGVUtReUpJbUVvalhMZVlLZEFWa184a3dURUVpTWxJVFM5R1o5UndTaVhnTi1FTjdNWXJnclJNT04tb3UwN1FHR19YQUFXbzdKTVpIaDDSAcgBQVVfeXFMTV9qQk4yUTNTUFJJUVRZcUJsVzVzdHZvNDBkUEJJWFNSVG16ZXg0NENlOG4yUzRMTlZkYkY4NU02RURqN2NsbW1ZWDVDSWhlbjNKbm5lbnp5ZVRHZnF1NjVkTlpyeU85X0N4bXdZTndzNTdLMDcwUG0wMHNyczdvMWlqQVBDRUFxODVrQlVQb2FxZmlNU1AzZG9kdHhvbndfYnM4cEpMRlZDWndfZjJwS1FNaTFLX0lqSU8tZzJUbTRQeHhrNjd4S3o?oc=5",
-   "source": "Storyboard18",
-   "sourceUrl": "https://www.storyboard18.com",
+   "id": "253920769658",
+   "title": "India’s New Trademark Bill Could Turn Brand Equity into a Financial Asset",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdW1BU3NURnhmWEtETjZ6UjdmamVOcWhtdVZfaTI0M2lPZUtHeTI3b3E3THRqTkstZ1ZVbVNyN054RnQzd0ZIYkJYbWhGR2x1bHFpNmVKc2xWT2QzZHluR2MyelVRVUVoTDRUeThPV0tfYVFMTldKQVJBSDFiNzBjVHJwa2kwNnhoZThndlNmREc0Q0dmMnE2MXROM3dSTE0xNzBV?oc=5",
+   "source": "MediaNews4U",
+   "sourceUrl": "https://www.medianews4u.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T04:01:01.000Z",
+   "date": "2026-12-29T03:34:25.000Z",
    "summary": ""
   },
   {
@@ -360,18 +396,6 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-28T18:09:40.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4d852a6a6e93",
-   "title": "Centre Introduces Three Bills To Amend Trademark, GI And Design Laws",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkxRWGlzejFhemZIQ3RtN3Q3anFEazU5Yzg2Z1FzeW9FMUY2dzdDaDVUSHBCUVZjREQtWE1vcXJ5Vm1XSEs0clFGYkE2dEYxbU45ZVVZTmhjWmdBNzhZQnVBRlYxZzFmWV9Bb2lfVUpxSlV5SU9lSS1mMDd2ZktYLTNBOVJoOFQtZFRpOVBYQnV1bnFtX2syQmg3VVREWHBoYzBpQUxRODFNcHVNS0w3Rw?oc=5",
-   "source": "BW Businessworld",
-   "sourceUrl": "https://www.businessworld.in",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T15:30:03.000Z",
    "summary": ""
   },
   {
@@ -483,9 +507,9 @@
    "summary": ""
   },
   {
-   "id": "34fbda0d4aab",
-   "title": "Intellectual property needs to be transformed into economic resources.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjJlSEc0RGtYbmpUZmtZQWxiZjJodVBQTm1fdGRJSGRVaGpJdHlYY3pfaW05VFhTaHctdTNTVFExaFIwcDRxbVFTVG5TbFJTMEx6d19VSklaWUtJcnZZTGEzMi1zeWFrRWdRb3dxZklKQmJuUDE4RXhtRXlEaUJWYzlCZklFb2VFcmRLdg?oc=5",
+   "id": "9e7b39477375",
+   "title": "Proposal to create separate laws for three groups of intellectual property rights.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmlCeHVteFJUcDloWmRUWU5HcWNxQkc3bFE0cjJSdXFGRnNRaE8zMmFlQmtEaDE3S0JOT1BNNUttd2JMTXF6ckctYWs2dUpjMU5RdzRCdnp1Vjd0bndoR2J5U21RaVRPZ0xhTEF0RVRnOHRrTkhJaGpFYmNxdm5wSTNGckwwSEcwZnZ2dkF3?oc=5",
    "source": "Vietnam.vn",
    "sourceUrl": "https://www.vietnam.vn",
    "scope": "عالمي",
@@ -531,18 +555,6 @@
    "summary": ""
   },
   {
-   "id": "07ab4d012ef1",
-   "title": "Why Your MLS Could Soon Own Half the Copyright on Your Listing Photos",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlRpV05kTTA0SVNoQkx4N1NESlFSXzJ6eGd0ZW9EQnFXUExQNEZjdW1VbVpnRFdPQXdEcHhSTG8xcDJ1dUFMcWpyZnBqcGllaWJHQ01VTEIwa1FfYVQtOTktR0dxcVFiY00zcFJuUXlweVdyc3NEMm56c3hHOHFSaWZrTW1mb2FFYUVMQS1iSEdJZWVMQzU0bXQzNnZvQ0pFdHR2WGtTWQ?oc=5",
-   "source": "Fstoppers",
-   "sourceUrl": "https://fstoppers.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T14:03:02.000Z",
-   "summary": ""
-  },
-  {
    "id": "504ddbdaa348",
    "title": "الموارد البشرية السعودية توضح كيفية المطالبة بالرواتب المتأخرة مباشرة عبر محاكم التنفيذ",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kY1JCaUdiM2R1VEZjSHMxVXBtdy1oMHpOZkJTTXhzclVaMWZUaHVQNnVhclJCRFhBT2h4TkhHblJ4SV9VeWNocnF3SGxYVlMzV2YxOGE0MGxrTjJnenBIUjJmX1ZTYUZRMXAzclJTQ2lZemVUQkhXVg?oc=5",
@@ -564,18 +576,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-24T10:29:09.000Z",
-   "summary": ""
-  },
-  {
-   "id": "71b63d84ff23",
-   "title": "2 women face charges for allegedly selling counterfeit goods",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHY1RWw0WEV3ZzBkSkVZazItZDdLX1ZHSFBhMmxLeEpIVFluRzRvRHZDbFU2ZHNTa2Q5MGNZVVRrSU12RktneEJveElUTU5wcFNiU3IzOHVKbjhBaHBTcGoyZGxRc09TRHdYVXJ1aXZwUWUtZ1plOC1MRk0wdmR4SHVRa3Y2bFJVTHlnY1N5SjJIWXI0azlnWk1oZE10cV95YUNhd19pUUFkM1k?oc=5",
-   "source": "Atlanta News First",
-   "sourceUrl": "https://www.atlantanewsfirst.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-24T09:00:00.000Z",
    "summary": ""
   },
   {
@@ -660,18 +660,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-17T12:26:02.000Z",
-   "summary": ""
-  },
-  {
-   "id": "87bce96d72ea",
-   "title": "النيابة العامة تكشف ملامح استراتيجية تطوير المرفق العدلي بالمملكة",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02RjNxVEVkNHc4b181N013bEVNQy1pelFwcVB1Y3FIWVFCYUhDY045M281N3VVQm5fOW1UYmttY0h6eVRZVHNB?oc=5",
-   "source": "صحيفة سبق الإلكترونية",
-   "sourceUrl": "https://sabq.org",
-   "scope": "محلي",
-   "topic": "prosecution",
-   "topicName": "النيابة العامة",
-   "date": "2026-12-17T09:41:54.000Z",
    "summary": ""
   },
   {
