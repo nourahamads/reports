@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:35:29.095Z",
+ "updated": "2026-12-31T06:12:16.927Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,8 +9,8 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 67,
-   "kept": 10
+   "fetched": 65,
+   "kept": 9
   },
   {
    "id": "ip-local-piracy",
@@ -21,8 +21,8 @@
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 58,
-   "kept": 44
+   "fetched": 55,
+   "kept": 41
   },
   {
    "id": "ip-global-piracy",
@@ -33,8 +33,8 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 59,
-   "kept": 34
+   "fetched": 56,
+   "kept": 32
   },
   {
    "id": "labor-local",
@@ -45,21 +45,21 @@
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 60,
+   "fetched": 58,
    "kept": 6
   }
  ],
  "items": [
   {
-   "id": "1dcb7c894a7e",
-   "title": "WIPO Academy Joint Master’s Programs in Intellectual Property Expand Access to IP Education Worldwide",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazNuNl9BYnFQSmljYXFEZXBFTW1PUXJ2dTBQOEhrcFJHQklBWU1sVDg5clVkODVjSks3V0RhUXlEM2hrOGJLQU53eDZSYVI0dWRZbmxfNkYwZHBiV1JfdlZSZk5hUU13b3AyMXpNYUNWYXA4VElUUUwtQWtLVG5pMVFyNHNpZ21ValcybU9lU2J5VC1WR0xncVZKZ0RSbkYzWGJIeU55TTVOZGVDV1BfVnNjTTBaQUVsbWhhSGtJTC1NeW0xSWdLdi1jUVIxNjQ?oc=5",
-   "source": "WIPO - World Intellectual Property Organization",
-   "sourceUrl": "https://www.wipo.int",
+   "id": "ced4e8733657",
+   "title": "Adedayo Showcases Waste Management Innovation at WIPO Investor Forum",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRfUXpkWUpQZVdhTEZtSTBCMHRYeGU2VllEQ04taFc1S1hvcjVDRE9nenRoek1KOGR1czI3YmZ3SmN1N3N3RmVfdGNoUUJNQmk5VDZBdFZNNDF6MW4yRlFOMWtxRVYzcURCMm5DRXBjdl9LTGJTYXdXVUhWbTVvTlM1OWV0d2pCdlFxMUQzU2NKS0plUWZEaUx2MG12b2tINDE4eVRqNGdwaEJv?oc=5",
+   "source": "THISDAYLIVE",
+   "sourceUrl": "https://www.thisdaylive.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-30T17:00:42.000Z",
+   "date": "2026-12-31T01:18:30.000Z",
    "summary": ""
   },
   {
@@ -71,7 +71,19 @@
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-30T14:45:58.000Z",
+   "date": "2026-12-30T17:42:22.000Z",
+   "summary": ""
+  },
+  {
+   "id": "1dcb7c894a7e",
+   "title": "WIPO Academy Joint Master’s Programs in Intellectual Property Expand Access to IP Education Worldwide",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazNuNl9BYnFQSmljYXFEZXBFTW1PUXJ2dTBQOEhrcFJHQklBWU1sVDg5clVkODVjSks3V0RhUXlEM2hrOGJLQU53eDZSYVI0dWRZbmxfNkYwZHBiV1JfdlZSZk5hUU13b3AyMXpNYUNWYXA4VElUUUwtQWtLVG5pMVFyNHNpZ21ValcybU9lU2J5VC1WR0xncVZKZ0RSbkYzWGJIeU55TTVOZGVDV1BfVnNjTTBaQUVsbWhhSGtJTC1NeW0xSWdLdi1jUVIxNjQ?oc=5",
+   "source": "WIPO - World Intellectual Property Organization",
+   "sourceUrl": "https://www.wipo.int",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-30T17:00:42.000Z",
    "summary": ""
   },
   {
@@ -195,18 +207,6 @@
    "summary": ""
   },
   {
-   "id": "92e31c1c4b6e",
-   "title": "Increased US Enforcement Laws Provided by Newly Signed “Prioritizing Resources and Organization for Intellectual Property Act of 2008”",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQXzFLOWFnZURXVlV6Wm5RS1hxekZYeThwalNjUFpJcFplRkRBODllMWxOaDVNX2ZpREduYnMyNHBwSGcyMHQ5LWZ4cjRMbHR1dEdrOVFCUDE1Y0hKRFdmdU01dm9EWTl1SFBBQkF5RDhxREhuX0h4UTN4QzRNLXR1WVVDdmN1VXVuTHJQaG9EamJhREpZMHRuTENRRkJmV3pGNDZkZkU5eFF3ODh4dUF0VjZuNHBVQkhiQjJDay1Nbk9JWDhkbXJvMnhiSGtyM19Mc29QN25famVkdm1vWkh5UlZKLTRnNGtSUjVrd0RBdEFIWmRsdnZ2Y0cxcEUxR2ZJVDhHMVlBT1hpYnhkY3lWeGJEQ0lXNzM1LUVfcndPUmdRTXJ4b2kxbklsT2tvdVRqWWw3SjY0UlIzb1RxUGlYc3U4SXJwRFU?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T19:39:07.000Z",
-   "summary": ""
-  },
-  {
    "id": "86b6a05a678f",
    "title": "بعد اختراق وزارة العمل.. السعودية تحذر من هجمات إلكترونية ضد مؤسساته",
    "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQcFBHVXl5R3ZpNU1ZTWtwcFR4NjRaSzhvTXM2cV9KeFY4b2h1dmkyMExTUDlTTW1rdE9GX1NhQ3JCOW9rVWZuSFBxUkRPd3NEWVhROVVlcXJ2aXhuaDFYSllhdURZWVhpZ1JYVTc5eHctSzVERnpuaUtMa3c1YUkzdFVfWGNaQkVqa1VTeFlWZzFWc1J2YVFlTFZMbktpNEQyVWxqam1jWHlsSlFGWXMxUGdodTVQRTBaeW5ZaGdpai1kSVNOUHFKZ25RQ0JUdW01bWdSQXdBRF9ZdVZkMzN4RVA4UFlzOWZraU1vMVBJel85ZUVWR0RES24yUW14NnNRTnlIVGZHaktVQnMtLW1FTGRCWXNMMmZoWlNPX2VJeEV0azM4QXNSNURPVHZJM0YweEE5UG00eXF0NEhWTEVHcUpSTGd2ZlhhcFVoX1RNYkdwWFJLRU1KbWZzYVZhWjZvS1g1Z2FEanNlQkkzUGM2LUtQZHpTdGlkcHdpek9PZDRNR1NId0duT3dmdW5lSGZ0NnRxREFYNVFJcldzVDRfN1RuZFpYZm1LZi01V2NYZjJEMkFTajNUMVJQNTBqcHpUSHZ0UzNJMUs2dW52dWtDemtCQURLbThqWlAtRU56c3NFeDRMQkNYN3pCZmgyLU1lYTZpdUEtQk1HaGpZbE9Hc3pyelRRcU5ib0E?oc=5",
@@ -315,15 +315,15 @@
    "summary": ""
   },
   {
-   "id": "75dd36b731a3",
+   "id": "256275e7f8ff",
    "title": "WIPO Releases PCT Applicant's Guide Updates",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVBvRm8zNndZWVFCdHlBS2UxYzlraU5xSmpGck1oWTZmWk1DbzZMcS1nU3JrYWNkU2NJcGZoTExTcXZ1UXo2bEs0Y1VvSGlQMGQ4MnZNcDZWdHhrMUJvSlIyNUVNRFEzTzdWLV9QZ2N4VXZEcko2NnBmVm5nWGZ1TVQ2bW9JQ0JMcWFpbUh4RDJhc2NHLUltb2EwSk50ck1fc2p1N3BBZHZ0NG9Da1JGMnFEa2lZeXVy?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXdOSUlSRVNlNWFWdllhZW91WlJobENCa2V3WW43ODdjdFZUS3NVVFBlMFo3c3F1cldTbHFUc3hfUjBfVUkyRmJLSHFRLXBvdDJ4LUxqeXlMVXZ5aWdwRDNlUG1vSUNWaVNtYnVVWFZQUEFGSUE0cUoycWhQZE5MUW1UU2M5WHA4NzE3dWhsY0RLSHRoQ3JhRWNBR1JObzlVNTVkYkVoa0p0Qkh4VENNejA5dThlQUxRSnRr?oc=5",
    "source": "Legal 500",
    "sourceUrl": "https://www.legal500.com",
    "scope": "عالمي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T01:25:51.000Z",
+   "date": "2026-12-29T00:31:30.000Z",
    "summary": ""
   },
   {
@@ -483,18 +483,6 @@
    "summary": ""
   },
   {
-   "id": "9e7b39477375",
-   "title": "Proposal to create separate laws for three groups of intellectual property rights.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmlCeHVteFJUcDloWmRUWU5HcWNxQkc3bFE0cjJSdXFGRnNRaE8zMmFlQmtEaDE3S0JOT1BNNUttd2JMTXF6ckctYWs2dUpjMU5RdzRCdnp1Vjd0bndoR2J5U21RaVRPZ0xhTEF0RVRnOHRrTkhJaGpFYmNxdm5wSTNGckwwSEcwZnZ2dkF3?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T08:00:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "34fbda0d4aab",
    "title": "Intellectual property needs to be transformed into economic resources.",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjJlSEc0RGtYbmpUZmtZQWxiZjJodVBQTm1fdGRJSGRVaGpJdHlYY3pfaW05VFhTaHctdTNTVFExaFIwcDRxbVFTVG5TbFJTMEx6d19VSklaWUtJcnZZTGEzMi1zeWFrRWdRb3dxZklKQmJuUDE4RXhtRXlEaUJWYzlCZklFb2VFcmRLdg?oc=5",
@@ -579,6 +567,18 @@
    "summary": ""
   },
   {
+   "id": "71b63d84ff23",
+   "title": "2 women face charges for allegedly selling counterfeit goods",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHY1RWw0WEV3ZzBkSkVZazItZDdLX1ZHSFBhMmxLeEpIVFluRzRvRHZDbFU2ZHNTa2Q5MGNZVVRrSU12RktneEJveElUTU5wcFNiU3IzOHVKbjhBaHBTcGoyZGxRc09TRHdYVXJ1aXZwUWUtZ1plOC1MRk0wdmR4SHVRa3Y2bFJVTHlnY1N5SjJIWXI0azlnWk1oZE10cV95YUNhd19pUUFkM1k?oc=5",
+   "source": "Atlanta News First",
+   "sourceUrl": "https://www.atlantanewsfirst.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-24T09:00:00.000Z",
+   "summary": ""
+  },
+  {
    "id": "2a09eddcc8ab",
    "title": "علوم وتقنيات / جامعة الأمير سطام تسجّل 4 براءات اختراع في أمريكا",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjcXFmazNldGl5OWRGNXZtWnNjX2NQUVF3MUNVTmVLRVB2Qkw0TERITS1XSFNRMnJNa0I1Y0V1YkM4Rjdjenc?oc=5",
@@ -603,15 +603,15 @@
    "summary": ""
   },
   {
-   "id": "4cc63f44645d",
-   "title": "تنفيذي سعودي ضمن أبرز 100 شخصية مؤثرة في مستقبل اقتصادات الملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOYUhRbGFBcVllM01Ka29kUlVlNEp1UkJaTElKT1hKSU93c2ZHZUZJelRPekx4Ym52dG9SQ3VfWEpPeUZDZW1vVUE4NkZscWtZcnF2M3ZKRWhRMkFIVUptWjZZX2ZVUWo5NmZ5SW41czFfTldHR0hSLVh3YUFkaUxiV3paRmQ0Rm82WHU1UmJLZWdvVFJHMjItS0Itckl5U0VtdE5VMWMzaXk1aVpWME1HMlNVTWNISUpxYjJIWnZoU281WlZyTW9xTXduYWJIdWswOEJMcFVhLTA0LTM5c0VmQWdBYzNWMHB4Q0M5WWpZZnRpVVNyUnpadGdxMGFEekNEMENjbTBlTzF2SDZhUDkwNXBMT25CR0RhWUxDUXpwQklXcWRvbm5OOEdxOS1tR1NuWlhSbDllRXVneXdsTmx0VEs2RTlTVnVDN2FaSEhNWjYycDJmQTFDRU8wTDRTNXpBMTYwNDJaVmlsT1h5Y2RJczJuR1lyR3VyY1pRbHVTNEN4TmdFaGx0MUhzR1NTeXJwc215dE5GVzlsaGdKelZzdExiaGU3bE5PM2Zuc0ZfYVFJZlppZlhmMmlGVl9fOHZSMXFKTmU1TkFkTVNIZ2M3ZE1YLVdwNlMwTktwQ05kRXUzRG5FVm1pOC1OQTBGeDBmM2twTUNiSVg2c3A1MXVJZmZMVmdjLXgyRmttWm5uQjFrLUZyS2d0ZWJoU2NzcktXRFJCd3lic3FoNFJXZ3ZXdHFkQXJpLVpZeEVFYkdxblVqMW1uUnhqSnAwVmZsQml4c1RzdXBMNFRIckt5VHpPMg?oc=5",
-   "source": "الاقتصادية",
-   "sourceUrl": "https://www.aleqt.com",
+   "id": "a4eccb742411",
+   "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تحصد الجائزة البلاتينية في \"التميز في تطوير قيادات المستقبل\" ضمن جوائز SHRM MENA 2026",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KZVh5eGRGNjRpajZqRjNRZmVZNXpMcU1DVHhmLS0xcmdSWlpqNjBwa21TQU1HQzh0dDQ0ZldTMHl6bTl0ZkE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "sourceUrl": "https://www.spa.gov.sa",
    "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-21T08:00:00.000Z",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-20T14:25:24.000Z",
    "summary": ""
   },
   {
@@ -624,18 +624,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-20T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "dbe544013864",
-   "title": "لائحة العمالة المنزلية الجديدة: تقييم أصحاب العمل بالسعودية",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVW9kMG16ejlhWlZmM1B3UVI5OWF6UEd4U2RTd2gySnkzLUtCZktnbTE3RXFVYTh6RHBVd2lFYkZGNmM5R1Uxa3RWRVVfYzFVOUxkc2xBTXNvbzFYUUFVSUU0ZEplQVR5T19OVUJUNVVHWGJqOXBjRjIxT2haU1B0MXZrM19jX2l5Q2I0OXhNVE9HWmpvV1hSRU9LdjhYcnIyWE8zRktXcw?oc=5",
-   "source": "أخبار السعودية | saudi news",
-   "sourceUrl": "https://news50.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-19T17:12:23.000Z",
    "summary": ""
   },
   {
