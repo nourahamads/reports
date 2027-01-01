@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:46:35.475Z",
+ "updated": "2027-01-01T19:47:51.823Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,20 +9,20 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 68,
-   "kept": 11
+   "fetched": 66,
+   "kept": 9
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 68,
+   "fetched": 69,
    "kept": 5
   },
   {
    "id": "ip-global-enf",
    "ok": true,
    "fetched": 59,
-   "kept": 46
+   "kept": 47
   },
   {
    "id": "ip-global-piracy",
@@ -33,23 +33,47 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 55,
-   "kept": 34
+   "fetched": 49,
+   "kept": 31
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 61,
+   "fetched": 62,
    "kept": 10
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 58,
+   "fetched": 62,
    "kept": 5
   }
  ],
  "items": [
+  {
+   "id": "a19f90cd1022",
+   "title": "WIPO Global Awards 2027: free to enter, Nigerian small businesses can apply from 15 January",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelQyc2E5aURJVEc5ZWZNVUxxYWxDTHFpUTN1ZU41WG1NMXlHZDBxYTkwcE9kVUREb3NQOXd1Y1loZ0pLVnh5ZXE3OTZsUzFvTUFaLVRzR1JEVTRTMDlQYmNKVjdvOVoxNTdRdGYyU0RQSGZ3S1ZtZmwySGg3ZWJBSHAwYlJySWtxZE9XNVBkSUs3RUhnWTgyTnRxdkg3TEJlV3BWUHZYOTI5YmotdWJQdHByemZPS09jS0E?oc=5",
+   "source": "theradar.ng",
+   "sourceUrl": "https://theradar.ng",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2027-01-01T15:20:01.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b68b8622b77b",
+   "title": "رفع الحد الأدنى للأجر المحتسب للسعودي في نطاقات يبدأ في أبريل.. كم سيصبح ومتى الزيادة الثانية؟",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1IcVVXZGdWd01pNzVCVDRLaDY2S1N4ZV9MeXdsSENiMFVBdjNfTGIyRC1EaTg1UEZDekNseE1ReFk?oc=5",
+   "source": "www.mltzm.com",
+   "sourceUrl": "https://www.mltzm.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2027-01-01T08:21:06.000Z",
+   "summary": ""
+  },
   {
    "id": "8d3861f6285b",
    "title": "الرئيس الشرع يصدر قانوناً بتمديد حماية حقوق المؤلف إلى 70 عاماً",
@@ -123,6 +147,18 @@
    "summary": ""
   },
   {
+   "id": "f4dd72860bf2",
+   "title": "Rising Country Group Red Clay Strays Hit with Late-Year Copyright Infringement Suit",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT1FyQXppT0xlUzA1NkVtM0p4LU1vNWlubE0wTm93Vm9uT3BVY083OTN2MnM0YnNRTFptemxqczRQODM5MXJaaWRfMnRXMkxzRWZfdGhBRVk4NEVCUHNRTXQxZGxMd09qQTVzTDBxUkZkWFVDM3JpeTRHeHhyNnA0ZGFGY2lKWmFuUWNtbg?oc=5",
+   "source": "Digital Music News",
+   "sourceUrl": "https://www.digitalmusicnews.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-30T19:44:53.000Z",
+   "summary": ""
+  },
+  {
    "id": "24e98fb5cae4",
    "title": "صحي / مستشفى قوى الأمن بمكة المكرمة يحصل على أول شهادة تسجيل نموذج صناعي لأداة جراحية مخصصة لعمليات المناظير من الهيئة السعودية للملكية الفكرية",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lUlg2R3NfM3RzNEZVV3J4UFB2eEJSUjBhRlBiajBpcjZHM1EwTFFZWVdCUDBaN3EwNVFNNUNMUW5aMDBLdWc?oc=5",
@@ -144,18 +180,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-30T17:00:42.000Z",
-   "summary": ""
-  },
-  {
-   "id": "5bec1d55bd4a",
-   "title": "السعودية تُقرّ «سياسة الملكية الفكرية» لدعم الإبداع والابتكار",
-   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQZ0YtZGktbzZrQ29ldGEta3hnX19yUzRCZ0h4LVJNSFVEUkw0bGUwSVdnVXI3eFVrYWtpYVRtd3FER0ZlaFNrQWtHeXJMV1hPNmUySy1NbmxZSkxaRjFrSnlwdjhwUnVRVHYyZEdDa0NaTExJbXBlNXFkYzc0em5hcHdNVW5aNmo0cGtZdGlQZ2IyRVBrMVJ6dGhvT0tEU2xPaG9tQjlLUW9GSUdYeEd0Nk92Uy1BNXZyQVlsb1A3SlFUTDFKMHlfd3UtVWtfUVlSODZaTDd1MUZIUVltWTBCQkRfM2p5cmZ1amVEZUpHNmxkUTZSY0VvY3RxLTVSaVE4eW9yQV9tY212WlJjSzRlb3VyTl9IU1FLUVViSHRQdTBhWERwVVAtMC1EN3otbm9HeFA0NVU3NW9hSnFnWWU0bHZFYU1zNjFmOHJ0VElSRXFOZGI0SS1YbW14ZzZSd0JEZ1ExdVZfSDJUcXppeTlaQndSOExWbVVvc2MtSDJwWDQxNzhFZXpuWEIzamdyX3ZxbThnbzRManZoQkYzSTdsRndtcW1CVnhMeGUyTkVNajdSOE1JUnB4cTYwTDRveVR6Zi16UEhONlAtV2FWUzJJVjVRbnQtcXI2ZEtEX002ZWJ4Nnl3RXh1NFozQVk5dGVDR0s2enZtWlBrYUphcG1lSVhITUZGRFdfY0Nybk1iYVlmdDZxS2VsbU1GMnpXRkl2UnFoa1MtNmx5OUxET2hXMWNfTTZSMTdVNEN4R0llUkdRTU0x?oc=5",
-   "source": "الشرق الأوسط",
-   "sourceUrl": "https://aawsat.com",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-30T14:39:34.000Z",
    "summary": ""
   },
   {
@@ -231,6 +255,18 @@
    "summary": ""
   },
   {
+   "id": "11d95f642670",
+   "title": "Trademark Infringement News and Updates",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NRWN4OHVwdXk3M0VZSi1oNVN3YTFqNFkzMEUxR3BpOXlBZVhNdjM2Ym8yT2h1OE1TbDY1NE5lcHB5TUItX2NiaA?oc=5",
+   "source": "Adgully",
+   "sourceUrl": "https://www.adgully.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-30T05:53:27.000Z",
+   "summary": ""
+  },
+  {
    "id": "101fcd4e94fa",
    "title": "Korea Patent Attorneys Association Signs Pact With WIPO; Korean Patent Attorneys to Help Resolve International Patent Disputes",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tV2tLUzc0U0NvY1c3V25wSXVkXzlFWVF2X0xYYlBxYlZ3SnVZTElFZnZpc0NndHNsX0Q0SFFwMFpQSjNNZ2tDVVNOVmxXWVNPS2c?oc=5",
@@ -291,6 +327,18 @@
    "summary": ""
   },
   {
+   "id": "ef06b01c9d8e",
+   "title": "White House Publishes Plan For IP Enforcement",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXZvZ2RKX0k1cFo5WmQ5RXFvbjI4al8zQVplb09jSVdIYVNBZHM2dTN4SDMwY3B1MjZLa2pldDg0dm5UVWpvVlB4WEZHNGFmTC1hTzlReWMxOXl4TzBNeGVTWVJrVUdxajZZMUFhTVFtbWYyWkVSY3lvcGFjUXl4d1p6aXhBUlJNNjF4RFJLczA3MUJqaFBtdmxGamJIMXl4a3JqcW1FUk53Rmt2RjQ0ZWxUZ2E0c3NHbFU4?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-29T15:17:06.000Z",
+   "summary": ""
+  },
+  {
    "id": "86b6a05a678f",
    "title": "بعد اختراق وزارة العمل.. السعودية تحذر من هجمات إلكترونية ضد مؤسساته",
    "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQcFBHVXl5R3ZpNU1ZTWtwcFR4NjRaSzhvTXM2cV9KeFY4b2h1dmkyMExTUDlTTW1rdE9GX1NhQ3JCOW9rVWZuSFBxUkRPd3NEWVhROVVlcXJ2aXhuaDFYSllhdURZWVhpZ1JYVTc5eHctSzVERnpuaUtMa3c1YUkzdFVfWGNaQkVqa1VTeFlWZzFWc1J2YVFlTFZMbktpNEQyVWxqam1jWHlsSlFGWXMxUGdodTVQRTBaeW5ZaGdpai1kSVNOUHFKZ25RQ0JUdW01bWdSQXdBRF9ZdVZkMzN4RVA4UFlzOWZraU1vMVBJel85ZUVWR0RES24yUW14NnNRTnlIVGZHaktVQnMtLW1FTGRCWXNMMmZoWlNPX2VJeEV0azM4QXNSNURPVHZJM0YweEE5UG00eXF0NEhWTEVHcUpSTGd2ZlhhcFVoX1RNYkdwWFJLRU1KbWZzYVZhWjZvS1g1Z2FEanNlQkkzUGM2LUtQZHpTdGlkcHdpek9PZDRNR1NId0duT3dmdW5lSGZ0NnRxREFYNVFJcldzVDRfN1RuZFpYZm1LZi01V2NYZjJEMkFTajNUMVJQNTBqcHpUSHZ0UzNJMUs2dW52dWtDemtCQURLbThqWlAtRU56c3NFeDRMQkNYN3pCZmgyLU1lYTZpdUEtQk1HaGpZbE9Hc3pyelRRcU5ib0E?oc=5",
@@ -339,22 +387,10 @@
    "summary": ""
   },
   {
-   "id": "5995b11ccc2f",
-   "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
-   "source": "صحيفة درة الالكترونية",
-   "sourceUrl": "https://dora.sa",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-29T07:27:01.000Z",
-   "summary": ""
-  },
-  {
    "id": "436e92115752",
    "title": "Government Introduces Bills to Strengthen GI, Trademark Protection",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1ZEQmZ3Ql9ud1V0RUJkTzNqTmEtVGtMT0ZRbG9kUkpGcGJISnpIcEJ2NmpwTzlCUVM1YVRnX1dBekJzUnRUeG9WRlNDNHZpWC1nN1loYk1FcGZDWHUyNEdFaVd3ZXV1X1hMT0Zod0V0MzJhTnZYcml0aDEyTkNMcjN6MHFMNTh3c3d6TkJaOG50OUt6QmZFQU9PcHhabERjVkduUVBHLU9xRTNkQWYwUUpLZW9TdUN6Unp3YkNsLXZwaGFEd09pRA?oc=5",
-   "source": "Siliconindia",
+   "source": "SiliconIndia",
    "sourceUrl": "https://www.siliconindia.com",
    "scope": "عالمي",
    "topic": "ip",
@@ -423,42 +459,6 @@
    "summary": ""
   },
   {
-   "id": "06dc2401e214",
-   "title": "Copyright infringement of television in the digital environment: Accurate identification, strict handling, and protection of creative value.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBaOXM2emNNQnJSWndBVXVPNTd1U1FJOFEtSVVaWjcwdlc0SHZvQ0U3SEw4a0FsUUZlVWlQSzlyWER4eDFCNVF0N3daSk9lTkxfMThSVTJidDNOb0lSQlVMN2lFLUhrcGhTSHAwNHJTYWVwX1NZc3RZYmhSb0Y2X3hYZFZNMG9JZUJWU0luOFM3emxINjM0WThwMy1PNDFyUmE5bzE0ZFJOZ1FTeUhjU1UxWlhkOGFuNW54U1lJQkRzZ2RZSUE?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T22:17:46.000Z",
-   "summary": ""
-  },
-  {
-   "id": "4d852a6a6e93",
-   "title": "Centre Introduces Three Bills To Amend Trademark, GI And Design Laws",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkxRWGlzejFhemZIQ3RtN3Q3anFEazU5Yzg2Z1FzeW9FMUY2dzdDaDVUSHBCUVZjREQtWE1vcXJ5Vm1XSEs0clFGYkE2dEYxbU45ZVVZTmhjWmdBNzhZQnVBRlYxZzFmWV9Bb2lfVUpxSlV5SU9lSS1mMDd2ZktYLTNBOVJoOFQtZFRpOVBYQnV1bnFtX2syQmg3VVREWHBoYzBpQUxRODFNcHVNS0w3Rw?oc=5",
-   "source": "BW Businessworld",
-   "sourceUrl": "https://www.businessworld.in",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T15:30:03.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ef06b01c9d8e",
-   "title": "White House Publishes Plan For IP Enforcement",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXZvZ2RKX0k1cFo5WmQ5RXFvbjI4al8zQVplb09jSVdIYVNBZHM2dTN4SDMwY3B1MjZLa2pldDg0dm5UVWpvVlB4WEZHNGFmTC1hTzlReWMxOXl4TzBNeGVTWVJrVUdxajZZMUFhTVFtbWYyWkVSY3lvcGFjUXl4d1p6aXhBUlJNNjF4RFJLczA3MUJqaFBtdmxGamJIMXl4a3JqcW1FUk53Rmt2RjQ0ZWxUZ2E0c3NHbFU4?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T15:17:06.000Z",
-   "summary": ""
-  },
-  {
    "id": "0a8495d13b49",
    "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تنفّذ أكثر من 297 ألف زيارة رقابية خلال الربع الثالث من 2026م",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53Q3NjbjJ6dFlYbG9STmh4bnJMRmxSMHdiRlhVWnc3TXFYbElBd20wVnZNWTRkY1ZUVUlnRlpRNTZMVHlIVEE?oc=5",
@@ -471,39 +471,15 @@
    "summary": ""
   },
   {
-   "id": "7d09c21afe25",
-   "title": "براءات الاختراع العالمية تسجل مستوى قياسيا.. أين يقف العرب؟",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tOUVETWxiaEpDLWpuUEN3eDQ1WGY4UnpOUWlXWlBxNzlQQUt0cTBSWU4tSkduTml4a0ZPRkp4dDJVaUpXcTdjOER4eW50SzhYR3dzQXJzMFVpTDNQbk5PTVhqejZ0RldwMkNtZDFuQkQ?oc=5",
-   "source": "ARABNEWS24.CA",
-   "sourceUrl": "https://arabnews24.ca",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T11:23:56.000Z",
-   "summary": ""
-  },
-  {
-   "id": "0b448e893821",
+   "id": "7bc40f3e74a2",
    "title": "براءة اختراع أمريكية لمركب سعودي يعالج اضطرابات اللغة والتعبير عن المشاعر",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbkEtSU1Ic2ExWVBPaEl4Q0pOcTNwU2ZiWGh2cE01c0xuckk1NDFmQzNrUFBSQ2FVcFlZUTREV2hMWDVJdTVodVpMUGltQk15RVHSAVRBVV95cUxPdlV5UVFvYldqeDFYbmUzQjV3MXM0RW9qRk5xY0h6QkFmYm5xU0w2VklKNFhOR19XOUVZcnB4ZnAtbl96eXhRZWhHeTlYZHl0V1Z4Vlo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbkEtSU1Ic2ExWVBPaEl4Q0pOcTNwU2ZiWGh2cE01c0xuckk1NDFmQzNrUFBSQ2FVcFlZUTREV2hMWDVJdTVodVpMUGltQk15RVE?oc=5",
    "source": "عكاظ",
    "sourceUrl": "https://www.okaz.com.sa",
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-28T10:27:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "c7478c5bbdc1",
-   "title": "Moving towards ending smuggling, trade fraud, counterfeit goods, and intellectual property infringement.",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMldPRURjX1U0Vk01N1AxQ3hpMG5EaXBwWlhNMEdiRFJqS2h5RHBnRkp2Mks0OVJ6RFg0SEpsVlROYWdlUkJsSE1lcVJ6UVRLWUZOZFlPcDk0dFZSZ3B3RjB6N0VFLVREVEcybUhvbFNGdVZkbVpURTg4MFhVT0stTjR3MXlBdF9YQ0xDU2RRVVV1YVlpeVdNZ1lzY0FJak9xdGhIWmw5OTlUTS16ZmZ4VWNjdkNZaEJlbnhQTTJublpOYzQ?oc=5",
-   "source": "Vietnam.vn",
-   "sourceUrl": "https://www.vietnam.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T05:01:07.000Z",
    "summary": ""
   },
   {
