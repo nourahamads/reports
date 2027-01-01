@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:31:32.013Z",
+ "updated": "2027-01-01T06:46:35.475Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -9,13 +9,13 @@
   {
    "id": "ip-local-saip",
    "ok": true,
-   "fetched": 63,
-   "kept": 9
+   "fetched": 68,
+   "kept": 11
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 67,
+   "fetched": 68,
    "kept": 5
   },
   {
@@ -33,19 +33,19 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 56,
-   "kept": 35
+   "fetched": 55,
+   "kept": 34
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 62,
-   "kept": 11
+   "fetched": 61,
+   "kept": 10
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 59,
+   "fetched": 58,
    "kept": 5
   }
  ],
@@ -84,6 +84,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-31T07:02:16.000Z",
+   "summary": ""
+  },
+  {
+   "id": "bd481c267db5",
+   "title": "Yamaha Pakistan Readies Legal Action Over Trademark Misuse",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTlZYMjdIWkdSd3laZ0FfTmZZUUEwbHJtcDdyNzlKb0x3blNSN0VKckVuaER4WHoxcjhqeXAxUjYxQTdZaXpFb0pwMkFOenRzWV9oaGFaczBjeVVVRmNvZ0FobGJvWjBfbzUySG9yd0lVOU11NU90MkliOTBIajRjbFJ4alItZ0FDeHhQWg?oc=5",
+   "source": "TechJuice",
+   "sourceUrl": "https://www.techjuice.pk",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-31T03:45:27.000Z",
    "summary": ""
   },
   {
@@ -219,18 +231,6 @@
    "summary": ""
   },
   {
-   "id": "11d95f642670",
-   "title": "Trademark Infringement News and Updates",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NRWN4OHVwdXk3M0VZSi1oNVN3YTFqNFkzMEUxR3BpOXlBZVhNdjM2Ym8yT2h1OE1TbDY1NE5lcHB5TUItX2NiaA?oc=5",
-   "source": "Adgully",
-   "sourceUrl": "https://www.adgully.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-30T05:53:27.000Z",
-   "summary": ""
-  },
-  {
    "id": "101fcd4e94fa",
    "title": "Korea Patent Attorneys Association Signs Pact With WIPO; Korean Patent Attorneys to Help Resolve International Patent Disputes",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tV2tLUzc0U0NvY1c3V25wSXVkXzlFWVF2X0xYYlBxYlZ3SnVZTElFZnZpc0NndHNsX0Q0SFFwMFpQSjNNZ2tDVVNOVmxXWVNPS2c?oc=5",
@@ -339,18 +339,6 @@
    "summary": ""
   },
   {
-   "id": "22480052bc91",
-   "title": "أبرز البنود المشمولة في عقد العمل للعامل عند توثيقه عبر 'قوى'",
-   "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNbUNnUjBUU0ZKYWh2NmVlcUh4ajdwQnBfY0xtZzZiQU80SWZrSmlKMjlTNXlrdzZIMi1EM1RtUDJlN0RQaFBYMURCNmRzNE5ENGhQNFpVeGpVdnNwd0p1SVVMaG42Z2FBNzc4blR1dVlRUHVlOHNuVHBzZk81OC1ESy01bVFkMkc1SnBmZDdOcWRGVldzV2ViUGRSdXBNX2JOMnkxUVNXakRBaU9kZUxHS18tbEVkVWZwYS1YQnpOUlRSMnlYN29XbWhMWGlxa2Z1NnpkQlZVaUFvU3c1V3BlWU5fNm15QUxqNVFjREZzd3B3MEZ4TFVCWUtFRVlzWF8xTGdaTnNUalVaTldFUlNoV0ZQNDJwNzBReVFnV3NVN1JSSF9DVDN1QUIwUzNDTHpTcTBBamprM0dsUmg0M0Rnb3pNWTlEQjYxNWFQSy1DMF9KMDlPTkpzbjdMLTNqMk9CSlNwT0l3VFFmNXR3b013TXpQX0NUR3p3TjBvREI1cnZwQTQ4MVlJaEtGbVRfMUFvM1dwNlBFcDNjUVVub25mbWUzQ3RDRmtmRkp4MU1LcWo3dXNFNFRNaE1HSmowRm01OXc0ZmdVNjF2VnpFRi1MSlR3dE5HdzRuVXNxQ21hTVZyeEZoZnZOaU9EVTc4VzdTRmdGZnFvSTVHTVMtajVhTllHaEhlRkwxX05lSjRxSDlYejBpMlZyMnVNeHJSdGZzeEdMSHNHakRoa3BQV2pIckM0dWp5X2tPdVJvOTlVc1htb3RGN2FrZ1hpeVlMZ3ZvTWfSAVNBVV95cUxNcnA4QVYyMHRhdkRLZ3hjUi1FaTF5ZVJhbWpsR25uNXFJQnZjcnpUandQOE9FWk1zZ3l5V2RjNE1jMHJFTHREWFZVZTlENjlfR29tNA?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-29T07:31:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "5995b11ccc2f",
    "title": "أمير منطقة الجوف يستقبل المدير العام لفرع وزارة الموارد البشرية والتنمية الاجتماعية بالمنطقة المكلّف حديثًا",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqb3VjU2pIR0I3c3RJbEp0LUtoTEhSNVpnNUZFSlBxdmVURFFGZ24wOGZIdF9PaWxhSE1r?oc=5",
@@ -372,6 +360,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-29T04:11:12.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b867f5ccb360",
+   "title": "Trade Marks Amendment Bill 2026: Centre proposes wider protection for brand identities, faster trademark registration",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0UtY2Vsb3FCdHI2eVBEcjFXZU1zb2kyUTRaNDFUS01vWVlaeHNxbHBBckhRQUdMS2xHM2ZWUDNtUEdPYTRlWm5aMDg2TGRQaXpGWnVCc0Y5ZkhVQzNDWmptSk1sOXVMR1F0cVMzbnIxOXVsTzRGVUtReUpJbUVvalhMZVlLZEFWa184a3dURUVpTWxJVFM5R1o5UndTaVhnTi1FTjdNWXJnclJNT04tb3UwN1FHR19YQUFXbzdKTVpIaDDSAcgBQVVfeXFMTV9qQk4yUTNTUFJJUVRZcUJsVzVzdHZvNDBkUEJJWFNSVG16ZXg0NENlOG4yUzRMTlZkYkY4NU02RURqN2NsbW1ZWDVDSWhlbjNKbm5lbnp5ZVRHZnF1NjVkTlpyeU85X0N4bXdZTndzNTdLMDcwUG0wMHNyczdvMWlqQVBDRUFxODVrQlVQb2FxZmlNU1AzZG9kdHhvbndfYnM4cEpMRlZDWndfZjJwS1FNaTFLX0lqSU8tZzJUbTRQeHhrNjd4S3o?oc=5",
+   "source": "Storyboard18",
+   "sourceUrl": "https://www.storyboard18.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-29T04:01:01.000Z",
    "summary": ""
   },
   {
@@ -435,6 +435,18 @@
    "summary": ""
   },
   {
+   "id": "4d852a6a6e93",
+   "title": "Centre Introduces Three Bills To Amend Trademark, GI And Design Laws",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkxRWGlzejFhemZIQ3RtN3Q3anFEazU5Yzg2Z1FzeW9FMUY2dzdDaDVUSHBCUVZjREQtWE1vcXJ5Vm1XSEs0clFGYkE2dEYxbU45ZVVZTmhjWmdBNzhZQnVBRlYxZzFmWV9Bb2lfVUpxSlV5SU9lSS1mMDd2ZktYLTNBOVJoOFQtZFRpOVBYQnV1bnFtX2syQmg3VVREWHBoYzBpQUxRODFNcHVNS0w3Rw?oc=5",
+   "source": "BW Businessworld",
+   "sourceUrl": "https://www.businessworld.in",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T15:30:03.000Z",
+   "summary": ""
+  },
+  {
    "id": "ef06b01c9d8e",
    "title": "White House Publishes Plan For IP Enforcement",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXZvZ2RKX0k1cFo5WmQ5RXFvbjI4al8zQVplb09jSVdIYVNBZHM2dTN4SDMwY3B1MjZLa2pldDg0dm5UVWpvVlB4WEZHNGFmTC1hTzlReWMxOXl4TzBNeGVTWVJrVUdxajZZMUFhTVFtbWYyWkVSY3lvcGFjUXl4d1p6aXhBUlJNNjF4RFJLczA3MUJqaFBtdmxGamJIMXl4a3JqcW1FUk53Rmt2RjQ0ZWxUZ2E0c3NHbFU4?oc=5",
@@ -456,6 +468,18 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-28T13:08:12.000Z",
+   "summary": ""
+  },
+  {
+   "id": "7d09c21afe25",
+   "title": "براءات الاختراع العالمية تسجل مستوى قياسيا.. أين يقف العرب؟",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tOUVETWxiaEpDLWpuUEN3eDQ1WGY4UnpOUWlXWlBxNzlQQUt0cTBSWU4tSkduTml4a0ZPRkp4dDJVaUpXcTdjOER4eW50SzhYR3dzQXJzMFVpTDNQbk5PTVhqejZ0RldwMkNtZDFuQkQ?oc=5",
+   "source": "ARABNEWS24.CA",
+   "sourceUrl": "https://arabnews24.ca",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-28T11:23:56.000Z",
    "summary": ""
   },
   {
@@ -519,15 +543,15 @@
    "summary": ""
   },
   {
-   "id": "aac3067a17cc",
-   "title": "Bombay HC Allows Trademark Infringement and Passing-Off Claims Together in Mumbai",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSExrRTl3Uk5hM2NlSWI0VkoyZmJLb1kwZGwzaDFTVXdEME1NZWdUT1I2TjRNc0pwTlBBN1ZHMmsxaFR0aDY4MzRZN1BCYzNxZVVWYy1nV1JsODQ5VGdoWTl5TV9FV05mQk9MLWhDU3M5UENVaVQ1dllWLXRzb0xuOGEzOXZxSUVvanVHMV9QZw?oc=5",
-   "source": "The Bar Bulletin",
-   "sourceUrl": "https://thebarbulletin.com",
-   "scope": "عالمي",
+   "id": "f6c6def90ae7",
+   "title": "مجلس إدارة الهيئة السعودية للملكية الفكرية يعقد اجتماعه (الثاني عشر)",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02bjFKZ1B5akxmSjlLcEJhR3E2MEwxeXRGQlhiWnZLMy1iZk5UTEFVamlUTVJBT3A1bmN1bTY2NFZKVlcyTXA1YQ?oc=5",
+   "source": "صحيفة الشمال الإلكترونية",
+   "sourceUrl": "https://www.alshaamal.com",
+   "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-26T09:22:16.000Z",
+   "date": "2026-12-26T22:50:17.000Z",
    "summary": ""
   },
   {
@@ -540,18 +564,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-25T18:13:29.000Z",
-   "summary": ""
-  },
-  {
-   "id": "e9a1a1550fdd",
-   "title": "Opinion: Wedding faces copyright music—an exception for celebrations or a licence for confusion?",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXVYOFF6NUFmUG9TcU9hOVRjTkJEZndRMXhoVFRVMG1wVmJhb0NJeVNhWnBNYnNwdVZueThmOEtmNGthWjFXVDdEaDBna2RydS0tZ3ZIV21jbm5CX085ckRmNmJZXzNPQjZFUE9oZjc2bnRoR0pqNTB0a3NfV3R1UjluS0U2ci1yd2VoWWVrcENLbk4tMHFZU0pzZjV0TFlZZDRZNGdQNHRRcHFyaGoycGFWZTJTdURuZWVPTUtn?oc=5",
-   "source": "Telangana Today",
-   "sourceUrl": "https://telanganatoday.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-25T18:00:17.000Z",
    "summary": ""
   },
   {
@@ -603,15 +615,15 @@
    "summary": ""
   },
   {
-   "id": "a4eccb742411",
+   "id": "1e8ee5f4002a",
    "title": "عام / وزارة الموارد البشرية والتنمية الاجتماعية تحصد الجائزة البلاتينية في \"التميز في تطوير قيادات المستقبل\" ضمن جوائز SHRM MENA 2026",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KZVh5eGRGNjRpajZqRjNRZmVZNXpMcU1DVHhmLS0xcmdSWlpqNjBwa21TQU1HQzh0dDQ0ZldTMHl6bTl0ZkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82Y1AzT1dDanBwMk0yMmdoQkMzX0RSSDVzVGFRSlBNMHNZb3hzd2RVLXZoekxPb1NPZ1NMajFwdXM2dGU3NFRTaW9R?oc=5",
    "source": "وكالة الأنباء السعودية",
    "sourceUrl": "https://www.spa.gov.sa",
    "scope": "محلي",
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-20T14:25:24.000Z",
+   "date": "2026-12-20T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -663,15 +675,15 @@
    "summary": ""
   },
   {
-   "id": "a5c2435a7ed9",
-   "title": "مؤتمر الرياض للفلسفة يناقش تحديات الملكية الفكرية فى عصر الذكاء الاصطناعى",
-   "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNZlZLTHRWUUFSZEdDMzYxTUdqZDdEalVsX1A5dl9YRm84WjRENEZjTXRURE85SGI0cFZ6aHgzd3ZWcDhOS2tnbndxMzB1b2hWR0tkcVhKS1c1MzZLVDZaczNRbTlJZU5yemF3TmRIVkdJdm1qUGZ1NDlfZ0I3VmYxQUV2WWFmMENDSmprTU82RkNJQzFKSmJEV09kM1g2LVlIZ0hyQUpJNkVwQUxyckZZZDZoeE9qNWx0VTRjMlFlLXhVR2tCcE9ualdnSEhaWndNWDRsS2JBcDl0NENwMmU3c2RoNUdjWnpuenRaZFV2TG4xTmpXSzBoSmVFc0lveDNUdEtrUWtJdkV2YWduY2otSlptT1VsRHVVNmJta3VveUJPelBBSi12YkUzOFkwc3FjZlhGcXlWZWpyYmNRcXpkVTVyZEszSjBMNFRDa2dHcW1VYzZPR2Jua0pWM3pmMkhpdjFDQWt4RzVYNW92MHlJamlNWERGSC1rWDVhR0VwWEd1UDRodllEWDBNeTlkalAtZ2U5bnRZZ3VIWHZzY1otWm1PUllCdzJvblVXa2taOTZBSG1KTnRDYzJpUFF1eGZnTHgwcWtKZEIxdzJicVpXYnVTRUF3LVJlM3lJOGdpMEJsUWN2dkpZdkpkbWF3aU5hX0FtbDIyMUQ2cTRVQkJ2NlpqSHMyNVRWVkVJM2draWFvM0doUjVRWm91cmZWZjIyUXZiRGwxZ9IBXkFVX3lxTE1QTjZjS1hETVhOXzRoNWxSZ2tqRXJEMXNaR1lfMTdIR05FckJuakEwRzFVa1FPNXcweS1EV05qaVkwVmxtX2NqM19UVU8yazhZWkliaWU2WU5EbGpJMnc?oc=5",
-   "source": "برس بي",
-   "sourceUrl": "https://arabic.pressbee.net",
+   "id": "4405ddf357ff",
+   "title": "الطالبة لين اللقماني بتعليم مكة تحصل على براءة اختراع في الطب الدقيق من الهيئة السعودية للملكية الفكرية",
+   "url": "https://news.google.com/rss/articles/CBMiqgZBVV95cUxPTXFuallEdGZGY1pLdWVLTFZjYVdFUGd2VDZtUGtlTkNZQVJrOUk4S3EwMm9yUUlOaktnUlNkeGlnbEZUWDZRSUZqUjdVT2lEYVV4a3FpZ1pxdTV0NFFZMzNHdjJDVHMwWGJhSjcyWXZTbjhXbnBGaE9fX3I0Q3dpWTB5Sk1SUm5mbUk4R05PYXlybHdhc0hpOVJjRG00N1E0T3ZNV0xGc1hXWTQ4NlE5SENKMFFVQXE5anQ0bHZjT3prMmZ3d0JJdVdMWjc1SHBJTHR3QU05TGlZZUIxYTI0N05UejNnN3RrNUVJOXFlTW8tWVgtVE44RkVDems3RG1GUXpwblNjU3RELWNDUW5iY0g5R0hXQ0psYUNqTm1hYXlXRzlrZU11ZmlHcG9rLUNRR2NPbkpXYlBWUWRZTVJJODZrNFZUQzR4VTBDVWp4Z2FzXzdSZVJBQ21waUYzcEdzSjVZZUV4c2NmbmduMEYzeWgzUG5IeXlLMGZ1X1N5ZTBDcDZhMmR5S25pQ0ZJSDVyWUxqMmJwaWdQcVU3eDVQdmhkMGpwd3o5SjZTN0J4d1hRZkU5bVowZEozY1ZFRmppN0VpUVNGY1B2SjdLSEdUelVxRnZGdUhTa0FrS09FOHlQQjA1aUxMNjB4YzFiT1JqYTZqY253US1RMmlQeV94ZlBMN3hkaVpiellPM3czcFJFR0hIV00yZ3NyQWJMRmJKR2xqVnV2S29BVExUR3FZVU5pZGZiV1RueG9Qa2NYZUhURHdnWmFIRmV2bmpDTVZYZFgwWVF3Wnd0WEF4U1Fvb0IxYU9FUGdvajdlS3RWalNTaXYyNDBoTWdNLVY5bkNuZHNldGk0TGxnQlkzZkVoVEphZlZaR2hPSmRWUnpZcnZhUkdYSkVqdGVqNDFLQlgtMENlMXV1UWJTYXRzbndiellNT0Jac0RRUU9DSDlZN0lWSDNnSTlULXFLdlNXMnBsMnU4YzIySmJhYmtONThzYzgwWGd2dzExYkhFUHJHRXNWYXlRYjlhY215VG1LdUF6QkRyNDFpa0I3YVhmR3ZYWFR5cVdRUWxoTGc?oc=5",
+   "source": "صحيفة الحدث",
+   "sourceUrl": "https://al-hadath.com",
    "scope": "محلي",
    "topic": "ip",
    "topicName": "الملكية الفكرية",
-   "date": "2026-12-14T11:03:06.000Z",
+   "date": "2026-12-17T08:00:00.000Z",
    "summary": ""
   },
   {
