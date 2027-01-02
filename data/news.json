@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:01:35.285Z",
+ "updated": "2027-01-02T13:36:52.615Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -15,13 +15,13 @@
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 71,
+   "fetched": 68,
    "kept": 5
   },
   {
    "id": "ip-global-enf",
    "ok": true,
-   "fetched": 59,
+   "fetched": 61,
    "kept": 48
   },
   {
@@ -33,23 +33,59 @@
   {
    "id": "ip-global-wipo",
    "ok": true,
-   "fetched": 49,
-   "kept": 34
+   "fetched": 48,
+   "kept": 31
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 63,
-   "kept": 10
+   "fetched": 62,
+   "kept": 9
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 61,
-   "kept": 5
+   "fetched": 62,
+   "kept": 7
   }
  ],
  "items": [
+  {
+   "id": "e4574f475d02",
+   "title": "النائب العام الإماراتي يحذّر من تصوير الاعتداءات وعمليات الاعتراض الجوي ونشر مقاطعها – واتس المملكة",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE01RTZDYk9ibFZlRHlVUTB3a1FiTWlrLTllTkVvejZmeEo2MzBvR0NkQWV0dVIwdWsybzhJ?oc=5",
+   "source": "Howl.link",
+   "sourceUrl": "https://t.co",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2027-01-02T12:37:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "d66878b2a043",
+   "title": "النائب العام الإماراتي: تصوير الهجمات والاعتراضات قد يخدم الجهات المعادية",
+   "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNYTJNRi1QYUtRSzRhaVVFUzJ6RTE4Q3hkbTAtU3B4dl84VEZjd2ZpZU1ZNElieWN0bVhIejZ6SVN1aThuU00yMnZIR2kxbFFTUHpkT3FXY1Fndk81ZkptUkh3TDU2Unlwc20zZUZBYjJvYmtuVURHWTZBM0lybFo4RjJMVFdRN2VPMDM1SVR1VTUyWHlEWGZ5QnBhRk1UdG13RDNPLTdZTkhheWhJeXJtLW1JSWNUcjhqbjQzNkktZnZoTVRrd0tyU01Rd3pSTl9wYW94ZWpIN0pBLXN6ZnRMUGw0T0tyd0YtaXlnMGxXUUhSbXlQRUpUMWVhU2VYazh0aThvU2lzZFRYbDBRSVpfREpYNHk5ZXZibllzX3BteUVOczBnUE10RWVfU1ZhemdUcjlYUV90M2kyTHl1b3VNY0RSd3N4QjdVZDUzbWhiSVB2TF9LOUtHZlV2eDN4eVZJN1Axa0I0VHZxRFozMEpUZTFmemdqRWl6cTRHcGtaVGkzM2U1Tmt3c1YyZVBDeWtRalN5S29BaXZTQnR4di1KYVRIZXVMelljNzVJbnE2QXkzN0piNTFEcWpCcUtBckFpSGxJNDA3MzBPelZUREVDRDQ5UHhJZDF0cm81RHdMMllmek8tWS12SHpuYUY3UlQyd3BUaWZ6THV4NmkzQmlUVU1XdWRIcnFYZ0hkRU9mMlFXbXFjREd3R0NLQ0xTTjhKQnhsMUlvSUJyd0x1SFBiTE5hYVdCblY2TzZYc2J1OEowSkhMV1BoSmhBWmQwZkpSMF8wNFgxYl9YTEJsTEpCMk9pZ2UtcFV5VV9CWkN0QW5EMDTSAfgEQVVfeXFMTXQzRUE2d1BrUVlvWEJabWd1QkRsQ2RlM25UXy1ENW1LVUVHTXlweGlyTk1WVUs1bHAzQkZRdGNueEMwX2hLQU5MY1VUTGJWTGlVQ1lTalFCM2VwRWgyclY1Z3hZSjFXLUI3dVh5dUtDeFRqcDlqMWQ0ajR4VUFVcHlPUzduU2tfTW1JRHBOR3hDaFR6aGJxeUdhOHpVcHdjTVJtZHZEVVRRR19YcG90NWtma0tuYUhBdHdmNDBFcG91T2lJTE9BdUlkdUw0RUVSWWpRcDYwN2pycFg1MnU3c2FPUnV3emJsaXZFVWNSZWVQODFlRG9ieWlhNEUyYXdINS1GQ2g1MTVZZWFBazQyZDA3aHNFM2QtNzZ3T25yMEZSMUFyR1pSb0IzdXd0WnhqTVpBZjFJWGtYdEx2ZXA4Rmxob3Z3ZWo3LXFzNmd3M29ZcEFSS20wMTdrYVc5U2ZtWHpYNVpLdTk4b3QzanF0LXM3aXZoa0pUZXZRZHhtS1liSjBzdnZIaFBNald0YVNZUFcyWkk3a2c4cjR2TXYzd0hZSFNUR2hucUF3M1BHQjIyX2dDLXltUnc3ZHZzTS1VQ3h5SXBxY0tJV0syVzhJbWFzV2QwZ2dENW50V05KTU1DSFJWSWdlWXlKQzBrS2ZvYUtKZVZlZGpER3BxNzJQOGo5V283cTI3bnZFS2NTVUVSLWNRU1o2MnZtWFdKZFNCTDQxQVdSZUFjU1kwMjZCNUhJd0VKZmZkZFF6djFwclAzZXpnRm5oWWJOX20wZkE2Tzk2OTFXR3gyS2hSWWZtY2kyRXJwR1c5bWZnOGh1eFljMDJVMlZxQ3k?oc=5",
+   "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
+   "sourceUrl": "https://www.almashhad.com",
+   "scope": "محلي",
+   "topic": "prosecution",
+   "topicName": "النيابة العامة",
+   "date": "2027-01-02T12:01:42.000Z",
+   "summary": ""
+  },
+  {
+   "id": "df4562710a74",
+   "title": "Intellectual Property Jurisprudence in Transition: Ten Significant Supreme Court Decisions of 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWxGLVNoODI0Z1RxOWNOakJWQjBkMS1YV3pUNEFfX3RxYnVVdDZRcXlleUJ3VlZ5U0xsNFNQd0lweG9XOFRqY3pPckFGOUx0bFVkdm9mXy1OX05Pc0FkRWlmM2xfakszMkZIekFkMFN6Y0h0SzFPSWtqZ2kyT0g3MEZvWjY?oc=5",
+   "source": "The Bar Bulletin",
+   "sourceUrl": "https://thebarbulletin.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2027-01-02T09:19:08.000Z",
+   "summary": ""
+  },
   {
    "id": "a19f90cd1022",
    "title": "WIPO Global Awards 2027: free to enter, Nigerian small businesses can apply from 15 January",
@@ -72,6 +108,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2027-01-01T14:04:11.000Z",
+   "summary": ""
+  },
+  {
+   "id": "b68b8622b77b",
+   "title": "رفع الحد الأدنى للأجر المحتسب للسعودي في نطاقات يبدأ في أبريل.. كم سيصبح ومتى الزيادة الثانية؟",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1IcVVXZGdWd01pNzVCVDRLaDY2S1N4ZV9MeXdsSENiMFVBdjNfTGIyRC1EaTg1UEZDekNseE1ReFk?oc=5",
+   "source": "www.mltzm.com",
+   "sourceUrl": "https://www.mltzm.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2027-01-01T08:21:06.000Z",
    "summary": ""
   },
   {
@@ -423,18 +471,6 @@
    "summary": ""
   },
   {
-   "id": "22480052bc91",
-   "title": "أبرز البنود المشمولة في عقد العمل للعامل عند توثيقه عبر 'قوى'",
-   "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNbUNnUjBUU0ZKYWh2NmVlcUh4ajdwQnBfY0xtZzZiQU80SWZrSmlKMjlTNXlrdzZIMi1EM1RtUDJlN0RQaFBYMURCNmRzNE5ENGhQNFpVeGpVdnNwd0p1SVVMaG42Z2FBNzc4blR1dVlRUHVlOHNuVHBzZk81OC1ESy01bVFkMkc1SnBmZDdOcWRGVldzV2ViUGRSdXBNX2JOMnkxUVNXakRBaU9kZUxHS18tbEVkVWZwYS1YQnpOUlRSMnlYN29XbWhMWGlxa2Z1NnpkQlZVaUFvU3c1V3BlWU5fNm15QUxqNVFjREZzd3B3MEZ4TFVCWUtFRVlzWF8xTGdaTnNUalVaTldFUlNoV0ZQNDJwNzBReVFnV3NVN1JSSF9DVDN1QUIwUzNDTHpTcTBBamprM0dsUmg0M0Rnb3pNWTlEQjYxNWFQSy1DMF9KMDlPTkpzbjdMLTNqMk9CSlNwT0l3VFFmNXR3b013TXpQX0NUR3p3TjBvREI1cnZwQTQ4MVlJaEtGbVRfMUFvM1dwNlBFcDNjUVVub25mbWUzQ3RDRmtmRkp4MU1LcWo3dXNFNFRNaE1HSmowRm01OXc0ZmdVNjF2VnpFRi1MSlR3dE5HdzRuVXNxQ21hTVZyeEZoZnZOaU9EVTc4VzdTRmdGZnFvSTVHTVMtajVhTllHaEhlRkwxX05lSjRxSDlYejBpMlZyMnVNeHJSdGZzeEdMSHNHakRoa3BQV2pIckM0dWp5X2tPdVJvOTlVc1htb3RGN2FrZ1hpeVlMZ3ZvTWfSAVNBVV95cUxNcnA4QVYyMHRhdkRLZ3hjUi1FaTF5ZVJhbWpsR25uNXFJQnZjcnpUandQOE9FWk1zZ3l5V2RjNE1jMHJFTHREWFZVZTlENjlfR29tNA?oc=5",
-   "source": "alyaum",
-   "sourceUrl": "https://www.alyaum.com",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-29T07:31:00.000Z",
-   "summary": ""
-  },
-  {
    "id": "86f830da6296",
    "title": "Government Introduces Trade Marks (Amendment) Bill, 2026 to Strengthen India's Brand Protection Ecosystem",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBT0VwUFN3NGFxNV9TODhQZUNaYUUwWnEyRGN0T09RMzdvSWowam41UTZHUlhoMkZDSUJMQklZalFQM0hPYUJnT3lFeHU1cWtDNWV0U3N5dnVCQ2txRnc?oc=5",
@@ -456,18 +492,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-29T04:11:12.000Z",
-   "summary": ""
-  },
-  {
-   "id": "b867f5ccb360",
-   "title": "Trade Marks Amendment Bill 2026: Centre proposes wider protection for brand identities, faster trademark registration",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0UtY2Vsb3FCdHI2eVBEcjFXZU1zb2kyUTRaNDFUS01vWVlaeHNxbHBBckhRQUdMS2xHM2ZWUDNtUEdPYTRlWm5aMDg2TGRQaXpGWnVCc0Y5ZkhVQzNDWmptSk1sOXVMR1F0cVMzbnIxOXVsTzRGVUtReUpJbUVvalhMZVlLZEFWa184a3dURUVpTWxJVFM5R1o5UndTaVhnTi1FTjdNWXJnclJNT04tb3UwN1FHR19YQUFXbzdKTVpIaDDSAcgBQVVfeXFMTV9qQk4yUTNTUFJJUVRZcUJsVzVzdHZvNDBkUEJJWFNSVG16ZXg0NENlOG4yUzRMTlZkYkY4NU02RURqN2NsbW1ZWDVDSWhlbjNKbm5lbnp5ZVRHZnF1NjVkTlpyeU85X0N4bXdZTndzNTdLMDcwUG0wMHNyczdvMWlqQVBDRUFxODVrQlVQb2FxZmlNU1AzZG9kdHhvbndfYnM4cEpMRlZDWndfZjJwS1FNaTFLX0lqSU8tZzJUbTRQeHhrNjd4S3o?oc=5",
-   "source": "Storyboard18",
-   "sourceUrl": "https://www.storyboard18.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T04:01:01.000Z",
    "summary": ""
   },
   {
@@ -636,18 +660,6 @@
    "topic": "prosecution",
    "topicName": "النيابة العامة",
    "date": "2026-12-20T08:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "id": "ff6b737883d6",
-   "title": "السعودية.. الموارد البشرية توضح شروط العمل المؤقت عبر أجير وإعارة العمالة بين المنشآت",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLThMQUx5bm9Qc3ZjdXZwMjV4a0FuR0RZcWtIb2FyX3N3WGlkeFBLMjFCLTBIX2d4RzlNa0FJN01qUkFLdEpnTGlGbV9EbXExYkotWTJ2Zk0tUGV4QVo2VnZQSVBuZ05aZW5xbHl6X1lxSDRRUm1pbnk0cw?oc=5",
-   "source": "صحيفة اخبارنا",
-   "sourceUrl": "https://www.akhbrna.ae",
-   "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2026-12-19T08:00:00.000Z",
    "summary": ""
   },
   {
