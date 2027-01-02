@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:47:51.823Z",
+ "updated": "2027-01-02T06:01:35.285Z",
  "topics": {
   "ip": "الملكية الفكرية",
   "labor": "وزارة الموارد البشرية (العمل)",
@@ -10,19 +10,19 @@
    "id": "ip-local-saip",
    "ok": true,
    "fetched": 66,
-   "kept": 9
+   "kept": 11
   },
   {
    "id": "ip-local-piracy",
    "ok": true,
-   "fetched": 69,
+   "fetched": 71,
    "kept": 5
   },
   {
    "id": "ip-global-enf",
    "ok": true,
    "fetched": 59,
-   "kept": 47
+   "kept": 48
   },
   {
    "id": "ip-global-piracy",
@@ -34,18 +34,18 @@
    "id": "ip-global-wipo",
    "ok": true,
    "fetched": 49,
-   "kept": 31
+   "kept": 34
   },
   {
    "id": "labor-local",
    "ok": true,
-   "fetched": 62,
+   "fetched": 63,
    "kept": 10
   },
   {
    "id": "prosecution-local",
    "ok": true,
-   "fetched": 62,
+   "fetched": 61,
    "kept": 5
   }
  ],
@@ -54,7 +54,7 @@
    "id": "a19f90cd1022",
    "title": "WIPO Global Awards 2027: free to enter, Nigerian small businesses can apply from 15 January",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelQyc2E5aURJVEc5ZWZNVUxxYWxDTHFpUTN1ZU41WG1NMXlHZDBxYTkwcE9kVUREb3NQOXd1Y1loZ0pLVnh5ZXE3OTZsUzFvTUFaLVRzR1JEVTRTMDlQYmNKVjdvOVoxNTdRdGYyU0RQSGZ3S1ZtZmwySGg3ZWJBSHAwYlJySWtxZE9XNVBkSUs3RUhnWTgyTnRxdkg3TEJlV3BWUHZYOTI5YmotdWJQdHByemZPS09jS0E?oc=5",
-   "source": "theradar.ng",
+   "source": "TheRadar",
    "sourceUrl": "https://theradar.ng",
    "scope": "عالمي",
    "topic": "ip",
@@ -63,15 +63,15 @@
    "summary": ""
   },
   {
-   "id": "b68b8622b77b",
-   "title": "رفع الحد الأدنى للأجر المحتسب للسعودي في نطاقات يبدأ في أبريل.. كم سيصبح ومتى الزيادة الثانية؟",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1IcVVXZGdWd01pNzVCVDRLaDY2S1N4ZV9MeXdsSENiMFVBdjNfTGIyRC1EaTg1UEZDekNseE1ReFk?oc=5",
-   "source": "www.mltzm.com",
-   "sourceUrl": "https://www.mltzm.com",
+   "id": "5c27d7653e1f",
+   "title": "السعودية تشهد نمواً في تسجيل براءات الاختراع بأكثر من 5 آلاف طلب خلال 2026",
+   "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQZTN3ZGNJOTdmOEJzR1FfLWRhaVpGXzBHdl9jaVcwN2I2ZjJTYmtaQndrOTZVaWJUWndTODgxazhCdHdkLU5OYzc5UHVxMUQwTWxUQkplaTh3MnlRZUh4QjhHbVo3RWZYLUY3SmcySWt1MzZMSWUwdWFjYWRJdThOd04tVkVFbGNVY2c3NzQ0d2hRemlvTDN0UzV6S1I1VWk2OFlqQlNJSW5kQjNWbnB5WGpFVkI2YS00cUNsTDlsa2gtTEgwNWVOam9pN3dVeHhzbHJobTRxOGE1eVVfQUo0bUVhcGp6cmF4YlRfUjRjV1ZBM00yQ01CUWZRajZUdHIyVDdveTZtdXMwQXMzX2pxWTc2dVRRT2FZU1NUTVRieXJvcHIzZzBUUGFId3h6Z19NNXF2V1ZTYldtS3VqSzNSelVrQzE2QXdtRUFDZnVybjRwU0JuYl9aZmpLR2gyZHlEUVMyYXhkZmMzZG01Zk4zbWJ5YWxSUnFPRWo5Nk1sZE0zMDRRZFVGVjh0ZTlIQWFvTFVuMjZEUFlaZkE4cG5HZEFrZDctSnhDVC1FeHhWeU9Ja0hJelQ2UFRPUXR1eVc4YVJhQXg3Q01GN1hlV1BRakotVWdub0JGSURYd1VMQjhuR0hJejlNeXFGS0lWa0h6SFBvTGl2S1NVMjF4SFQtbXlwVkNhWVpjUmNfa3haUVBTM3FSS1JpWVZhclRKVjA0dnZfZjZXYWJoN1YtdUMteExxd1plb3kwRF80cmJQNEVibjUzaldIdXlSdDkwMWhyM3padDlvbk1wRmcteUdHQlluOGEzaXdISVBhWjdFME9UdUk?oc=5",
+   "source": "الشرق الأوسط",
+   "sourceUrl": "https://aawsat.com",
    "scope": "محلي",
-   "topic": "labor",
-   "topicName": "وزارة الموارد البشرية (العمل)",
-   "date": "2027-01-01T08:21:06.000Z",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2027-01-01T14:04:11.000Z",
    "summary": ""
   },
   {
@@ -99,6 +99,18 @@
    "summary": ""
   },
   {
+   "id": "e62752530c7f",
+   "title": "100% AI-Generated Works Cannot Receive Copyright Protection (But Works Created Jointly By Humans And AI May Be Copyrightable)",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVmVMS29OYm9OY1JhLTVUOGlRMl9abWx0WGNvVWlGX0FydHZlSkdFTEFlZUk4czJ5ZEdMc1hxdXhvZFQ4em1LUGtLNVQydXh1RGpDRE0xWHRzTDZ2dllaakZJSzVzbFNZZzctV0hKNV94eG16SWRhRjdaQkpBbFlaSVhLUUxfNDFsU1BuNkYzSVQ1V3VLZktwWk40cXdkYXZybXhNZGNHcnZoVVFOd2RiRDhSWS03SlZhYllGYWxxVEk3Z1g3TE1oUmkxNzItVUNKcHRwLWdmTjRvUENZcFo4dXdqbHlaM05GZk9BSVpQZmJVU2tDREpUeGx0X0dlR0VrY1Rrb0R2NlQ2UFhKUHAwXzNDVmNqeU90ZG9OWmxoUUk1QQ?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-31T07:30:49.000Z",
+   "summary": ""
+  },
+  {
    "id": "d86dda185fdf",
    "title": "Inside India’s new trademark bill—protection for distinct scents, brand-backed loans, tighter deadlines",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWhyVFZENl9tRGhsZTFzTzNrc21OTUdCQmNSSG1BWWZOUTdTSHdwUDBtUWhzNXNQTDE0cHBWOGdaY0NsVWVWbFo2ZkR5dWZFVHFiZjRDY2FkYXNpQkI0WG01U2NRREtYYmx1dkQ1dV80Z3FsRVFKWUxCdUFXdnJmS00yVjI4Q0lNblNmUnM4ODBCeEFLSTBkd1hwdTBvcUM1bjlUMDlCOHRvSWRzd203VTlYbnFDNWs1aFdpZnVCRFdJUWRKamFzZmNrUFJIdnJoWHdKdktB0gHbAUFVX3lxTE1NRHZDeWFZRVB2VWhzT1E2amsybkV3RGdnSHk1LU52RzZrN3NNTDZIVmFQV3JwUW9mTXRrRDctOGk5VkJSRE5pRkd2WXU3blRzeDUxRjJKck1yNjhyTDNTeGdIczdlUERVazFfRERfd3JzbHoxSnUwZUJvLVZlTUl1RmZVazNlOERadUpVd0RpQWNKcll1bmFhTHR1TmlwWllOSG9YclFaVVdYdTVtQTZpMW9NWEp3azJWbEpvb1poMGRSUlBaTVZjUWVFMHN5MzJwOC1HMVotYmJWWQ?oc=5",
@@ -111,6 +123,18 @@
    "summary": ""
   },
   {
+   "id": "f99129a1b16b",
+   "title": "Creative Trademark Enforcement Part V: Cease-N-Desist",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3BrWXdPcEQwSEROZnd0WERHSzR5U2EwaS1YTjZCYlVEXzJxLTE1TkNoZVhUdV9aZ0dnZUE3SUo5WTYzaHVpWFhKSFpaUTY3SUpmRHVVdEw1eUZLOVVoVkhqeGRCVEpJVmNJUzFnckdVbllOVUNMazNaOVY4ZGhMVF9TV1FoMHdFcG1UX1BkMFZ5bEJHUTBZNEhtMjVVbW1tcTZESkVWRTlxbXUzN3NYcTNsaUNHZXNMalFMZWhtX25YTERY?oc=5",
+   "source": "Legal 500",
+   "sourceUrl": "https://www.legal500.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-31T06:00:54.000Z",
+   "summary": ""
+  },
+  {
    "id": "bd481c267db5",
    "title": "Yamaha Pakistan Readies Legal Action Over Trademark Misuse",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTlZYMjdIWkdSd3laZ0FfTmZZUUEwbHJtcDdyNzlKb0x3blNSN0VKckVuaER4WHoxcjhqeXAxUjYxQTdZaXpFb0pwMkFOenRzWV9oaGFaczBjeVVVRmNvZ0FobGJvWjBfbzUySG9yd0lVOU11NU90MkliOTBIajRjbFJ4alItZ0FDeHhQWg?oc=5",
@@ -120,6 +144,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-31T03:45:27.000Z",
+   "summary": ""
+  },
+  {
+   "id": "e68a3c4627d0",
+   "title": "Indonesia’s global royalty reform proposal gains broad support at WIPO",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT08tMmtuN25tRWhDX2huSU9kakJyNjZzV1c4cVlWdWFQNUt1X2YycThXWldtU29CanJsTUIxU0lnSm1fcWRQY2xDVk40emd4Q3NQZGtvMWI3QXdwRnh6TDFnaVVlcl9sYWluS3JBX1ZSU3ZWc0ZyYlFkOEpwMXZSLXYxcG9DREVxYlJWbkt0TS1YUUtBZzEwOFVIYVA2T0t5X2ozWWZNWno?oc=5",
+   "source": "IntelliNews",
+   "sourceUrl": "https://www.intellinews.com",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-31T03:12:27.000Z",
    "summary": ""
   },
   {
@@ -159,18 +195,6 @@
    "summary": ""
   },
   {
-   "id": "24e98fb5cae4",
-   "title": "صحي / مستشفى قوى الأمن بمكة المكرمة يحصل على أول شهادة تسجيل نموذج صناعي لأداة جراحية مخصصة لعمليات المناظير من الهيئة السعودية للملكية الفكرية",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lUlg2R3NfM3RzNEZVV3J4UFB2eEJSUjBhRlBiajBpcjZHM1EwTFFZWVdCUDBaN3EwNVFNNUNMUW5aMDBLdWc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "sourceUrl": "https://www.spa.gov.sa",
-   "scope": "محلي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-30T17:42:22.000Z",
-   "summary": ""
-  },
-  {
    "id": "1dcb7c894a7e",
    "title": "WIPO Academy Joint Master’s Programs in Intellectual Property Expand Access to IP Education Worldwide",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazNuNl9BYnFQSmljYXFEZXBFTW1PUXJ2dTBQOEhrcFJHQklBWU1sVDg5clVkODVjSks3V0RhUXlEM2hrOGJLQU53eDZSYVI0dWRZbmxfNkYwZHBiV1JfdlZSZk5hUU13b3AyMXpNYUNWYXA4VElUUUwtQWtLVG5pMVFyNHNpZ21ValcybU9lU2J5VC1WR0xncVZKZ0RSbkYzWGJIeU55TTVOZGVDV1BfVnNjTTBaQUVsbWhhSGtJTC1NeW0xSWdLdi1jUVIxNjQ?oc=5",
@@ -180,6 +204,18 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-30T17:00:42.000Z",
+   "summary": ""
+  },
+  {
+   "id": "e26278865372",
+   "title": "مستشفى قوى الأمن بمكة المكرمة يحصل على أول شهادة تسجيل نموذج صناعي لأداة جراحية مخصصة لعمليات المناظير من الهيئة السعودية للملكية الفكرية",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1RWVmRVFwWWVuYkwxbVRKT2lEODlFQkdNd25BSXpMZ1dPd2pZTWdFeGo0V2xoYUM3ZGdrYThOanFVbzhQTXNDZzM4T2hTdw?oc=5",
+   "source": "صحيفة سويفت نيوز",
+   "sourceUrl": "https://swiftnewz.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-30T16:34:08.000Z",
    "summary": ""
   },
   {
@@ -387,6 +423,30 @@
    "summary": ""
   },
   {
+   "id": "22480052bc91",
+   "title": "أبرز البنود المشمولة في عقد العمل للعامل عند توثيقه عبر 'قوى'",
+   "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNbUNnUjBUU0ZKYWh2NmVlcUh4ajdwQnBfY0xtZzZiQU80SWZrSmlKMjlTNXlrdzZIMi1EM1RtUDJlN0RQaFBYMURCNmRzNE5ENGhQNFpVeGpVdnNwd0p1SVVMaG42Z2FBNzc4blR1dVlRUHVlOHNuVHBzZk81OC1ESy01bVFkMkc1SnBmZDdOcWRGVldzV2ViUGRSdXBNX2JOMnkxUVNXakRBaU9kZUxHS18tbEVkVWZwYS1YQnpOUlRSMnlYN29XbWhMWGlxa2Z1NnpkQlZVaUFvU3c1V3BlWU5fNm15QUxqNVFjREZzd3B3MEZ4TFVCWUtFRVlzWF8xTGdaTnNUalVaTldFUlNoV0ZQNDJwNzBReVFnV3NVN1JSSF9DVDN1QUIwUzNDTHpTcTBBamprM0dsUmg0M0Rnb3pNWTlEQjYxNWFQSy1DMF9KMDlPTkpzbjdMLTNqMk9CSlNwT0l3VFFmNXR3b013TXpQX0NUR3p3TjBvREI1cnZwQTQ4MVlJaEtGbVRfMUFvM1dwNlBFcDNjUVVub25mbWUzQ3RDRmtmRkp4MU1LcWo3dXNFNFRNaE1HSmowRm01OXc0ZmdVNjF2VnpFRi1MSlR3dE5HdzRuVXNxQ21hTVZyeEZoZnZOaU9EVTc4VzdTRmdGZnFvSTVHTVMtajVhTllHaEhlRkwxX05lSjRxSDlYejBpMlZyMnVNeHJSdGZzeEdMSHNHakRoa3BQV2pIckM0dWp5X2tPdVJvOTlVc1htb3RGN2FrZ1hpeVlMZ3ZvTWfSAVNBVV95cUxNcnA4QVYyMHRhdkRLZ3hjUi1FaTF5ZVJhbWpsR25uNXFJQnZjcnpUandQOE9FWk1zZ3l5V2RjNE1jMHJFTHREWFZVZTlENjlfR29tNA?oc=5",
+   "source": "alyaum",
+   "sourceUrl": "https://www.alyaum.com",
+   "scope": "محلي",
+   "topic": "labor",
+   "topicName": "وزارة الموارد البشرية (العمل)",
+   "date": "2026-12-29T07:31:00.000Z",
+   "summary": ""
+  },
+  {
+   "id": "86f830da6296",
+   "title": "Government Introduces Trade Marks (Amendment) Bill, 2026 to Strengthen India's Brand Protection Ecosystem",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBT0VwUFN3NGFxNV9TODhQZUNaYUUwWnEyRGN0T09RMzdvSWowam41UTZHUlhoMkZDSUJMQklZalFQM0hPYUJnT3lFeHU1cWtDNWV0U3N5dnVCQ2txRnc?oc=5",
+   "source": "AIMA Media",
+   "sourceUrl": "https://aimamedia.org",
+   "scope": "عالمي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-29T04:25:43.000Z",
+   "summary": ""
+  },
+  {
    "id": "436e92115752",
    "title": "Government Introduces Bills to Strengthen GI, Trademark Protection",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1ZEQmZ3Ql9ud1V0RUJkTzNqTmEtVGtMT0ZRbG9kUkpGcGJISnpIcEJ2NmpwTzlCUVM1YVRnX1dBekJzUnRUeG9WRlNDNHZpWC1nN1loYk1FcGZDWHUyNEdFaVd3ZXV1X1hMT0Zod0V0MzJhTnZYcml0aDEyTkNMcjN6MHFMNTh3c3d6TkJaOG50OUt6QmZFQU9PcHhabERjVkduUVBHLU9xRTNkQWYwUUpLZW9TdUN6Unp3YkNsLXZwaGFEd09pRA?oc=5",
@@ -408,54 +468,6 @@
    "topic": "ip",
    "topicName": "الملكية الفكرية",
    "date": "2026-12-29T04:01:01.000Z",
-   "summary": ""
-  },
-  {
-   "id": "253920769658",
-   "title": "India’s New Trademark Bill Could Turn Brand Equity into a Financial Asset",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdW1BU3NURnhmWEtETjZ6UjdmamVOcWhtdVZfaTI0M2lPZUtHeTI3b3E3THRqTkstZ1ZVbVNyN054RnQzd0ZIYkJYbWhGR2x1bHFpNmVKc2xWT2QzZHluR2MyelVRVUVoTDRUeThPV0tfYVFMTldKQVJBSDFiNzBjVHJwa2kwNnhoZThndlNmREc0Q0dmMnE2MXROM3dSTE0xNzBV?oc=5",
-   "source": "MediaNews4U",
-   "sourceUrl": "https://www.medianews4u.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T03:34:25.000Z",
-   "summary": ""
-  },
-  {
-   "id": "68575bb49d0f",
-   "title": "Pharmaceutical innovation and the role of intellectual property",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2hZZkdNaDlnLW9FeWY3c2JhaHE0dExQRnRjbk9ILVVaZGR5aFE3VFJrUXE0ZUNNQjJXbWRFYS0zSTJqdUFvYndkNGpJa01CeXBkZVBNRnJWUnA4Sm4wc0hIMkI1M256MzNDLXFHRTNjUGJsckFTV3NHOXhzV0xReU9YSjctS01kd3c5V19GMXNuV0NTSzlYamhB?oc=5",
-   "source": "Vietnam Investment Review - VIR",
-   "sourceUrl": "https://vir.com.vn",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T02:57:10.000Z",
-   "summary": ""
-  },
-  {
-   "id": "256275e7f8ff",
-   "title": "WIPO Releases PCT Applicant's Guide Updates",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXdOSUlSRVNlNWFWdllhZW91WlJobENCa2V3WW43ODdjdFZUS3NVVFBlMFo3c3F1cldTbHFUc3hfUjBfVUkyRmJLSHFRLXBvdDJ4LUxqeXlMVXZ5aWdwRDNlUG1vSUNWaVNtYnVVWFZQUEFGSUE0cUoycWhQZE5MUW1UU2M5WHA4NzE3dWhsY0RLSHRoQ3JhRWNBR1JObzlVNTVkYkVoa0p0Qkh4VENNejA5dThlQUxRSnRr?oc=5",
-   "source": "Legal 500",
-   "sourceUrl": "https://www.legal500.com",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-29T00:31:30.000Z",
-   "summary": ""
-  },
-  {
-   "id": "6492bd28ba3b",
-   "title": "Tunisia registers 3 new agricultural products with WIPO",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWFiZ2JTLXE4aXNVTDUyZjJXZkhIM3BBMjY0WGNKTVBmSEZtQ2RTbmlza0czcVFDZnNYVVNVYVVWN3BsOHFzRjB4LVVFRkhiU0kzaHRkRlFhWTQtTlAwQmNMMWh6bUoxUFpQUGx6NGRnQnNrTlhWV2ZrUDcxZnhoQXYzc21oTEZ2cmN5eFowMVdpNlNZMEY4c0FEMzVVclJJU3fSAacBQVVfeXFMT1hLMlNqQjdaTmVLYmNxMGFUY0VMaU1kMVhScEdhVjFNTWJTZGdfeVRUYWhSeGhCVVp5S25SeUg2NURJSnItWE1nSUNMZHdnMndxb295dFVtbkZqTzRUeGNUVzNGOHMyY0FPQldIT2p3bzF5Vl9fcnMtYl9kWWhoUzVsSURPRHc3YTBOVXlGdURkbkU0UEYxUVkzdUd1MEM4TGJZR3ZkSU0?oc=5",
-   "source": "Nessma TV",
-   "sourceUrl": "https://www.nessma.tv",
-   "scope": "عالمي",
-   "topic": "ip",
-   "topicName": "الملكية الفكرية",
-   "date": "2026-12-28T23:24:28.000Z",
    "summary": ""
   },
   {
@@ -516,6 +528,18 @@
    "topic": "labor",
    "topicName": "وزارة الموارد البشرية (العمل)",
    "date": "2026-12-27T01:18:18.000Z",
+   "summary": ""
+  },
+  {
+   "id": "ac162430e0d8",
+   "title": "الهيئة السعودية للملكية الفكرية تشارك في معرض الرياض الدولي للكتاب لأول مرة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ob21QRDRPQlpnUkpCcHRIRzJxVmtQZXZ3MmxjYkFWNk9jSU5NR283OEgxRHRQelFRa0RVVGZfd2FpOFkxc0k0?oc=5",
+   "source": "صحيفة الشمال الإلكترونية",
+   "sourceUrl": "https://www.alshaamal.com",
+   "scope": "محلي",
+   "topic": "ip",
+   "topicName": "الملكية الفكرية",
+   "date": "2026-12-26T22:50:17.000Z",
    "summary": ""
   },
   {
